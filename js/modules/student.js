@@ -28,7 +28,9 @@ function timeline() {
   const initial=events(); const me=current();
   let selected=initial.find(e=>e.id===params.get('event')) || initial.find(e=>e.id==='e16') || initial[0];
   let direction='horizontal',scale=1;
-  const book=localStorage.getItem('skn.book.'+me.id) || '';
+  const preferred=localStorage.getItem('skn.book.'+me.id) || '';
+  // Một đường dẫn trực tiếp từ lời giải luôn ưu tiên mốc được yêu cầu.
+  const book=params.has('event') && selected && !byId('periods',selected.periodId)?.books.includes(preferred) ? '' : preferred;
   main.innerHTML=`<div class="wrap within">${heading('Không gian học tập','Trục thời gian','Kéo dải mốc hoặc chọn một sự kiện để mở hồ sơ tư liệu.',link('#gallery','Kho tư liệu','photo'))}
     <div class="stack-lg"><section class="panel stack timeline-panel" aria-label="Khám phá sự kiện">
     <form class="filters" id="timeline-filters">${field('query','Tìm sự kiện','','search','placeholder="Tên, nhân vật hoặc năm…"','search')}
@@ -46,7 +48,7 @@ function timeline() {
     if(!visible.length || !selected) { detail.innerHTML='';return; }
     const e=selected;const learned=current().learned?.includes(e.id);
     const refs=Object.entries(e.textbookRefs).filter(([code])=>!$('#book').value || $('#book').value===code);
-    detail.innerHTML=`<article class="event-spread"><div class="stack"><figure><button class="frame" type="button" id="enlarge" aria-label="Xem ảnh lớn">${photo(e.image,true)}<span>${icon('expand')}</span></button><figcaption>${credit(e.image)}</figcaption></figure>
+    detail.innerHTML=`<article class="event-spread"><div class="stack"><figure><button class="frame" type="button" id="enlarge" aria-label="Xem ảnh lớn">${photo(e.image,true)}<span>${icon('expand')}</span></button><figcaption>${credit(e.image)}${e.photoNote ? '<small class="sub">'+esc(e.photoNote)+'</small>' : ''}</figcaption></figure>
       <aside class="panel stack-sm"><h3>Đối chiếu sách giáo khoa</h3>${refs.map(([key,text])=>`<div class="rowline small list-item"><strong>${esc(bookNames[key])}</strong><span class="sub">${esc(text)}</span></div>`).join('')}</aside></div>
       <div class="stack"><div class="stack-sm"><div class="eyebrow">${milestoneDate(e.date)} · ${esc(byId('periods',e.periodId)?.short)}</div><h2>${esc(e.title)}</h2><p class="intro">${esc(e.summary)}</p></div><p class="small sub"><strong>Nhân vật và lực lượng</strong> · ${esc(e.figures)}</p>
       <div class="stack-sm"><h3>Diễn biến</h3><p>${esc(e.detail)}</p></div><div class="notice stack-sm"><h4>Ý nghĩa lịch sử</h4>${esc(e.meaning)}</div>
@@ -101,6 +103,8 @@ function timeline() {
   for (const event of ['pointerup','pointercancel','pointerleave'])rail.addEventListener(event,()=>{drag=null;});
   on(rail,'click','[data-milestone]',(b,e)=>{if(!moved||e.detail===0) choose(byId('events',b.dataset.milestone));moved=false;});
   new ResizeObserver(center).observe(rail);
-  refresh();gallery($('#gallery'));
+  refresh();
+  document.fonts.ready.then(center);
+  gallery($('#gallery'));
 }
 export function render() { if(page==='student-dashboard') dashboard();else timeline(); }

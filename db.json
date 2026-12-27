@@ -187,7 +187,7 @@
       "id": "p5",
       "title": "Lịch sử đối ngoại của Việt Nam thời cận – hiện đại",
       "short": "Đối ngoại Việt Nam",
-      "start": 1911,
+      "start": 1906,
       "end": 2007,
       "image": "paris",
       "description": "Từ vận động quốc tế đến đàm phán hòa bình và hội nhập đa phương.",
@@ -203,9 +203,9 @@
       "title": "Hồ Chí Minh trong lịch sử Việt Nam",
       "short": "Hồ Chí Minh",
       "start": 1911,
-      "end": 1975,
+      "end": 1987,
       "image": "nha-rong",
-      "description": "Theo chân người thanh niên Nguyễn Tất Thành từ Bến Nhà Rồng đến những dấu mốc lập quốc.",
+      "description": "Từ hành trình tìm đường cứu nước đến vai trò lãnh đạo cách mạng và dấu ấn quốc tế.",
       "books": [
         "KNTT",
         "CTST",
@@ -414,7 +414,7 @@
       "image": "thang-tam",
       "figures": "Ủy ban Khởi nghĩa toàn quốc và nhân dân Việt Nam",
       "summary": "Ngày 19/8/1945, cuộc khởi nghĩa giành chính quyền ở Hà Nội thắng lợi.",
-      "detail": "Khi Nhật Bản đầu hàng Đồng minh, nhân dân chớp thời cơ tổng khởi nghĩa. Sau Hà Nội, Huế giành chính quyền ngày 23/8 và Sài Gòn ngày 25/8.",
+      "detail": "Tại Tân Trào, Quốc dân Đại hội bầu Ủy ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch. Khi Nhật Bản đầu hàng Đồng minh, nhân dân chớp thời cơ tổng khởi nghĩa. Sau Hà Nội, Huế giành chính quyền ngày 23/8 và Sài Gòn ngày 25/8.",
       "meaning": "Thắng lợi trên cả nước mở đường thành lập nước Việt Nam Dân chủ Cộng hòa.",
       "status": "active",
       "textbookRefs": {
@@ -471,7 +471,7 @@
       "image": "hoang-thanh",
       "figures": "Hồ Chí Minh và quân dân cả nước",
       "summary": "Trước các hành động mở rộng xâm lược của Pháp, cuộc kháng chiến toàn quốc bùng nổ tối 19/12/1946.",
-      "detail": "Quân dân Hà Nội và các đô thị phía bắc vĩ tuyến 16 chiến đấu, giam chân quân Pháp. Cơ quan đầu não và cơ sở vật chất được chuyển đến nơi an toàn.",
+      "detail": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Quân dân Hà Nội và các đô thị phía bắc vĩ tuyến 16 chiến đấu, giam chân quân Pháp. Cơ quan đầu não và cơ sở vật chất được chuyển đến nơi an toàn.",
       "meaning": "Chiến đấu ở đô thị tạo điều kiện đưa cả nước bước vào cuộc kháng chiến lâu dài.",
       "status": "active",
       "textbookRefs": {
@@ -555,7 +555,8 @@
         "CTST": "Lịch sử 12 · Bài 8",
         "CD": "Lịch sử 12 · Bài 8"
       },
-      "grade": 12
+      "grade": 12,
+      "photoNote": "Đây là hiện vật trưng bày tại bảo tàng. Ảnh dùng để gợi bối cảnh quân sự của thời kỳ."
     },
     {
       "id": "e19",
@@ -821,7 +822,8 @@
         "CTST": "Lịch sử 12 · Bài 8",
         "CD": "Lịch sử 12 · Bài 8"
       },
-      "grade": 12
+      "grade": 12,
+      "photoNote": "Đây là hiện vật trưng bày tại bảo tàng. Ảnh dùng để gợi bối cảnh quân sự của thời kỳ."
     },
     {
       "id": "e33",
@@ -993,6 +995,205 @@
         "CD": "Lịch sử 11 · Bài 4"
       },
       "grade": 11
+    },
+    {
+      "id": "e42",
+      "periodId": "p3",
+      "date": "1978-12-22",
+      "year": 1978,
+      "title": "Bảo vệ biên giới Tây Nam",
+      "image": "xe-tang",
+      "figures": "Quân dân Việt Nam và lực lượng cách mạng Campuchia",
+      "summary": "Ngày 22/12/1978, quân Khmer Đỏ mở cuộc tiến công lớn trên tuyến biên giới Tây Nam của Việt Nam.",
+      "detail": "Sau nhiều vụ xâm phạm biên giới từ năm 1975, cuộc tấn công cuối năm 1978 đẩy xung đột lên cao. Quân dân Việt Nam phản công, đẩy lực lượng xâm lược ra khỏi lãnh thổ.",
+      "meaning": "Việt Nam bảo vệ chủ quyền lãnh thổ, đồng thời giúp lực lượng cách mạng Campuchia lật đổ chế độ diệt chủng vào tháng 1/1979.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 9",
+        "CTST": "Lịch sử 12 · Bài 9",
+        "CD": "Lịch sử 12 · Bài 9"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật minh họa về quân sự tại bảo tàng. Ảnh không ghi lại trận đánh và không xác định xe này từng tham chiến tại đây."
+    },
+    {
+      "id": "e43",
+      "periodId": "p3",
+      "date": "1979-02-17",
+      "year": 1979,
+      "title": "Chiến đấu bảo vệ biên giới phía Bắc",
+      "image": "xe-tang",
+      "figures": "Quân dân Việt Nam, đặc biệt là các tỉnh biên giới phía Bắc",
+      "summary": "Sáng 17/2/1979, quân Trung Quốc tiến công dọc tuyến biên giới phía Bắc Việt Nam.",
+      "detail": "Quân dân Việt Nam chiến đấu ở Lạng Sơn, Cao Bằng, Lào Cai và nhiều địa bàn khác. Trung Quốc tuyên bố rút quân ngày 5/3/1979. Tình hình biên giới còn căng thẳng trong những năm sau đó.",
+      "meaning": "Cuộc chiến đấu bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 9",
+        "CTST": "Lịch sử 12 · Bài 9",
+        "CD": "Lịch sử 12 · Bài 9"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật minh họa về quân sự tại bảo tàng. Ảnh không ghi lại trận đánh và không xác định xe này từng tham chiến tại đây."
+    },
+    {
+      "id": "e44",
+      "periodId": "p6",
+      "date": "1987",
+      "year": 1987,
+      "title": "UNESCO và kỷ niệm 100 năm ngày sinh Hồ Chí Minh",
+      "image": "lang-bac",
+      "figures": "Đại hội đồng UNESCO và các quốc gia thành viên",
+      "summary": "Năm 1987, Đại hội đồng UNESCO thông qua nghị quyết về việc kỷ niệm 100 năm ngày sinh Chủ tịch Hồ Chí Minh vào năm 1990.",
+      "detail": "Nghị quyết nhắc tới đóng góp của Hồ Chí Minh đối với sự nghiệp giải phóng dân tộc, văn hóa và giáo dục. Các quốc gia thành viên được khuyến nghị cùng tham gia kỷ niệm.",
+      "meaning": "Qua hoạt động kỷ niệm, có thể tìm hiểu cách cộng đồng quốc tế ghi nhận di sản của Hồ Chí Minh.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 17",
+        "CTST": "Lịch sử 12 · Bài 16",
+        "CD": "Lịch sử 12 · Bài 16"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e45",
+      "periodId": "p5",
+      "date": "1906",
+      "year": 1906,
+      "title": "Phong trào Duy tân ở Trung Kỳ",
+      "image": "van-mieu",
+      "figures": "Phan Châu Trinh, Huỳnh Thúc Kháng, Trần Quý Cáp",
+      "summary": "Từ năm 1906, các sĩ phu khởi xướng cuộc vận động Duy tân ở Trung Kỳ với trọng tâm mở mang dân trí.",
+      "detail": "Các nhà cải cách vận động mở trường, chấn hưng hoạt động kinh tế, thay đổi trang phục và bỏ hủ tục. Phong trào bị đàn áp năm 1908.",
+      "meaning": "Phong trào góp phần đổi mới tư tưởng và đời sống văn hóa. Đây là bối cảnh để tìm hiểu hoạt động về sau của Phan Châu Trinh tại Pháp.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CTST": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CD": "Lịch sử 12 · Bài 12 (liên hệ)"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh Văn Miếu gợi chủ đề giáo dục, không phải địa điểm khởi phát phong trào."
+    },
+    {
+      "id": "e46",
+      "periodId": "p3",
+      "date": "1944-02",
+      "year": 1944,
+      "title": "Trung đội Cứu quốc quân III ra đời",
+      "image": "viet-bac",
+      "figures": "Các chiến sĩ Cứu quốc quân tại Tuyên Quang",
+      "summary": "Trung đội Cứu quốc quân III được thành lập ở Tuyên Quang tháng 2/1944.",
+      "detail": "Lực lượng Cứu quốc quân vừa hoạt động vũ trang vừa vận động nhân dân, mở rộng cơ sở cách mạng. Tháng 5/1945, các lực lượng vũ trang cách mạng được thống nhất thành Việt Nam Giải phóng quân.",
+      "meaning": "Sự phát triển của lực lượng vũ trang là một phần quá trình chuẩn bị cho Tổng khởi nghĩa.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh Việt Minh năm 1945 minh họa bối cảnh. Đây không phải ảnh lễ thành lập Trung đội."
+    },
+    {
+      "id": "e47",
+      "periodId": "p3",
+      "date": "1945-06-04",
+      "year": 1945,
+      "title": "Thành lập Khu giải phóng Việt Bắc",
+      "image": "viet-bac",
+      "figures": "Hồ Chí Minh, Võ Nguyên Giáp và cán bộ Việt Minh",
+      "summary": "Hội nghị cán bộ Việt Minh quyết định lập Khu giải phóng Việt Bắc và chọn Tân Trào làm trung tâm.",
+      "detail": "Căn cứ cách mạng nối liền phần lớn địa bàn sáu tỉnh Cao Bằng, Bắc Kạn, Lạng Sơn, Hà Giang, Tuyên Quang, Thái Nguyên cùng một số vùng lân cận.",
+      "meaning": "Khu giải phóng trở thành căn cứ quan trọng để chỉ đạo và chuẩn bị Tổng khởi nghĩa tháng Tám năm 1945.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh Việt Minh và thành viên OSS tại Việt Bắc, cùng năm 1945."
+    },
+    {
+      "id": "e48",
+      "periodId": "p3",
+      "date": "1952-05-01",
+      "year": 1952,
+      "title": "Đại hội thi đua toàn quốc lần thứ nhất",
+      "image": "trong-phao",
+      "figures": "Chủ tịch Hồ Chí Minh, các chiến sĩ thi đua và cán bộ gương mẫu",
+      "summary": "Đại hội chiến sĩ thi đua và cán bộ gương mẫu toàn quốc lần thứ nhất khai mạc ngày 1/5/1952.",
+      "detail": "Sau Lời kêu gọi thi đua ái quốc năm 1948, nhiều điển hình xuất hiện trong sản xuất, chiến đấu và phục vụ kháng chiến. Đại hội biểu dương các cá nhân tiêu biểu và phổ biến kinh nghiệm.",
+      "meaning": "Phong trào thi đua huy động sức người và sức của, góp phần xây dựng hậu phương kháng chiến.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật ở bảo tàng gợi bối cảnh kháng chiến chống Pháp."
+    },
+    {
+      "id": "e49",
+      "periodId": "p3",
+      "date": "1964",
+      "year": 1964,
+      "title": "Chiến thắng An Lão",
+      "image": "xe-tang",
+      "figures": "Quân và dân tại An Lão, Bình Định",
+      "summary": "Cuối năm 1964, quân dân miền Nam giành thắng lợi tại An Lão ở Bình Định.",
+      "detail": "Chiến thắng diễn ra trong giai đoạn chống chiến lược Chiến tranh đặc biệt của Mỹ. Cùng thời kỳ còn có các trận Bình Giã, Ba Gia và Đồng Xoài.",
+      "meaning": "Các thắng lợi liên tiếp góp phần làm phá sản chiến lược Chiến tranh đặc biệt.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Xe tăng trưng bày chỉ minh họa chủ đề quân sự. Ảnh không ghi lại trận An Lão."
+    },
+    {
+      "id": "e50",
+      "periodId": "p3",
+      "date": "1969",
+      "year": 1969,
+      "title": "Mỹ thực hiện Việt Nam hóa chiến tranh",
+      "image": "paris",
+      "figures": "Chính quyền Mỹ và quân đội Sài Gòn",
+      "summary": "Từ năm 1969, Mỹ chuyển sang chiến lược Việt Nam hóa chiến tranh ở miền Nam Việt Nam.",
+      "detail": "Quân đội Sài Gòn giữ vai trò chủ yếu trên bộ với sự hỗ trợ của Mỹ. Mỹ rút dần quân của mình và đồng minh, đồng thời vẫn sử dụng không quân, hải quân và viện trợ quân sự.",
+      "meaning": "Tình hình chiến trường và đấu tranh ngoại giao tác động lẫn nhau trong giai đoạn dẫn đến Hiệp định Paris năm 1973.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh chụp lễ ký kết năm 1973, ở cuối giai đoạn được đề cập."
+    },
+    {
+      "id": "e51",
+      "periodId": "p3",
+      "date": "1975-01-06",
+      "year": 1975,
+      "title": "Chiến thắng Đường 14 – Phước Long",
+      "image": "xe-tang",
+      "figures": "Quân Giải phóng miền Nam và lực lượng địa phương",
+      "summary": "Ngày 6/1/1975, chiến dịch Đường 14 – Phước Long kết thúc với việc giải phóng toàn tỉnh Phước Long.",
+      "detail": "Chiến dịch bắt đầu ngày 13/12/1974. Thắng lợi cho thấy khả năng đối phó của quân đội Sài Gòn và giúp đánh giá mức độ can thiệp trở lại của Mỹ.",
+      "meaning": "Kết quả củng cố quyết tâm và cho thêm căn cứ để Bộ Chính trị đánh giá thời cơ giải phóng miền Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật trưng bày ở bảo tàng. Không xác định xe trong ảnh từng tham gia chiến dịch."
     }
   ],
   "timelines": [
@@ -1034,17 +1235,25 @@
         "e39",
         "e38",
         "e10",
+        "e46",
+        "e47",
         "e11",
         "e12",
         "e31",
         "e14",
         "e33",
         "e15",
+        "e48",
         "e16",
         "e18",
         "e32",
+        "e49",
+        "e50",
         "e19",
+        "e51",
         "e21",
+        "e42",
+        "e43",
         "e22"
       ],
       "periodId": "p3",
@@ -1068,6 +1277,7 @@
       "title": "Đối ngoại Việt Nam",
       "description": "Từ vận động quốc tế đến đàm phán hòa bình và hội nhập đa phương.",
       "eventIds": [
+        "e45",
         "e35",
         "e13",
         "e17",
@@ -1086,7 +1296,13 @@
         "e08",
         "e34",
         "e09",
-        "e29"
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e29",
+        "e44"
       ],
       "periodId": "p6",
       "status": "active"
@@ -1332,6 +1548,38 @@
       "label": "Cơ hội",
       "explanation": "Tham gia WTO mở rộng thị trường, tạo thêm động lực nâng cao năng lực cạnh tranh trong giai đoạn tiếp theo.",
       "status": "active"
+    },
+    {
+      "id": "c31",
+      "fromEventId": "e10",
+      "toEventId": "e47",
+      "label": "Xây dựng căn cứ",
+      "explanation": "Mặt trận Việt Minh tập hợp quần chúng và mở rộng căn cứ, tạo điều kiện để thống nhất các vùng giải phóng.",
+      "status": "active"
+    },
+    {
+      "id": "c32",
+      "fromEventId": "e47",
+      "toEventId": "e11",
+      "label": "Chuẩn bị",
+      "explanation": "Khu giải phóng với trung tâm Tân Trào tạo cơ sở để chuẩn bị và chỉ đạo Tổng khởi nghĩa.",
+      "status": "active"
+    },
+    {
+      "id": "c33",
+      "fromEventId": "e46",
+      "toEventId": "e11",
+      "label": "Lực lượng",
+      "explanation": "Các đơn vị Cứu quốc quân góp phần hình thành lực lượng vũ trang hỗ trợ quần chúng giành chính quyền.",
+      "status": "active"
+    },
+    {
+      "id": "c34",
+      "fromEventId": "e51",
+      "toEventId": "e21",
+      "label": "Nhận định thời cơ",
+      "explanation": "Thắng lợi tại Phước Long giúp đánh giá phản ứng của Mỹ và củng cố quyết tâm giải phóng miền Nam.",
+      "status": "active"
     }
   ],
   "quizQuestions": [
@@ -1354,12 +1602,12 @@
       "passage": "",
       "citation": "",
       "explanation": "Trong chiến lược Việt Nam hóa chiến tranh, Mỹ giảm dần sự hiện diện trực tiếp của quân Mỹ và đồng minh. Hiệp định Paris năm 1973 quy định việc rút quân nước ngoài.",
-      "relatedEventId": "e20",
-      "periodId": "p5",
+      "relatedEventId": "e50",
+      "periodId": "p3",
       "textbookRefs": {
-        "KNTT": "Lịch sử 12 · Bài 13",
-        "CTST": "Lịch sử 12 · Bài 13",
-        "CD": "Lịch sử 12 · Bài 12"
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
       },
       "status": "active"
     },
@@ -1438,7 +1686,7 @@
       "passage": "",
       "citation": "",
       "explanation": "Trung đội Cứu quốc quân III thành lập năm 1944 ở Tuyên Quang, trong quá trình chuẩn bị lực lượng cho tổng khởi nghĩa.",
-      "relatedEventId": "e10",
+      "relatedEventId": "e46",
       "periodId": "p3",
       "textbookRefs": {
         "KNTT": "Lịch sử 12 · Bài 6",
@@ -1494,12 +1742,12 @@
       "passage": "",
       "citation": "",
       "explanation": "Thay đổi trang phục và nếp sống là biểu hiện của chủ trương bài trừ hủ tục, chấn hưng văn hóa trong phong trào Duy tân.",
-      "relatedEventId": "e35",
+      "relatedEventId": "e45",
       "periodId": "p5",
       "textbookRefs": {
-        "KNTT": "Lịch sử 12 · Bài 12",
-        "CTST": "Lịch sử 12 · Bài 12",
-        "CD": "Lịch sử 12 · Bài 12"
+        "KNTT": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CTST": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CD": "Lịch sử 12 · Bài 12 (liên hệ)"
       },
       "status": "active"
     },
@@ -1578,7 +1826,7 @@
       "passage": "",
       "citation": "",
       "explanation": "Phước Long được giải phóng ngày 6/1/1975. Thắng lợi này giúp đánh giá khả năng can thiệp trở lại của quân Mỹ.",
-      "relatedEventId": "e21",
+      "relatedEventId": "e51",
       "periodId": "p3",
       "textbookRefs": {
         "KNTT": "Lịch sử 12 · Bài 8",
@@ -1634,7 +1882,7 @@
       "passage": "",
       "citation": "",
       "explanation": "Lời kêu gọi thi đua ái quốc năm 1948 thúc đẩy sản xuất và chiến đấu. Đại hội chiến sĩ thi đua, cán bộ gương mẫu toàn quốc lần thứ nhất diễn ra năm 1952.",
-      "relatedEventId": "e15",
+      "relatedEventId": "e48",
       "periodId": "p3",
       "textbookRefs": {
         "KNTT": "Lịch sử 12 · Bài 7",
@@ -1746,7 +1994,7 @@
       "passage": "",
       "citation": "",
       "explanation": "Trận An Lão tại Bình Định cuối năm 1964 thuộc giai đoạn đánh bại Chiến tranh đặc biệt. Ba địa danh còn lại gắn với chiến trường Lào.",
-      "relatedEventId": "e18",
+      "relatedEventId": "e49",
       "periodId": "p3",
       "textbookRefs": {
         "KNTT": "Lịch sử 12 · Bài 8",
@@ -1886,7 +2134,7 @@
       "passage": "",
       "citation": "",
       "explanation": "Khu giải phóng Việt Bắc ra đời tháng 6/1945, tạo căn cứ cho tổng khởi nghĩa. Chiến dịch Huế – Đà Nẵng diễn ra năm 1975.",
-      "relatedEventId": "e10",
+      "relatedEventId": "e47",
       "periodId": "p3",
       "textbookRefs": {
         "KNTT": "Lịch sử 12 · Bài 6",

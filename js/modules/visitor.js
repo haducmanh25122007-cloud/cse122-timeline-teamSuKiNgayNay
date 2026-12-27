@@ -54,7 +54,7 @@ function explore() {
     $$('#periods button').forEach(b=>b.setAttribute('aria-pressed',String(period===b.dataset.period)));
     $('.preview-list').innerHTML = list.map(e=>`<button type="button" class="preview-row" data-event="${esc(e.id)}" aria-pressed="${selected===e}"><span>${e.year}</span>${esc(e.title)}</button>`).join('');
     const e=selected;
-    $('.preview-detail').innerHTML = e && list.length ? `<button class="frame" data-open aria-label="Xem ảnh lớn">${photo(e.image,true)}</button><div class="stack-sm"><div class="eyebrow">${milestoneDate(e.date)}</div><h2>${esc(e.title)}</h2><p>${esc(e.summary)}</p><p>${esc(e.detail)}</p><p class="notice">${esc(e.meaning)}</p>${credit(e.image)}</div><div>${link(role()==='student'?href('student-timeline')+'?event='+e.id:href('login')+'?next='+encodeURIComponent('student-timeline?event='+e.id),'Học trên trục thời gian','arrow','text-link')}</div>` : empty('Chưa có mốc cho chủ đề này');
+    $('.preview-detail').innerHTML = e && list.length ? `<button class="frame" data-open aria-label="Xem ảnh lớn">${photo(e.image,true)}</button><div class="stack-sm"><div class="eyebrow">${milestoneDate(e.date)}</div><h2>${esc(e.title)}</h2><p>${esc(e.summary)}</p><p>${esc(e.detail)}</p><p class="notice">${esc(e.meaning)}</p>${credit(e.image)}${e.photoNote?'<small class="sub">'+esc(e.photoNote)+'</small>':''}</div><div>${link(role()==='student'?href('student-timeline')+'?event='+e.id:href('login')+'?next='+encodeURIComponent('student-timeline?event='+e.id),'Học trên trục thời gian','arrow','text-link')}</div>` : empty('Chưa có mốc cho chủ đề này');
     const target = $('.preview-row[aria-pressed=true]');
     if (target) $('.preview-list').scrollTop=target.offsetTop-80;
   }

@@ -68,7 +68,7 @@ export const photos = {
     "author": "Nhiếp ảnh gia Chính phủ Hoa Kỳ",
     "source": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B&W).jpg",
     "license": "Public domain",
-    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B&W).jpg#Licensing",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_%28Churchill,_Roosevelt,_Stalin%29_%28B&W%29.jpg#Licensing",
     "width": 1280,
     "height": 1054
   },
@@ -104,7 +104,7 @@ export const photos = {
     "author": "U.S. Army (according to Air Force Magazine (May, 2020), p. 56)",
     "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_(third_from_left_standing)_and_the_OSS_in_1945.jpg",
     "license": "Public domain",
-    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_(third_from_left_standing)_and_the_OSS_in_1945.jpg#Licensing",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_%28third_from_left_standing%29_and_the_OSS_in_1945.jpg#Licensing",
     "width": 1280,
     "height": 807
   },
@@ -158,7 +158,7 @@ export const photos = {
     "author": "Gary Todd from Xinzheng, China",
     "source": "https://commons.wikimedia.org/wiki/File:105mm_Howitzer_Used_at_Dienbienphu,_1954_(9732175909).jpg",
     "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "width": 1280,
     "height": 853
   },

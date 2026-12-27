@@ -1,5 +1,20 @@
 # Nguồn học liệu và phương pháp đối chiếu
 
+## Chương trình và phạm vi
+
+Đối chiếu sáu chủ đề lớp 12 với phụ lục môn Lịch sử trong [Thông tư 13/2022/TT-BGDĐT sửa đổi chương trình GDPT 2018](https://vanban.chinhphu.vn/?docid=206343&pageid=27160), phần nội dung lớp 12 ở trang 45–56 của tệp PDF đã tra cứu. Các số bài lấy từ mục lục công khai của từng bộ. Học liệu tóm lược phục vụ tra cứu, không thay thế bản in của nhà xuất bản.
+
+| Chủ đề lớp 12 | Kết nối tri thức | Chân trời sáng tạo | Cánh diều |
+|---|---|---|---|
+| Thế giới trong và sau Chiến tranh lạnh | 1–3 | 1–3 | 1–3 |
+| ASEAN | 4–5 | 4–5 | 4–5 |
+| Cách mạng, giải phóng dân tộc và bảo vệ Tổ quốc | 6–9 | 6–9 | 6–9 |
+| Đổi mới | 10–11 | 10–11 | 10–11 |
+| Đối ngoại Việt Nam | 12–14 | 12–13 | 12–13 |
+| Hồ Chí Minh trong lịch sử Việt Nam | 15–17 | 14–16 | 14–16 |
+
+Mốc có thể xuất hiện trong nhiều trục. Ví dụ, trục về Hồ Chí Minh dẫn đến các mốc năm 1945 và 1946 thuộc chủ đề cách mạng hoặc đối ngoại. Cách tổ chức này giữ mỗi sự kiện ở một bản ghi duy nhất.
+
 ## Bài học
 
 Bảng đối chiếu số bài theo các mục lục công khai. Các liên kết dưới đây là bản hệ thống hóa bài học của VietJack. Mỗi mốc lưu sách, lớp và số bài trong `textbookRefs`. Các mốc liên hệ lớp 11 được xếp theo chủ đề gần nhất khi thống kê. Năm mở đầu và kết thúc trong bộ lọc mô tả phạm vi tư liệu mẫu.
@@ -24,7 +39,10 @@ Bảng đối chiếu số bài theo các mục lục công khai. Các liên k�
 | [Bài 16: Hồ Chí Minh - Anh hùng giải phóng dân tộc](https://vietjack.com/lich-su-12-kn/bai-16-ho-chi-minh-anh-hung-giai-phong-dan-toc.jsp) | [Bài 15: Hồ Chí Minh - Anh hùng Giải phóng dân tộc](https://vietjack.com/lich-su-12-ct/bai-15-ho-chi-minh-anh-hung-giai-phong-dan-toc.jsp) | [Bài 15: Hồ Chí Minh - Anh hùng giải phóng dân tộc](https://vietjack.com/lich-su-12-cd/bai-15-ho-chi-minh-anh-hung-giai-phong-dan-toc.jsp) |
 | [Bài 17: Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam](https://vietjack.com/lich-su-12-kn/bai-17-dau-an-ho-chi-minh-trong-long-nhan-dan-the-gioi.jsp) | [Bài 16: Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam](https://vietjack.com/lich-su-12-ct/bai-16-dau-an-ho-chi-minh-trong-long-nhan-dan-the-gioi-va-viet-nam.jsp) | [Bài 16: Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam](https://vietjack.com/lich-su-12-cd/bai-16-dau-an-ho-chi-minh-trong-long-nhan-dan-the-gioi.jsp) |
 
-Lớp 11 · [KNTT](https://vietjack.com/lich-su-11-kn/index.jsp) · [CTST](https://vietjack.com/lich-su-11-ct/index.jsp) · [CD](https://vietjack.com/lich-su-11-cd/index.jsp). Liên hệ bài 3, 4, 7, 8.
+## Liên hệ lớp 10 và 11
+
+- Văn minh Đại Việt và tư liệu Văn Miếu trong trình xem ảnh. Đối chiếu [lịch sử di tích](https://www.vanmieu.gov.vn/vi/introduction/site-history), [Kết nối tri thức 10, bài 10](https://vietjack.com/lich-su-10-kn/ly-thuyet-bai-10-hanh-trinh-phat-trien-va-thanh-tuu-cua-van-minh-dong-nam-a.jsp), [Chân trời sáng tạo 10, bài 18](https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-18-van-minh-dai-viet.jsp) và [Cánh diều 10, bài 15](https://vietjack.com/lich-su-10-cd/giai-lich-su-10-trang-105.jsp).
+- Với lớp 11, đối chiếu các bài 3, 4, 7, 8 trong [Kết nối tri thức](https://vietjack.com/lich-su-11-kn/index.jsp), [Chân trời sáng tạo](https://vietjack.com/lich-su-11-ct/index.jsp) và [Cánh diều](https://vietjack.com/lich-su-11-cd/index.jsp). Các mốc 1285, 1427, 1922, 1976 hỗ trợ đọc lại bối cảnh của đề thi.
 
 ## Đề và đáp án
 
@@ -39,9 +57,23 @@ Ngân hàng 60 câu, giữ số câu và thứ tự lựa chọn. Chuẩn hóa d
 
 Đối chiếu theo bảng đáp án tại bản đăng lại năm 2021 và 2022, bản quét đáp án năm 2024, cùng các tệp do Cục Quản lý chất lượng công bố.
 
+- [Bảng đáp án 2021 đợt 1 do VTC News đăng lại, cột 301](https://vtcnews.vn/dap-an-mon-lich-su-thi-tot-nghiep-thpt-2021-dot-1-ar623771.html)
+- [Đề 2022, trang 1 mã 301](https://cdn.tailieu.com/images/2022-07/11/Ve/de-thi-thpt-quoc-gia-2022-mon-lich-su-ma-301-1.jpg) và [bản quét đáp án chính thức 2022, cột 301](https://cdn.tailieu.com/images/2022-07/11/Ve/dap-an-chinh-thuc-cua-bo-thpt-quoc-gia-2022-mon-lich-su.jpg)
 - [Thi tốt nghiệp THPT 2023: Đáp án 14 môn thi trắc nghiệm Kỳ thi tốt nghiệp THPT năm 2023](https://vqa.moet.gov.vn/vi/thong-bao-quan-ly-khao-thi/thong-bao/thi-tot-nghiep-thpt-2023-dap-an-14-mon-thi-trac-nghiem-ky-thi-tot-nghiep-thpt-nam-2023-29.html)
 - [Công bố đáp án các môn thi của Kỳ thi tốt nghiệp THPT 2025](https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/cong-bo-dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-2025-208.html)
 - [Đề thi tham khảo Kỳ thi tốt nghiệp THPT từ năm 2025](https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html)
 - [Cấu trúc định dạng đề thi tốt nghiệp THPT từ năm 2025](https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html)
 - [lich-su.jpg (3509×2481)](https://giaoan123.com/images/tai-lieu/thpt2024/dap-an/lich-su.jpg)
 - [WTO | Viet Nam - Member information](https://www.wto.org/english/thewto_e/countries_e/vietnam_e.htm)
+
+## Tư liệu bổ sung cho liên kết từ câu hỏi
+
+| Câu hỏi | Mốc đọc lại | Căn cứ |
+|---|---|---|
+| 2021 · 301 · I.6 | e45 · Duy tân | [Bảo tàng Lịch sử quốc gia về Phan Châu Trinh](https://baotanglichsu.vn/VI/Articles/3091/76284/hoi-thao-quoc-gia-ve-tu-tuong-cuoc-djoi-va-su-nghiep-chi-si-phan-chau-trinh.html). Liên hệ hoạt động của nhân vật ở bài 12, không đồng nhất vận động trong nước với hoạt động đối ngoại |
+| 2021 · 301 · I.4 | e46 · Cứu quốc quân III | [Quân đội nhân dân về xây dựng lực lượng trước Tổng khởi nghĩa](https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/xay-dung-va-phat-trien-luc-luong-vu-trang-cho-tong-khoi-nghia-thanh-cong-631706) |
+| 2024 · 301 · I.4 | e47 · Khu giải phóng | [Bảo tàng Lịch sử quốc gia về Tân Trào](https://baotanglichsu.vn/VI/Articles/3096/19334/tan-trao-thu-djo-khu-giai-phong.html) |
+| 2022 · 301 · I.9 | e48 · Đại hội thi đua | [Bảo tàng Lịch sử quốc gia về đại hội năm 1952](https://baotanglichsu.vn/VI/Articles/3097/16448/5-1952-dien-ra-djai-hoi-chien-si-thi-djua-va-can-bo-guong-mau-toan-quoc-lan-thu-nhat.html) |
+| 2023 · 310 · I.5 | e49 · An Lão | Bài 8 lớp 12 của ba bộ sách, phần chống chiến lược Chiến tranh đặc biệt |
+| 2021 · 301 · I.1 | e50 · Việt Nam hóa chiến tranh | Bài 8 lớp 12 và [bối cảnh đàm phán Paris](https://www.qdnd.vn/tu-lieu-ho-so/ho-so/hanh-trinh-den-hiep-dinh-paris-1973-717204) |
+| 2022 · 301 · I.4 | e51 · Phước Long | [Quân đội nhân dân về chiến dịch Đường 14 – Phước Long](https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/nghe-thuat-quan-su/chien-dich-duong-14-phuoc-long-don-trinh-sat-chien-luoc-cho-thay-kha-nang-doi-pho-han-che-cua-my-806226) |
