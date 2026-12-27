@@ -16,7 +16,7 @@ export const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&': 
 export const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replaceAll('đ', 'd');
 export const href = name => root + (name === 'index' ? 'index.html' : 'pages/' + name + '.html');
 export const go = (name, query = '') => location.assign(href(name) + query);
-export const date = value => value ? new Intl.DateTimeFormat('vi-VN', {day:'2-digit',month:'2-digit',year:'numeric'}).format(new Date(value.length === 10 ? value+'T12:00:00' : value)) : 'Chưa có';
+export const date = value => value && value.length < 10 ? value.split('-').reverse().join('/') : value ? new Intl.DateTimeFormat('vi-VN', {day:'2-digit',month:'2-digit',year:'numeric'}).format(new Date(value.length === 10 ? value+'T12:00:00' : value)) : 'Chưa có';
 export const today = () => new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0,10);
 export const pad = n => String(n).padStart(2, '0');
 export const val = form => Object.fromEntries([...new FormData(form)].map(([k,v]) => [k, v.trim()]));
