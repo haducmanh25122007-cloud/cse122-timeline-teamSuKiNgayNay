@@ -44,6 +44,16 @@
   .dialog-body,.dialog-head { padding: 16px }
   .site-footer .actions { gap: 14px }
   th,td { padding: 11px; font-size: 13px }
+  .table-wrap thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+  .table-wrap table,.table-wrap tbody,.table-wrap tr { display: block }
+  .table-wrap tr { padding: 12px 14px; border-bottom: 1px solid var(--line) }
+  .table-wrap tr:last-child { border-bottom: 0 }
+  .table-wrap td { display: grid; align-items: center; grid-template-columns: minmax(70px,28%) minmax(0,1fr); gap: 10px; padding: 8px 0; border: 0; min-width: 0 }
+  .table-wrap td::before { content: attr(data-label); color: var(--sub); font-size: 11px; font-weight: 500 }
+  .table-wrap td .tag { justify-self: start }
+  .table-wrap .record-name { min-width: 0; flex-wrap: wrap; gap: 8px }
+  .table-wrap .record-name img { width: 88px; height: 55px }
+  .table-wrap td .actions { gap: 7px }
   .chart { font-size: 16px }
 }
 @media (max-width: 360px) {
