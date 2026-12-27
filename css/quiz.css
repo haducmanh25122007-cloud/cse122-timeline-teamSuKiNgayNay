@@ -1,0 +1,71 @@
+.quiz-hero { background: var(--blue); color: #fdf9ef; display: grid; grid-template-columns: 1.25fr 1fr; gap: 6%; align-items: center; padding: clamp(28px,4.4vw,65px); border-radius: 18px; position: relative; overflow: hidden; isolation: isolate }
+.quiz-hero::before { position: absolute; content:''; width: 540px; height: 540px; border: 1px solid #d5ba72; border-radius: 100%; left:-27%; top: 30%; box-shadow: 0 0 0 8px var(--blue),0 0 0 9px #d5ba72,0 0 0 22px var(--blue),0 0 0 25px #d5ba72; opacity: .16; z-index: -1 }
+.quiz-hero h2 { color: white; font-size: clamp(27px,3.3vw,46px) }
+.quiz-hero .eyebrow { color: #ffe2a1 }
+.quiz-hero .tag { color: white; border: 1px solid #ffffff55; background: #ffffff12 }
+.quiz-hero .primary { padding-inline: 24px; background: var(--card); color: var(--accent); border-color: var(--card) }
+.quiz-hero .primary:hover { background: var(--muted) }
+.exam-sheet { background: var(--paper); color: var(--ink); border-radius: 12px; padding: clamp(20px,2.2vw,32px); font-size: 14px; box-shadow: 5px 5px 0 #ac8640 }
+.exam-sheet .rowline { font: 900 22px/1.45 var(--serif); color: var(--accent) }
+.exam-sheet p { color: var(--sub) }
+.exam-layout { display: grid; grid-template-columns: minmax(0,1fr) 332px; gap: 26px; align-items: start }
+.answer-map { position: sticky; top: 18px; gap: 15px; padding: 22px }
+.answer-map .cluster { font-size: 11px; justify-content: space-between }
+.answer-map progress { width: 100%; height: 8px; accent-color: var(--success); border-radius: 5px; overflow: hidden; appearance: none }
+progress::-webkit-progress-bar { background: var(--muted) }
+progress::-webkit-progress-value { background: var(--success) }
+.question-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 8px }
+.question-grid button { border: 1px solid var(--line); background: var(--paper); text-align: center; border-radius: 7px; height: 38px; font-size: 13px; font-weight: 600; position: relative }
+.question-grid .answered { color: white; background: var(--success); border-color: var(--success) }
+.question-grid .flagged::after { content:''; position: absolute; top: -3px; right: -3px; transform: rotate(45deg); width: 10px; height: 10px; background: var(--gold); border: 1px solid var(--card) }
+.question-grid button[aria-current=step],.question-grid button:hover { outline: 2px solid var(--accent); outline-offset: 1px }
+.clock { padding: 12px 18px; font-size: 23px; font-weight: 600; font-variant-numeric: tabular-nums; border-radius: 12px; background: var(--muted) }
+.clock time { color: var(--accent) }
+.timed-exam .title-row { position: sticky; top: 0; padding: 10px 0; background: var(--paper); z-index: 3; align-items: center }
+.timed-exam .answer-map { top: 120px }
+.timed-exam #question { scroll-margin-top: 118px }
+@media(max-width:680px) {
+  .timed-exam .title-row { flex-wrap: nowrap; gap: 8px; margin-bottom: 14px }
+  .timed-exam .title-row .eyebrow { display:none }
+  .timed-exam h1 { font-size: 19px }
+  .timed-exam #question { scroll-margin-top: 68px }
+}
+.bronze { color: var(--bronze) }
+.choice { padding: 15px 17px; display: flex; align-items: baseline; gap: 13px; border-radius: 10px; background: var(--paper); cursor: pointer; border: 1px solid var(--line); font-weight: 400; font-size: 15px; color: var(--ink) }
+.choice input { position: relative; top: 3px }
+.choice:has(input:checked), .choice:hover { border-color: var(--accent); background: color-mix(in srgb,var(--red) 6%,var(--card)); color: var(--accent) }
+.choice:has(input:disabled) { cursor: default }
+#question legend, .review-row legend { color: var(--ink); font-weight: 600; font-size: 18px; line-height: 1.7; margin-bottom: 19px }
+.reading { margin: 0; border-left: 3px solid var(--gold); background: var(--paper); padding: 20px; font-size: 15px; line-height: 1.8 }
+.reading cite { font-size: 12px; color: var(--sub); margin-top: 10px; display: block }
+#question .statement legend,.review-row .statement legend { font-size: 15px; font-weight: 500; margin-bottom: 10px }
+.statement .choice { padding: 7px 18px; min-width: 110px }
+.review-row summary { cursor: pointer; color: var(--ink); font-weight: 500; font-size: 14px }
+.review-row .tag { margin-right: 8px }
+.review-row > .stack { margin-top: 18px }
+.task-choice { padding: 15px; border-radius: 10px; color: var(--sub); width: 100%; border: 1px solid transparent }
+.task-choice:hover,.task-choice[aria-pressed=true] { background: var(--muted); color: var(--accent); border-color: var(--line) }
+#essay { min-height: 275px; line-height: 1.8; font-size: 15px }
+@media(max-width: 900px) {
+  .exam-layout { grid-template-columns: minmax(0,1fr) }
+  .answer-map { position: static }
+  .quiz-hero { gap: 24px; grid-template-columns: 1fr 1fr }
+  .quiz-tabs .pill { font-size: 13px }
+  .quiz-tabs .icon { width: 17px }
+  #task-list { max-height: 310px; overflow: auto }
+  #task-list h2 { position: sticky; top: -20px; background: var(--card); padding-block: 10px }
+}
+@media(max-width:680px) {
+  .quiz-hero { grid-template-columns: minmax(0,1fr); padding: 23px }
+  .quiz-tabs .pill { padding: 8px 11px; font-size: 12px; gap: 6px }
+  .quiz-tabs .icon { display: none }
+  .clock { padding: 7px 14px; font-size: 19px }
+  .answer-map { padding: 17px }
+  #question legend,.review-row legend { font-size: 16px }
+  .choice { padding: 12px; font-size: 14px }
+  .statement .choice { min-width: 92px }
+  .reading { padding: 14px; font-size: 14px }
+  #question .button { font-size: 12px; padding-inline: 11px }
+  #question .eyebrow { font-size: 10px; letter-spacing: .08em }
+  #question .eyebrow::before { display: none }
+}
