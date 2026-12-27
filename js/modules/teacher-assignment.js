@@ -84,7 +84,7 @@ function bank(root) {
     <div id="question-bank" class="panel"></div>`;
   function draw() {
     const s=fold($('#search').value),type=$('#bank-type').value,year=$('#source-year').value;
-    const list=db.quizQuestions.filter(q=>fold(q.question+' '+q.source+' '+q.passage).includes(s) && (!type || type===q.type) && (!year || year===q.examCode || (q.examCode!=='GV' && String(q.examYear)===year))).sort((a,b)=>Number(b.examCode==='GV')-Number(a.examCode==='GV'));
+    const list=db.quizQuestions.filter(q=>fold(q.question+' '+q.source+' '+q.passage).includes(s) && (!type || type===q.type) && (!year || year===q.examCode || (!['GV','Tham khảo'].includes(q.examCode) && String(q.examYear)===year))).sort((a,b)=>Number(b.examCode==='GV')-Number(a.examCode==='GV'));
     $('#question-bank').innerHTML=`<div class="rowline"><h2>Ngân hàng câu hỏi</h2>${tag(list.length+' câu')}</div>`+ (list.map(q=>`<details class="list-item bank-item"><summary><span class="red small">${esc(q.source)} ${q.status!=='active'?' · Đã lưu trữ':''}</span><br>${esc(q.question)}</summary>
       <div class="stack-sm">${q.passage?`<p class="notice">${esc(q.passage)}<br><small>${esc(q.citation)}</small></p>`:''}
       <ol type="${q.type==='mcq'?'A':'a'}">${q.options.map(o=>`<li>${esc(o)}</li>`).join('')}</ol><strong>Đáp án · ${answerText(q,q.answer)}</strong><p>${esc(q.explanation)}</p>

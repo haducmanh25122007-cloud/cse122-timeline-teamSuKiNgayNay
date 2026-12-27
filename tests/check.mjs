@@ -1,3 +1,4 @@
+import path from 'node:path';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { photos } from '../js/photos.js';
@@ -50,7 +51,67 @@ for (const s of data.submissions) assert.ok(ids('users').has(s.userId) && ids('a
 const pages = ['index.html',...readdirSync('pages').filter(f=>f.endsWith('.html')).map(f=>'pages/'+f)].filter(existsSync);
 for (const file of pages) {
   const text = read(file);
-  assert.doesNotMatch(text,/sonw+s*=/i,file);
+  assert.doesNotMatch(text,/\son\w+\s*=/i,file);
   assert.match(text,/<main[ >]/); assert.match(text,/<footer[ >]/);
 }
-console.log('Đúng lược đồ, ảnh, nguồn, khóa ngoại, đáp án và đồ thị. '+pages.length+' trang HTML.');
+// Đối chiếu theo cột mã đề và số thứ tự gốc, kể cả khi chỉ lấy một số câu.
+for (const [year, code, answers] of [
+  [2021, '301', '1D 2A 3A 4B 5A 6B'],
+  [2022, '301', '1A 3D 4D 8B 9A 10A'],
+  [2023, '310', '1C 3D 5D 6B 9D 11A'],
+  [2024, '301', '2D 4C 5B 6B 9C 10D']
+]) {
+  const subset = data.quizQuestions.filter(q => q.examYear === year && q.examCode === code);
+  assert.equal(subset.map(q => q.number + 'ABCD'[q.answer]).join(' '), answers, String(year));
+}
+const paper = data.quizQuestions.filter(q => q.examCode === '0801');
+assert.equal(paper.filter(q => q.type === 'mcq').length, 24);
+assert.equal(paper.filter(q => q.type === 'tf').length, 4);
+assert.equal(new Set(paper.map(q => q.periodId)).size, 6);
+assert.equal(data.quizQuestions.length, 60);
+assert.equal(data.periods.length, 6);
+assert.equal(new Set(data.timelines.flatMap(t => t.eventIds)).size, events.size);
+assert.equal(new Set(data.quizQuestions.map(q => [q.examYear, q.examCode, q.type, q.number].join('-'))).size, 60);
+for (const c of data.causalityLinks) {
+  const day = id => data.events.find(e => e.id === id).date;
+  assert.ok(day(c.fromEventId) <= day(c.toEventId), c.id);
+}
+for (const e of data.events) {
+  const period = data.periods.find(p => p.id === e.periodId);
+  assert.ok(period.start <= e.year && e.year <= period.end, e.id);
+}
+assert.equal(pages.length, 23);
+function target(file, ref) {
+  if (!ref || /^(https?:|data:|#)/i.test(ref)) return;
+  const resolved = path.resolve(path.dirname(file), decodeURIComponent(ref.split(/[?#]/)[0]));
+  assert.ok(resolved.startsWith(process.cwd() + path.sep) && existsSync(resolved), file + ' → ' + ref);
+}
+for (const file of pages) {
+  const html = read(file);
+  assert.match(html, /<html lang="vi">/);
+  assert.match(html, /bootstrap@6\.0\.0-alpha\.2\/dist\/css\/bootstrap\.min\.css/);
+  const mod = html.match(/data-module="([\w-]+)"/)[1];
+  assert.ok(existsSync('js/modules/' + mod + '.js'), mod);
+  for (const [, ref] of html.matchAll(/(?:src|href)="([^"]+)"/g)) target(file, ref);
+}
+const cssFiles = readdirSync('css').filter(f => f.endsWith('.css')).map(f => 'css/' + f);
+const modules = readdirSync('js', { recursive: true }).filter(f => f.endsWith('.js')).map(f => 'js/' + f);
+for (const f of cssFiles) {
+  for (const [, ref] of read(f).matchAll(/url\(['"]?([^)'"\s]+)['"]?\)/g)) target(f, ref);
+}
+for (const f of modules) {
+  assert.doesNotMatch(read(f), /\son(?:click|input|change|load|error|submit)\s*=/i, f);
+  for (const [, ref] of read(f).matchAll(/from\s+['"]([^'"]+)['"]/g)) target(f, ref);
+}
+const tokens = new Set([...read('css/tokens.css').matchAll(/(--[\w-]+)\s*:/g)].map(m => m[1]));
+const used = new Set([...cssFiles.concat(modules).map(read).join('\n').matchAll(/var\(\s*(--[\w-]+)/g)].map(m => m[1]));
+assert.deepEqual([...tokens].filter(t => !used.has(t)), [], 'Biến :root thừa');
+for (const dir of ['docs', 'design', 'design/mockups', '.']) {
+  if (!existsSync(dir)) continue;
+  for (const name of readdirSync(dir).filter(f => f.endsWith('.md'))) {
+    const file = path.join(dir, name);
+    for (const [, ref] of read(file).matchAll(/\]\(([^)]+)\)/g)) target(file, ref);
+  }
+}
+console.log('Lược đồ, nguồn, đáp án, khóa ngoại, ảnh, đồ thị và liên kết hợp lệ.');
+console.log(pages.length, 'trang HTML ·', tokens.size, 'biến :root đều được dùng.');

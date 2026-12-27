@@ -154,5 +154,29 @@ dialog.large { width: min(940px,94vw) }
 .error-text:empty { display: none }
 #gallery .frame { width: 100% }
 #gallery .frame > span { color: white; background: #1c100b99; border-radius: 50%; position: absolute; bottom: 12px; right: 12px; padding: 9px; display: flex }
-.lightbox { display: grid; gap: 18px }
-.lightbox img { width: 100%; max-height: 59dvh; object-fit: contain; background: #100f0d; border-radius: 9px }
+dialog.photo-viewer {
+  width: 100%; max-width: none; height: 100dvh; max-height: none;
+  border: 0; border-radius: 0; background: var(--paper); overscroll-behavior: contain;
+}
+.photo-viewer .dialog-head { padding: 10px var(--gutter) }
+.photo-viewer .dialog-body { padding: 12px var(--gutter) 20px }
+.lightbox { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: auto; width: min(100%,1550px) }
+.lightbox figure { width: 100%; margin: 0 }
+.photo-nav { justify-content: center; order: -1; font-variant-numeric: tabular-nums }
+.photo-nav small { font-size: 12px }
+.photo-nav .icon-btn[aria-pressed=true] { color: #fff; background: var(--red) }
+.photo-stage {
+  display: flex; border-radius: 9px; width: 100%; background: #100f0d;
+  height: max(220px,100dvh - 245px); overflow: auto; overscroll-behavior: contain;
+}
+.photo-stage img { margin: auto; width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in }
+.photo-stage.original-size img { flex: none; max-width: none; max-height: none; cursor: zoom-out }
+.lightbox figcaption { max-width: 96ch; margin: auto; text-align: center }
+.lightbox .caption { font-size: 14px; margin-bottom: 6px }
+@media (max-width: 680px) {
+  .photo-stage { height: max(210px, 100dvh - 340px) }
+  .photo-nav { gap: 8px }
+  .photo-nav .icon-btn { width: 38px; min-height: 38px }
+  .photo-nav small { font-size: 11px }
+  .lightbox .caption { font-size: 13px }
+}

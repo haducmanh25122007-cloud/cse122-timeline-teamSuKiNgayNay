@@ -1,0 +1,43 @@
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { chromium } from 'playwright';
+
+const root = process.cwd();
+const mime = { '.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.json':'application/json',
+  '.svg':'image/svg+xml', '.jpg':'image/jpeg', '.png':'image/png', '.woff2':'font/woff2', '.md':'text/plain' };
+export const base = 'http://127.0.0.1:8080/';
+export async function start() {
+  const server = createServer(async(req,res)=>{
+    try {
+      const rel = decodeURIComponent(new URL(req.url,base).pathname.slice(1)) || 'index.html';
+      const file = path.resolve(root,rel);
+      if(!file.startsWith(root+path.sep) || !mime[path.extname(file)])throw Error();
+      const body=await readFile(file);
+      res.writeHead(200, {'Content-Type':mime[path.extname(file)],'Content-Length':body.length});
+      res.end(body);
+    } catch { res.writeHead(404);res.end(); }
+  });
+  const listen=port=>new Promise((resolve,reject)=>{
+    server.once('error',reject);
+    server.listen(port,'127.0.0.1',()=>{server.off('error',reject); resolve();});
+  });
+  try {await listen(8080);} catch (e) {
+    if(e.code!=='EADDRINUSE') throw e;
+    await listen(0);
+  }
+  const address=server.address();
+  const target=`http://127.0.0.1:${address.port}/`;
+  console.log('Chrome',base,'→',target);
+  let browser;
+  try { browser=await chromium.launch({channel:'chrome',headless:true}); }
+  catch { try {browser=await chromium.launch({headless:true});}catch(e){server.close();throw e;} }
+  async function context(opts={}) {
+    const ctx=await browser.newContext({locale:'vi-VN',reducedMotion:'reduce',viewport:{width:1440,height:960},...opts});
+    // Chỉ chuyển yêu cầu của phiên QA khi cổng 8080 đã được ứng dụng khác sử dụng.
+    if(target!==base)await ctx.route(base+'**',r=>r.continue({url:r.request().url().replace(base,target)}));
+    return ctx;
+  }
+  async function close(){await browser.close();server.closeAllConnections();server.close();}
+  return {browser,context,close,target};
+}

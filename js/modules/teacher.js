@@ -26,6 +26,7 @@ function eventEditor(row,after) {
     ${field('periodId','Chủ đề',e.periodId,active('periods').map(p=>[p.id,p.short]))}
     ${field('figures','Nhân vật và lực lượng',e.figures,'text','required maxlength="240"')}
     ${field('image','Ảnh từ kho tư liệu',e.image,photoList())}
+    ${field('photoNote','Bối cảnh của ảnh (nếu cần)',e.photoNote,'text','maxlength="350"','full')}
     <div class="full cluster">${btn('Tóm tắt bằng AI','id="suggest"','spark','button mini')}</div>
     ${field('summary','Tóm tắt',e.summary,'textarea','required maxlength="1300"','full')}
     ${field('detail','Diễn biến',e.detail,'textarea','required maxlength="6000"')}

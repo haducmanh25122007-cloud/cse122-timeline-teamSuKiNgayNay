@@ -52,7 +52,7 @@ function menu(mode='exam') {
     let subset=[];
     function filter() {
       const f=Object.fromEntries(new FormData($('#filters')));
-      subset=bank.filter(q=>(!f.period||q.periodId===f.period) && (!f.year || (f.year==='ref'?q.examCode==='Tham khảo':f.year==='teacher'?q.examCode==='GV':String(q.examYear)===f.year && q.examCode!=='GV')) && (!f.type||q.type===f.type) && (!f.book||q.textbookRefs[f.book] && byId('periods',q.periodId).books.includes(f.book)));
+      subset=bank.filter(q=>(!f.period||q.periodId===f.period) && (!f.year || (f.year==='ref'?q.examCode==='Tham khảo':f.year==='teacher'?q.examCode==='GV':String(q.examYear)===f.year && !['GV','Tham khảo'].includes(q.examCode))) && (!f.type||q.type===f.type) && (!f.book||q.textbookRefs[f.book] && byId('periods',q.periodId).books.includes(f.book)));
       $('#match-count').textContent=subset.length+' câu phù hợp';$('#practice').disabled=!subset.length;
     }
     filter();$('#filters').addEventListener('change',filter);$('#practice').addEventListener('click',()=>{const book=$('#book').value;begin('practice',subset);session.book=book;saveAttempt();paint();});
@@ -103,12 +103,13 @@ function paint() {
   $('#numbers').innerHTML=navGrid();$('#progress-text').textContent=completed()+' / '+questions.length+' câu';$('#progress').value=completed();
 }
 function tick() {
-  if (!session.end || locked) return;
+  if (!session?.end || locked) return;
   const left=Math.max(0,Math.ceil((session.end-Date.now())/1000));
-  const clock=$('#timer'); if(!clock) return;
+  const clock=$('#timer');
+  if(!left) { $('dialog[open]')?.close();finish();return; }
+  if(!clock)return;
   clock.textContent=pad(Math.floor(left/60))+':'+pad(left%60);
   if(left<300) clock.classList.add('red');
-  if(!left) { $('dialog[open]')?.close();finish(); }
 }
 function run() {
   locked=false;clearInterval(timer);
@@ -154,7 +155,13 @@ function resume() {
   if(session.end && session.end<=Date.now()){run();return true;}
   if(params.get('paused')!=='1'){run();return true;}
   main.innerHTML=`<div class="wrap within">${heading('Phiên học','Bài đang làm','Bạn đã trả lời '+completed()+'/'+questions.length+' câu. '+(session.end?'Đồng hồ vẫn đang chạy.':''))}<div class="actions">${btn('Tiếp tục','id="resume"','play','button primary')}${btn('Nộp bài','data-finish','send')}</div></div>`;
-  $('#resume').addEventListener('click',()=>{history.replaceState({},'','?mode='+session.mode);run();});return true;
+  if(session.end) {
+    const counter=document.createElement('time');
+    counter.id='timer';counter.className='clock';counter.setAttribute('role','timer');
+    $('main .actions').before(counter);
+    timer=setInterval(tick,500);tick();
+  }
+  $('#resume')?.addEventListener('click',()=>{history.replaceState({},'','?mode='+session.mode);run();});return true;
 }
 export function render() {
   key='skn.attempt.'+current().id;
@@ -169,6 +176,7 @@ export function render() {
   on(main,'click','#flag',()=>{const id=questions[session.index].id;session.flags=session.flags.includes(id)?session.flags.filter(v=>v!==id):[...session.flags,id];saveAttempt();paint();});
   on(main,'change','[data-answer]',el=>{
     if(!session || locked)return;
+    if(session.end && Date.now()>=session.end){tick();return;}
     const q=questions[session.index];
     if(q.type==='tf'){const answers=session.answers[q.id] ||= Array(4).fill(null);answers[Number(el.dataset.answer)]=el.value==='1';}
     else session.answers[q.id]=Number(el.value);
