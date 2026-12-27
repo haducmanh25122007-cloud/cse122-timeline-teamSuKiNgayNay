@@ -45,7 +45,7 @@ export function field(name, title, value = '', type = 'text', attr = 'required',
     ? `<textarea ${common}>${esc(value)}</textarea>` : `<input type="${type}" ${common} value="${esc(value)}">`;
   return `<div class="field ${cls}"><label for="${name}">${esc(title)}</label>${control}</div>`;
 }
-export const table = (headers, rows) => `<div class="table-wrap" tabindex="0" role="region" aria-label="Bảng dữ liệu"><table><thead><tr>${headers.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+export const table = (headers, rows) => `<div class="table-wrap" tabindex="0" role="region" aria-label="Bảng dữ liệu"><table><thead><tr>${headers.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map((c,i) => `<td data-label="${esc(headers[i])}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 export function on(parent, event, selector, handler) {
   parent.addEventListener(event, e => {
     const node = e.target.closest(selector);
