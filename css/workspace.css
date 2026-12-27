@@ -1,0 +1,60 @@
+.dash-grid,.event-spread { display: grid; align-items: start; grid-template-columns: minmax(0,1.45fr) minmax(0,1fr); gap: 26px }
+.panel h2 { font-size: clamp(20px,1.7vw,26px) }
+.lesson-banner { border-radius: var(--radius); overflow: hidden; position: relative; background: var(--blue); min-height: 300px; display: flex; align-items: end; isolation: isolate }
+.lesson-banner img,.lesson-banner::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2 }
+.lesson-banner::after { content:''; background: linear-gradient(80deg,#180e09ed,#180e09aa 58%,#180e0917); z-index: -1 }
+.lesson-banner > div { padding: clamp(24px,3vw,40px); max-width: 610px; color: white }
+.lesson-banner h2 { color: white; margin-block: 13px 8px }
+.lesson-banner .eyebrow { color: #ffe7af }
+.lesson-banner p { font-size: 14px; line-height: 1.7; margin-bottom: 22px }
+.task { color: var(--ink) }
+.task:hover { text-decoration: none }
+.event-spread { grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: clamp(24px,4vw,58px) }
+.event-spread .frame { width: 100%; aspect-ratio: 1.5 }
+.event-spread .frame span { position: absolute; right: 14px; bottom: 14px; color: white; background: #1f160eaa; border-radius: 50%; padding: 12px; line-height: 1 }
+.event-spread .intro { font-size: 17px; line-height: 1.8 }
+.event-spread .list-item { padding-block: 10px }
+.rail-row { display: flex; align-items: center; gap: 8px }
+.rail { --scale: 1; flex: 1; min-width: 0; overflow: auto; position: relative; display: flex; padding-block: 4px 17px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; user-select: none; cursor: grab; overscroll-behavior: contain }
+.rail:active { cursor: grabbing }
+.rail .empty { width: 100% }
+.milestone { flex: 0 0 var(--tile,181px); padding-inline: 9px; display: flex; flex-direction: column; align-items: stretch; position: relative; gap: 10px; font-size: 13px; line-height: 1.5; color: var(--sub) }
+.milestone img { width: 100%; height: calc(80px * var(--scale)); border-radius: 7px; pointer-events: none; opacity: .82; filter: saturate(.72) }
+.milestone time { font: 900 21px/1.35 var(--serif); text-align: center; letter-spacing: -.035em }
+.milestone .dot { height: 12px; width: 12px; border-radius: 50%; margin-inline: auto; background: var(--gold); box-shadow: 0 0 0 4px var(--card); position: relative }
+.milestone::before { position: absolute; content:''; left: 0; right: 0; height: 2px; background: var(--line); top: 43px }
+.milestone[aria-pressed=true] .dot { background: var(--red); box-shadow: 0 0 0 3px var(--card),0 0 0 4px var(--red) }
+.milestone[aria-pressed=true],.milestone:hover,.milestone[aria-pressed=true] time { color: var(--accent) }
+.milestone[aria-pressed=true] img,.milestone:hover img { opacity: 1; filter: none; outline: 2px solid var(--accent); outline-offset: 2px }
+.milestone strong { text-align: center }
+.rail.vertical { display: grid; grid-template-columns: 1fr; max-height: 408px; align-content: start }
+.vertical .milestone { display: grid; align-items: center; grid-template-columns: 60px 16px calc(135px * var(--scale)) 1fr; gap: 18px; padding-block: 13px }
+.vertical .milestone::before { width: 2px; height: 100%; top: 0; left: 94px }
+.vertical .milestone strong { text-align: left; font-size: 16px }
+#scale { min-width: 47px; font-size: 13px; text-align: center }
+#ai-text { min-height: 168px }
+#saved-note, .preserve { white-space: pre-line }
+@media(max-width:1020px) {
+  .dash-grid { grid-template-columns: 1fr }
+  .event-spread { grid-template-columns: minmax(0,1fr) minmax(0,1.1fr) }
+  .event-spread .intro { font-size: 15px }
+  .chart { max-height: 330px }
+}
+@media(max-width:760px) {
+  .event-spread,.dash-grid { grid-template-columns: minmax(0,1fr) }
+  .event-spread > .stack:first-child { display: contents }
+  .event-spread aside { order: 3 }
+  .timeline-panel { padding: 15px }
+  .timeline-panel .filters .field { flex-basis: 132px }
+  .timeline-panel .filters .search { flex-basis: 100% }
+  .rail-row { gap: 2px }
+  .rail-row .icon-btn { min-height: 36px; width: 29px; border: 0 }
+  .milestone { flex-basis: var(--tile,153px) }
+  .vertical .milestone { grid-template-columns: 50px 12px 1fr; gap: 9px; padding-inline: 0 }
+  .vertical .milestone img { grid-column: 3; height: calc(60px * var(--scale)) }
+  .vertical .milestone strong { grid-column: 3; font-size: 13px }
+  .vertical .milestone::before { left: 64px }
+  .milestone time { font-size: 18px }
+  .horizontal .milestone::before { top: 39px }
+  .lesson-banner { min-height: 250px }
+}
