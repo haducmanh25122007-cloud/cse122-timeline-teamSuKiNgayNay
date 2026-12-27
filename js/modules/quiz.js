@@ -1,0 +1,186 @@
+import { $, $$, main, params, href, esc, heading, link, btn, field, on, empty, icon, tag, pad, date, books, bookNames, modal, toast, events } from '../ui.js';
+import { db, save, active, byId, uid } from '../api.js';
+import { current } from '../auth.js';
+import { bars } from './charts.js';
+import { grade, perfect, score, full, answered, answerText } from './scoring.js';
+
+let session, questions, timer, key, bank, locked = false;
+const ownResults=()=>db.quizResults.filter(r=>r.userId===current().id).sort((a,b)=>b.createdAt.localeCompare(a.createdAt));
+const names = {exam:'Thi thử',practice:'Luyện tập',review:'Ôn câu sai',history:'Lịch sử & câu sai'};
+const examSet = () => active('quizQuestions').filter(q=>q.examCode==='0801').sort((a,b)=>a.type.localeCompare(b.type)||a.number-b.number);
+function wrongList() {
+  const seen=new Set(), list=[];
+  for(const r of ownResults()) for(const id of r.questionIds){
+    if(seen.has(id)) continue;
+    seen.add(id);const q=bank.find(x=>x.id===id);
+    if(q && !perfect(q,r.answers[id]))list.push(q);
+  }
+  return list;
+}
+function saveAttempt() { localStorage.setItem(key,JSON.stringify(session)); }
+function begin(mode,list) {
+  if(!list.length) return toast('Hãy chọn một bộ câu hỏi có dữ liệu.');
+  if(mode==='exam' && list.length!==28)return toast('Đề 0801 chưa đủ 28 câu. Hãy khôi phục dữ liệu mẫu.');
+  const now=Date.now();
+  session={token:uid(),mode,ids:list.map(q=>q.id),answers:{},flags:[],index:0,started:now,end:mode==='exam'?now+3000000:null};
+  questions=list;saveAttempt();run();
+}
+function tabs(mode) {
+  return `<nav class="quiz-tabs cluster" aria-label="Chế độ ôn tập">${[['exam','clock'],['practice','book'],['history','reset']].map(([id,glyph])=>btn(names[id],`data-tab="${id}" aria-pressed="${mode===id}"`,glyph,'pill')).join('')}</nav>`;
+}
+function menu(mode='exam') {
+  clearInterval(timer);
+  history.replaceState({},'','?mode='+mode);
+  const results=ownResults();const exams=results.filter(r=>r.mode==='exam');
+  main.innerHTML=`<div class="wrap within">${heading('Phòng luyện thi','Ôn thi tốt nghiệp THPT','Lịch sử · Chương trình GDPT 2018',tabs(mode))}<div id="mode-body" class="stack-lg"></div></div>`;
+  const body=$('#mode-body');
+  if(mode==='exam') {
+    body.innerHTML=`<section class="quiz-hero"><div class="stack"><div class="eyebrow">Đề chính thức năm 2025 · Mã 0801</div><h2>Sẵn sàng thử sức?</h2><p>Hoàn thành hai phần trong 50 phút. Bạn có thể đánh dấu câu cần xem lại và quay về bất kỳ câu nào trước khi nộp.</p>
+      <div class="cluster">${tag('50 phút') }${tag('28 câu')}${tag('Thang điểm 10')}</div><div>${btn('Bắt đầu thi thử','id="begin"','play','button primary')}</div></div>
+      <div class="exam-sheet"><div class="rowline"><strong>Cấu trúc bài thi</strong>${icon('quiz')}</div><div class="list-item stack-sm"><strong>Phần I · 6 điểm</strong><p>24 câu chọn một trong bốn phương án. Mỗi câu đúng được 0,25 điểm.</p></div><div class="list-item stack-sm"><strong>Phần II · 4 điểm</strong><p>4 câu đúng/sai. Đúng 1, 2, 3 hoặc 4 ý trong một câu lần lượt được 0,1, 0,25, 0,5 hoặc 1 điểm.</p></div></div></section>
+      <section class="grid3">${[['Lượt thi thử',exams.length],['Điểm cao nhất',exams.length?Math.max(...exams.map(r=>r.score))+'/10':'—'],['Câu cần ôn',wrongList().length]].map(([k,v])=>`<div class="panel stack-sm"><span class="sub">${k}</span><h2>${v}</h2></div>`).join('')}</section>
+      <p class="sub small">Đề giữ thứ tự câu và phương án của mã 0801. Đoạn trích và bảng dẫn liệu được lược thuật, có ghi xuất xứ. Đồng hồ tiếp tục chạy khi đóng hoặc tải lại trang.</p>`;
+    $('#begin').addEventListener('click',()=>begin('exam',examSet()));
+  } else if(mode==='practice') {
+    const years=[...new Set(bank.filter(q=>q.examCode!=='GV').map(q=>String(q.examYear)))].sort().reverse();
+    body.innerHTML=`<section class="panel stack"><div class="stack-sm"><h2>Luyện theo nội dung</h2><p class="sub">Sau khi chọn đủ đáp án, bạn sẽ thấy lời giải và liên kết đến mốc tương ứng.</p></div>
+      <form id="filters" class="grid2">${field('period','Chủ đề',params.get('period'),[['','Tất cả chủ đề'],...active('periods').map(p=>[p.id,p.short])],'')}
+      ${field('year','Năm thi','',[['','Tất cả các năm'],...years.map(y=>[y,y]),['ref','Đề tham khảo 2025'],['teacher','Câu do giáo viên duyệt']],'')}
+      ${field('book','Bộ sách',localStorage.getItem('skn.book.'+current().id),[['','Cả ba bộ'],...books()],'')}
+      ${field('type','Dạng câu hỏi','',[['','Cả hai phần'],['mcq','Nhiều lựa chọn'],['tf','Đúng / Sai']],'')}</form>
+      <div class="rowline"><div id="match-count" aria-live="polite"></div>${btn('Bắt đầu luyện','id="practice"','play','button primary')}</div></section><div class="panel stack-sm"><h3>Học theo sách của bạn</h3><p class="sub">Các bộ có nhiều nội dung chung. Chọn bộ sách sẽ hiển thị đúng số bài của bộ đó bên cạnh lời giải. Các câu trước năm 2025 được nối với bài học tương ứng trong chương trình mới.</p></div>`;
+    let subset=[];
+    function filter() {
+      const f=Object.fromEntries(new FormData($('#filters')));
+      subset=bank.filter(q=>(!f.period||q.periodId===f.period) && (!f.year || (f.year==='ref'?q.examCode==='Tham khảo':f.year==='teacher'?q.examCode==='GV':String(q.examYear)===f.year && !['GV','Tham khảo'].includes(q.examCode))) && (!f.type||q.type===f.type) && (!f.book||q.textbookRefs[f.book] && byId('periods',q.periodId).books.includes(f.book)));
+      $('#match-count').textContent=subset.length+' câu phù hợp';$('#practice').disabled=!subset.length;
+    }
+    filter();$('#filters').addEventListener('change',filter);$('#practice').addEventListener('click',()=>{const book=$('#book').value;begin('practice',subset);session.book=book;saveAttempt();paint();});
+  } else {
+    const missed=wrongList();
+    body.innerHTML=`<section class="panel rowline"><div class="stack-sm"><h2>${missed.length} câu cần ôn lại</h2><p class="sub">Danh sách tính theo lần trả lời gần nhất của mỗi câu, gồm cả câu bỏ trống.</p></div>${btn('Ôn lại câu sai','id="review" '+(!missed.length?'disabled':''),'reset','button primary')}</section>
+      <section class="panel stack"><h2>Lịch sử làm bài</h2><div>${results.map(r=>`<div class="list-item rowline"><div class="grow"><strong>${names[r.mode]} · ${r.questionIds.length} câu</strong><p class="small sub">${date(r.createdAt)} · ${new Date(r.createdAt).toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})}</p></div>${tag(r.score+'/10',r.score>=8?'good':'warn')}${btn('Xem kết quả',`data-result="${esc(r.id)}"`,'right','button mini')}</div>`).join('')||empty('Chưa có kết quả','Hãy hoàn thành một bài luyện hoặc thi thử.')}</div></section>`;
+    $('#review').addEventListener('click',()=>begin('review',missed));
+  }
+}
+function source(q, book='') {
+  const refs=Object.entries(q.textbookRefs).filter(([k])=>!book||k===book).map(([k,v])=>`<span>${esc(k==='CD'?'Cánh diều':k)} · ${esc(v)}</span>`).join('');
+  return `<div class="stack-sm small sub"><div class="cluster">${refs}</div><div>${q.sourceUrl && /^https:\/\//.test(q.sourceUrl)?`<a href="${esc(q.sourceUrl)}" target="_blank" rel="noopener">${esc(q.source)} ↗</a>`:esc(q.source)}</div></div>`;
+}
+function feedback(q,a,book='') {
+  return `<section class="notice stack-sm ${perfect(q,a)?'':'problem'}"><strong>${perfect(q,a)?'Chính xác':'Cần xem lại'} · ${score(q,a)}/${full(q)} điểm</strong>
+    <span>Bạn chọn <b>${answerText(q,a)}</b> · Đáp án <b>${answerText(q,q.answer)}</b></span><p>${esc(q.explanation)}</p>${source(q,book)}
+    <div>${link(href('student-timeline')+'?event='+encodeURIComponent(q.relatedEventId),'Xem mốc này trên Trục thời gian','arrow','text-link')}</div></section>`;
+}
+function task(q,a,disabled=false) {
+  const option=(value,text,checked,sub='')=>{
+    const id=`ans-${q.id}-${sub}-${value}`;
+    return `<label class="choice" for="${id}"><input id="${id}" type="radio" name="ans-${q.id}-${sub}" data-answer="${sub}" value="${value}" ${checked?'checked':''} ${disabled?'disabled':''}><span>${esc(text)}</span></label>`;
+  };
+  return `<div class="stack">${q.passage?`<blockquote class="reading"><p>${esc(q.passage)}</p><cite>${esc(q.citation)}</cite></blockquote>`:''}
+    <fieldset class="stack"><legend>${esc(q.question)}</legend>
+    ${q.type==='mcq'?`<div class="stack-sm">${q.options.map((o,i)=>option(i,'ABCD'[i]+'. '+o,a===i)).join('')}</div>`:
+      q.options.map((o,i)=>`<fieldset class="statement"><legend>${'abcd'[i]}) ${esc(o)}</legend><div class="actions">${option(1,'Đúng',a?.[i]===true,i)}${option(0,'Sai',a?.[i]===false,i)}</div></fieldset>`).join('')}
+    </fieldset></div>`;
+}
+function navGrid() {
+  return ['mcq','tf'].map(type=>{
+    const rows=questions.map((q,i)=>({q,i})).filter(x=>x.q.type===type);
+    if(!rows.length)return '';
+    return `<section class="stack-sm"><strong class="small">${type==='mcq'?'Phần I · Lựa chọn':'Phần II · Đúng / Sai'}</strong><div class="question-grid">${rows.map(({q,i},j)=>`<button type="button" data-idx="${i}" aria-label="Câu ${i+1}${answered(q,session.answers[q.id])?', đã làm':''}${session.flags.includes(q.id)?', đánh dấu':''}" aria-current="${session.index===i?'step':'false'}" class="${answered(q,session.answers[q.id])?'answered':''} ${session.flags.includes(q.id)?'flagged':''}">${j+1}</button>`).join('')}</div></section>`;
+  }).join('');
+}
+function completed(){return questions.filter(q=>answered(q,session.answers[q.id])).length;}
+function paint() {
+  const i=session.index, q=questions[i], a=session.answers[q.id];
+  const reveal=session.mode!=='exam' && answered(q,a);
+  const flagged=session.flags.includes(q.id);
+  $('#question').innerHTML=`<header class="rowline"><div class="eyebrow">${q.type==='mcq'?'Phần I':'Phần II'} · Câu ${questions.slice(0,i+1).filter(x=>x.type===q.type).length}</div>
+    ${btn(flagged?'Đã đánh dấu':'Đánh dấu',`id="flag" aria-pressed="${flagged}"`,'pin','button mini')}</header>
+    <small class="sub">${esc(q.source)}</small>${task(q,a,reveal)}${reveal?feedback(q,a,session.book):''}
+    <div class="rowline">${btn('Câu trước','id="previous" '+(i===0?'disabled':''),'left')}
+    ${i===questions.length-1?btn('Nộp bài','data-finish','send','button primary'):btn('Câu tiếp theo','id="next"','arrow','button primary')}</div>`;
+  $('#numbers').innerHTML=navGrid();$('#progress-text').textContent=completed()+' / '+questions.length+' câu';$('#progress').value=completed();
+}
+function tick() {
+  if (!session?.end || locked) return;
+  const left=Math.max(0,Math.ceil((session.end-Date.now())/1000));
+  const clock=$('#timer');
+  if(!left) { $('dialog[open]')?.close();finish();return; }
+  if(!clock)return;
+  clock.textContent=pad(Math.floor(left/60))+':'+pad(left%60);
+  if(left<300) clock.classList.add('red');
+}
+function run() {
+  locked=false;clearInterval(timer);
+  main.innerHTML=`<div class="wrap within">${heading('Lịch sử · THPT',session.mode==='exam'?'Thi thử · Mã 0801':names[session.mode],'',session.end?'<div class="clock flex">'+icon('clock')+'<time id="timer" role="timer"></time></div>':'')}
+    <div class="exam-layout"><article id="question" class="panel stack"></article><aside class="panel stack answer-map"><div class="rowline"><strong>Tiến độ</strong><small id="progress-text"></small></div>
+    <progress id="progress" max="${questions.length}" value="0"></progress><div id="numbers" class="stack"></div>
+    <div class="cluster small sub"><span>● Đã làm</span><span>○ Chưa làm</span><span class="bronze">◆ Đánh dấu</span></div>
+    ${btn('Nộp bài','data-finish','send','button primary')}${btn('Lưu và trở về','id="pause"','left','text-link')}</aside></div></div>`;
+  if(session.end) main.classList.add('timed-exam');
+  paint();if(session.end){timer=setInterval(tick,500);tick();}
+}
+function confirmFinish() {
+  const d=modal('Nộp bài?',`<p>Bạn đã trả lời đủ ${completed()}/${questions.length} câu và đánh dấu ${session.flags.length} câu. Sau khi nộp, bạn có thể xem lời giải.</p><div class="actions">${btn('Làm tiếp','data-close')}${btn('Xác nhận nộp','id="yes"','check','button primary')}</div>`);
+  $('#yes',d).addEventListener('click',()=>{d.close();finish();});
+}
+async function finish() {
+  if(locked) return;
+  locked=true;clearInterval(timer);main.classList.remove('timed-exam');
+  try {
+    let result=db.quizResults.find(r=>r.token===session.token);
+    if(!result)result=await save('quizResults',{token:session.token,questionIds:session.ids,userId:current().id,answers:session.answers,mode:session.mode,score:grade(questions,session.answers),duration:Math.round((Math.min(Date.now(),session.end || Date.now())-session.started)/1000)});
+    localStorage.removeItem(key);session=null;report(result);
+  }catch(err){ main.innerHTML=`<div class="wrap within"><h1>Bài làm đã khóa</h1>${empty('Chưa lưu được kết quả',err.message,btn('Thử lại','id="retry-save"'))}</div>`;$('#retry-save').addEventListener('click',()=>{locked=false;finish();}); }
+}
+function report(r) {
+  const list=r.questionIds.map(id=>byId('quizQuestions',id)).filter(Boolean);
+  const groups=active('periods').map(p=>{
+    const rows=list.filter(q=>q.periodId===p.id);return [p.short,rows.length?Math.round(grade(rows,r.answers)*10):null];
+  });
+  const strong=groups.filter(([,n])=>n!==null && n>=75).map(([t])=>t);
+  const weak=groups.filter(([,n])=>n!==null && n<75).map(([t])=>t);
+  main.innerHTML=`<div class="wrap within">${heading('Kết quả · '+names[r.mode],'Bạn đạt '+r.score+'/10 điểm',date(r.createdAt)+' · '+list.filter(q=>perfect(q,r.answers[q.id])).length+' / '+list.length+' câu đúng trọn vẹn',tabs('history'))}
+    <div class="stack-lg"><section class="panel grid2"><div class="stack"><h2>Phân tích theo chủ đề</h2>${bars(groups.filter(([,n])=>n!==null),'Tỉ lệ điểm đạt được')}<small class="sub">Chỉ hiển thị chủ đề có câu hỏi trong lượt làm bài này.</small></div>
+      <div class="stack"><div class="inset stack-sm"><h3>Điểm mạnh</h3><p>${esc(strong.join(' · ')||'Chưa có chủ đề đạt 75% số điểm.')}</p></div><div class="notice stack-sm"><h3>Nên ôn thêm</h3><p>${esc(weak.join(' · ')||'Bạn đã đạt ít nhất 75% ở các chủ đề có trong bài.')}</p></div><div>${btn('Ôn các câu sai','data-tab="history"','reset','button primary')}</div></div></section>
+      <section class="panel stack"><h2>Đáp án và lời giải</h2><div>${list.map(q=>`<details class="list-item review-row"><summary>${tag(perfect(q,r.answers[q.id])?'Đúng':'Xem lại',perfect(q,r.answers[q.id])?'good':'warn')} ${esc(q.source)}</summary><div class="stack">${task(q,r.answers[q.id],true)}${feedback(q,r.answers[q.id])}</div></details>`).join('')}</div></section></div></div>`;
+  window.scrollTo(0,0);
+}
+function resume() {
+  session=JSON.parse(localStorage.getItem(key)||'null');
+  if(!session)return false;
+  questions=session.ids.map(id=>byId('quizQuestions',id)).filter(Boolean);
+  if(questions.length!==session.ids.length){localStorage.removeItem(key);return false;}
+  if(session.end && session.end<=Date.now()){run();return true;}
+  if(params.get('paused')!=='1'){run();return true;}
+  main.innerHTML=`<div class="wrap within">${heading('Phiên học','Bài đang làm','Bạn đã trả lời '+completed()+'/'+questions.length+' câu. '+(session.end?'Đồng hồ vẫn đang chạy.':''))}<div class="actions">${btn('Tiếp tục','id="resume"','play','button primary')}${btn('Nộp bài','data-finish','send')}</div></div>`;
+  if(session.end) {
+    const counter=document.createElement('time');
+    counter.id='timer';counter.className='clock';counter.setAttribute('role','timer');
+    $('main .actions').before(counter);
+    timer=setInterval(tick,500);tick();
+  }
+  $('#resume')?.addEventListener('click',()=>{history.replaceState({},'','?mode='+session.mode);run();});return true;
+}
+export function render() {
+  key='skn.attempt.'+current().id;
+  const ids=new Set(events().map(e=>e.id));bank=active('quizQuestions').filter(q=>ids.has(q.relatedEventId));
+  on(main,'click','[data-tab]',el=>{menu(el.dataset.tab);window.scrollTo(0,0);});
+  on(main,'click','[data-result]',el=>report(byId('quizResults',el.dataset.result)));
+  on(main,'click','[data-finish]',confirmFinish);
+  on(main,'click','#pause',()=>{saveAttempt();location.assign('?paused=1');});
+  on(main,'click','#previous,#next,[data-idx]',el=>{
+    session.index=el.dataset.idx!==undefined?Number(el.dataset.idx):session.index+(el.id==='next'?1:-1);saveAttempt();paint();$('#question').scrollIntoView({block:'start'});
+  });
+  on(main,'click','#flag',()=>{const id=questions[session.index].id;session.flags=session.flags.includes(id)?session.flags.filter(v=>v!==id):[...session.flags,id];saveAttempt();paint();});
+  on(main,'change','[data-answer]',el=>{
+    if(!session || locked)return;
+    if(session.end && Date.now()>=session.end){tick();return;}
+    const q=questions[session.index];
+    if(q.type==='tf'){const answers=session.answers[q.id] ||= Array(4).fill(null);answers[Number(el.dataset.answer)]=el.value==='1';}
+    else session.answers[q.id]=Number(el.value);
+    saveAttempt();const focus=el.id;paint();document.getElementById(focus)?.focus({preventScroll:true});
+  });
+  if(!resume())menu(['practice','history'].includes(params.get('mode'))?params.get('mode'):'exam');
+}
