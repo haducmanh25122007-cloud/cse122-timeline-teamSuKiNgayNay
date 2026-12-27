@@ -80,6 +80,13 @@ export async function save(name, values, id) {
   if (!collections.includes(name)) throw Error('Danh mục không hợp lệ.');
   if (!base) Object.assign(db, JSON.parse(localStorage.getItem(dbKey)));
   const prev = id != null && byId(name, id);
+  if (!prev && name === 'submissions' && db.submissions.some(s => s.assignmentId === values.assignmentId && s.userId === values.userId && s.status !== 'draft')) {
+    throw Error('Bài này đã được nộp. Hãy tải lại trang để xem kết quả.');
+  }
+  if (name === 'quizResults' && values.token) {
+    const existing = db.quizResults.find(r => r.token === values.token && r.userId === values.userId);
+    if (existing) return existing;
+  }
   if (id != null && !prev) throw Error('Không tìm thấy bản ghi. Hãy tải lại trang.');
   const now = new Date().toISOString();
   let item = { status: 'active', ...prev, ...values, id: prev ? prev.id : uid(),
