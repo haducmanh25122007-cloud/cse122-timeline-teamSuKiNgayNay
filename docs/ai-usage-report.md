@@ -6,9 +6,16 @@ Trợ lý lập trình đã hỗ trợ thiết kế, triển khai HTML/CSS/JavaS
 
 Các đề thi, đáp án và số bài được gắn nguồn riêng. Đoạn dẫn và bảng ở một số câu được lược thuật để đọc trên màn hình. Câu thực hành do giáo viên tạo được tách khỏi bộ đề gốc. Việc đối chiếu nguồn trực tuyến và kiểm thử phần mềm chưa thay thế thẩm định chuyên môn của giáo viên Lịch sử.
 
+### Đợt chuẩn hóa và chia gói
+
+- Công cụ sử dụng là ChatGPT Codex. Yêu cầu chính gồm đối chiếu mục 15 và 16, tách tệp theo vai trò, giữ nguyên dữ liệu và bố cục, kiểm chứng ba gói trên máy.
+- Trợ lý hỗ trợ phân tách mô-đun, sửa CSS và HTML, biên soạn hướng dẫn quay, tạo gói và chạy thử. Khi so với nhánh `dev`, việc chỉ chép tệp mới sẽ để lại các đường dẫn cũ. Hướng dẫn commit ghi rõ từng tệp cần loại bỏ.
+- Kiểm chứng bằng đối chiếu ảnh chụp, kiểm tra liên kết, chạy thử 23 màn hình, luồng nghiệp vụ và ghép các nhánh trong bản sao. Xem [báo cáo](qa-report.md).
+- Khi thực hành, từng thành viên ghi phần tự chỉnh sửa, lỗi gặp phải, cách thử, điều học được và đường dẫn commit thật trong PR. Phân công tệp và kịch bản quay thể hiện kế hoạch của nhóm. Lịch sử Git và bản ghi OBS là bằng chứng cá nhân.
+
 ## Ba trợ lý trong ứng dụng
 
-Mã [assistant.js](../js/modules/assistant.js) vận hành tại máy bằng quy tắc xác định. Không có khóa dịch vụ AI hay yêu cầu gửi nội dung đến mô hình bên ngoài. Dữ liệu được người dùng chấp nhận có thể ghi vào API thực hành nếu đã cấu hình.
+Mã [ai-assistant.js](../js/modules/ai-assistant.js) vận hành tại máy bằng quy tắc xác định. Không có khóa dịch vụ AI hay yêu cầu gửi nội dung đến mô hình bên ngoài. Dữ liệu được người dùng chấp nhận có thể ghi vào API thực hành nếu đã cấu hình.
 
 | Trợ lý | Dữ liệu và cách tạo gợi ý | Điều kiện ghi |
 |---|---|---|

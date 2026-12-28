@@ -17,7 +17,7 @@ Một học sinh có thể nhớ ngày 7/5/1954 nhưng chưa giải thích đư�
 | Giải thích nhân quả | Chọn nút, đi theo mũi tên và giải thích nhãn quan hệ | Phân biệt điều kiện, tác động trực tiếp và kết quả |
 | Trình bày lập luận | Trả lời câu hỏi theo đoạn tư liệu rồi viết bài tự luận | Dùng dẫn chứng, nêu nhận định, đối chiếu lời giải hoặc phản hồi của giáo viên |
 
-Đây là cách nhóm cụ thể hóa bốn kỹ năng từ đặc tả được cung cấp. [Trang đề tài của học phần](https://vietcodedi.id.vn/projects/topics/9) chuyển đến đăng nhập trong lần tra cứu công khai. Tên kỹ năng ở đây là mô tả thiết kế của sản phẩm.
+Bốn cách truyền đạt trên được đối chiếu với [mục 11](https://vietcodedi.id.vn/projects/topics/9#muc-12) của đề tài. Xem [phân công và quy trình Git](team-assignment.md) cho mục 15 và 16. Trang học phần yêu cầu đăng nhập.
 
 ## Phạm vi và tiêu chí nghiệm thu
 
@@ -32,7 +32,7 @@ Nghiệm thu theo [danh mục màn hình](screen-list.md) và [biên bản QA](q
 
 1. `index.html` và 22 tệp trong `pages/` cung cấp khung HTML có vùng chính, đầu trang, chân trang và liên kết bỏ qua điều hướng. `js/theme.js` đọc giao diện trước khi dựng màn hình.
 2. `js/main.js` tải dữ liệu, kiểm tra vai trò bằng `js/auth.js`, gọi `js/ui.js` tạo điều hướng rồi nạp mô-đun theo `data-module`. Đường dẫn tương đối cho phép chạy dưới thư mục con trên Pages.
-3. `js/modules/` tách nghiệp vụ. `graph.js` duyệt đồ thị và bố trí SVG, `scoring.js` tính điểm, `assistant.js` điều khiển quy trình duyệt gợi ý. Biểu đồ và mũi tên dựng trực tiếp từ dữ liệu.
+3. `js/modules/` tách nghiệp vụ. `graph.js` duyệt đồ thị và bố trí SVG, `scoring.js` tính điểm, `ai-assistant.js` điều khiển quy trình duyệt gợi ý. Biểu đồ và mũi tên dựng trực tiếp từ dữ liệu.
 4. `js/api.js` ưu tiên API khi có cấu hình. Mặc định, ứng dụng lấy bản mẫu một lần rồi lưu thay đổi vào `localStorage`. `sessionStorage` giữ người dùng của từng thẻ trình duyệt. Bản nháp, cờ đánh dấu và ghi chú gắn theo tài khoản.
 
 ## Mô hình dữ liệu

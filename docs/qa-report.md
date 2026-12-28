@@ -2,7 +2,30 @@
 
 Ngày 28/12/2026 theo giờ máy kiểm thử (UTC+7). Chrome 160.0.8195.44 trên Windows. Playwright dùng hồ sơ tạm và ngôn ngữ tiếng Việt. Ma trận bố cục bật giảm chuyển động để chụp ảnh ổn định. Lượt cuộn và kiểm tra tương tác bật hiệu ứng.
 
-## Kết quả
+## Phạm vi kiểm thử
+
+Các số đo hiệu năng và bảng bên dưới ghi nhận bản thiết kế tại `8ecdf4c`. Khi kiểm tra bản chia theo vai trò, nhóm có thể chạy lại trên máy chủ Python phục vụ đúng thư mục đã ghép. Trong cửa sổ PowerShell thứ hai, đứng tại thư mục này và chạy các lệnh sau.
+
+```powershell
+npm ci
+$env:BTL09_PORT = '8000'
+npm test
+npm run qa:scroll
+npm run qa:interaction
+Remove-Item Env:BTL09_PORT
+```
+
+Mỗi trang có một mô-đun chính, một stylesheet theo vai trò cùng các tệp dùng chung. Bộ thử kiểm tra thêm nhãn liên kết với trường nhập và thứ tự nạp CSS. `test-results/qa.json` lưu địa chỉ thực đã kiểm tra.
+
+## Kiểm tra bản chia theo vai trò
+
+Trước khi đóng gói, Chrome chạy đủ 138 trường hợp của 23 trang và 11 hành trình. Cả 74 liên kết nội bộ đều có đích, bao gồm hai liên kết đến kho ảnh và câu hỏi trên trang khám phá. So ảnh toàn trang với bản trước khi tách, 138 cặp có cùng kích thước. Sai khác trung bình tuyệt đối lớn nhất trên mỗi ảnh JPEG là 0,3322 trên thang 255. Phép so này không khẳng định từng pixel giống nhau.
+
+Phân tích cây cú pháp CSS của dự án ghi nhận 799 quy tắc ngoài keyframes, 0 bộ chọn lặp trong cùng điều kiện và 21 biến gốc đều được dùng. Khi duyệt các trang, luồng nghiệp vụ và trạng thái bổ sung như đồng hồ dưới 5 phút, cả 799 quy tắc đều có phần tử tương ứng. Phép dò xét phần tử đích của hiệu ứng rê chuột và phần tử giả, không đo từng thuộc tính ở mọi trạng thái trình duyệt. Không tính CSS bên thứ ba.
+
+Bảng tổng quan đi kèm ba ZIP lưu kết quả kiểm thử sau khi giải nén và ghép nhánh. Các lệnh kiểm tra toàn dự án cần đủ ba phần.
+
+## Kết quả bản thiết kế trước khi chia
 
 | Hạng mục | Kết quả quan sát |
 |---|---|
@@ -26,7 +49,7 @@ Ngày 28/12/2026 theo giờ máy kiểm thử (UTC+7). Chrome 160.0.8195.44 trê
 - Khổ kiểm tra là 1440 × 960, 768 × 1024 và 390 × 844 pixel CSS. Tình huống tương tác chạy ở khổ phù hợp cho từng hành trình. Đây là mô phỏng độ rộng trên Chrome máy tính.
 - Mỗi ca chờ tiêu đề, phông, giải mã các ảnh kể cả ảnh tải chậm và hai khung vẽ. Kiểm tra đường dẫn, giao diện, màu nền, vùng nội dung, chân trang hiển thị, một h1, ID duy nhất, nhãn biểu mẫu, nút, thuộc tính ảnh, vị trí mốc giữa trục và biên màn hình.
 - Các bản gốc ảnh Genève 742 × 570, Cách mạng tháng Tám 640 × 384 và Berlin 661 × 498 nhỏ hơn 800 px. Giữ nguyên độ phân giải, không nội suy để tăng kích thước tệp. Thông tin chi tiết ở [hồ sơ ảnh](image-attributions.md).
-- Liên kết trong các tệp Markdown được kiểm tra đường dẫn cục bộ. Các trang nguồn bên ngoài được mở riêng khi đối chiếu [học liệu](learning-sources.md). Trang đề tài của học phần yêu cầu đăng nhập. Trạng thái HTTP hợp lệ không xác nhận quyền xem nội dung bị giới hạn.
+- Liên kết trong các tệp Markdown được kiểm tra đường dẫn cục bộ. Các trang nguồn bên ngoài được mở riêng khi đối chiếu [học liệu](learning-sources.md). Đã dùng phiên đăng nhập học phần trên Chrome để đối chiếu [phân công](team-assignment.md) và yêu cầu video.
 
 ## Độ tương phản
 

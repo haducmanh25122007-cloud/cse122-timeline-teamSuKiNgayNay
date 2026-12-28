@@ -2,7 +2,11 @@
 
 Ảnh mở đầu cho thấy lá cờ trên nóc hầm chỉ huy tại Điện Biên Phủ. Người đọc có thể chọn ngay một năm hoặc theo thứ tự trưng bày bằng hai nút mũi tên. Ở sáu thẻ chủ đề, độ rộng luân phiên giúp phân biệt từng cụm ảnh. Màn hình học và quản lý dành nhiều chỗ cho dữ liệu, với một dải tư liệu gọn phía trên.
 
-[Ảnh chụp](mockups/README.md) · [Mã màu và phông](../css/tokens.css) · [Bố cục](../css/style.css) · [Trang chủ](../css/visitor.css) · [Chuyển động](../js/motion.js)
+[Ảnh chụp](mockups/README.md) · [Mã màu và phông](../css/tokens.css) · [Bố cục](../css/style.css) · [Trang chủ](../css/sv1-visitor-student.css) · [Chuyển động](../js/motion.js)
+
+## Cấu trúc CSS
+
+Các trang nạp Bootstrap, `tokens.css`, `style.css`, phần dùng chung khi cần, một tệp theo vai trò và cuối cùng là [responsive.css](../css/responsive.css). [Biểu mẫu tài khoản](../css/common.css), [bảng điều khiển](../css/workspace.css) và [đồ thị SVG](../css/graph.css) dùng chung để giữ cách hiển thị nhất quán. Ba tệp riêng gồm [khách và học sinh](../css/sv1-visitor-student.css), [giáo viên](../css/sv2-teacher.css) và [quản trị cùng các trang chung](../css/sv3-admin.css).
 
 ## Màu và kiểu chữ
 

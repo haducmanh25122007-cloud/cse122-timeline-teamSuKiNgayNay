@@ -1,3 +1,4 @@
+// Theo dõi vùng nhìn, vị trí cuộn và tùy chọn giảm chuyển động.
 // Giữ thao tác cuộn tự nhiên. Các phần tử luôn đọc được khi tắt hiệu ứng.
 export function setupMotion() {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -6,7 +7,10 @@ export function setupMotion() {
   bar.setAttribute('aria-hidden', 'true');
   document.body.append(bar);
   const hero = document.querySelector('.hero-image');
-  let frame = 0, observer, total = 0, lastShift;
+  let frame = 0,
+    observer,
+    total = 0,
+    lastShift;
   function measure() {
     total = document.documentElement.scrollHeight - innerHeight;
     schedule();
@@ -17,12 +21,16 @@ export function setupMotion() {
     const y = Math.max(0, scrollY);
     bar.style.transform = 'scaleX(' + (total > 0 ? Math.min(1, y / total) : 0) + ')';
     if (hero && innerWidth > 760) {
-      const shift = Math.min(40, y * .07);
-      if (shift !== lastShift) hero.style.transform = 'translate3d(0,'+shift+'px,0)';
+      const shift = Math.min(40, y * 0.07);
+      if (shift !== lastShift) hero.style.transform = 'translate3d(0,' + shift + 'px,0)';
       lastShift = shift;
     }
   }
-  function schedule() { if (!frame) frame = requestAnimationFrame(paint); }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(paint);
+  }
+
+  // Đồng bộ chuyển động khi thiết lập hệ thống thay đổi.
   function refresh() {
     observer?.disconnect();
     document.querySelectorAll('[data-reveal]').forEach(el => el.removeAttribute('data-reveal'));
@@ -31,20 +39,39 @@ export function setupMotion() {
     if (reduce.matches) bar.style.transform = '';
     measure();
     if (reduce.matches || !('IntersectionObserver' in window)) return;
-    observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const el = entry.target;
-        el.dataset.reveal = 'in';
-        observer.unobserve(el);
-      }
-    }, { rootMargin: '0px 0px 28px 0px' });
-    const nodes = document.querySelectorAll([
-      '#topics > header', '.topic', '.learn-band', '#gallery > header', '#gallery figure',
-      '.kpi', '.dash-grid .panel', '.lesson-banner', '.within > .panel', '.grid2 > .panel',
-      '.within > .stack-lg > section', '.auth-box > header', '.preview-detail', '.event-spread',
-      '.title-row', '.builder > section', '#quiz', '.site-footer > div'
-    ].join(','));
+    observer = new IntersectionObserver(
+      entries => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const el = entry.target;
+          el.dataset.reveal = 'in';
+          observer.unobserve(el);
+        }
+      },
+      { rootMargin: '0px 0px 28px 0px' }
+    );
+    const nodes = document.querySelectorAll(
+      [
+        '#topics > header',
+        '.topic',
+        '.learn-band',
+        '#gallery > header',
+        '#gallery figure',
+        '.kpi',
+        '.dash-grid .panel',
+        '.lesson-banner',
+        '.within > .panel',
+        '.grid2 > .panel',
+        '.within > .stack-lg > section',
+        '.auth-box > header',
+        '.preview-detail',
+        '.event-spread',
+        '.title-row',
+        '.builder > section',
+        '#quiz',
+        '.site-footer > div'
+      ].join(',')
+    );
     const visible = new Set([...nodes].filter(el => el.getBoundingClientRect().top < innerHeight));
     for (const el of nodes) {
       if (el.parentElement.closest('[data-reveal]') || el.querySelector('.kpi')) continue;

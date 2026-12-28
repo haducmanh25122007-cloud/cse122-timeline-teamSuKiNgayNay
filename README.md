@@ -6,6 +6,16 @@
 
 ![Trang chủ với ảnh tư liệu Điện Biên Phủ](design/mockups/index-1440-light.jpg)
 
+## Thành viên và phạm vi
+
+| Thành viên | Phạm vi | Số trang |
+|---|---|---:|
+| TRAN ANH TAI · 2551271212 · Nhóm trưởng | Khách, học sinh và responsive | 8 |
+| PHAN TAT QUAN · 2551271203 | Giáo viên, Mock API và review PR | 5 |
+| HA DUC MANH · 2551271180 | Quản trị, các trang chung, tích hợp và phát hành | 10 |
+
+Xem [phân công](docs/team-assignment.md), [danh mục 23 trang](docs/screen-list.md) và [video cần quay](docs/obs-video-script-guide.md). Các liên kết GitHub Pages luôn phản ánh bản đã phát hành từ `main`. Dùng máy chủ cục bộ để xem bản đang làm trên nhánh.
+
 ## Khám phá triển lãm
 
 Dùng mũi tên ở ảnh bìa để chuyển qua bốn sự kiện hoặc chọn thẳng năm 1945, 1954, 1973 hay 1975. Mở tên sự kiện để xem tư liệu, tác giả và bối cảnh. Thanh đọc ở mép trên theo dõi vị trí cuộn. Nếu thiết bị bật giảm chuyển động, nội dung sẽ hiện ngay.

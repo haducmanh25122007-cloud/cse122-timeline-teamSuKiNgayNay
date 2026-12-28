@@ -1,3 +1,4 @@
+/* Màu sắc, kiểu chữ và kích thước dùng chung */
 @import url('./fonts.css');
 :root {
   color-scheme: light;
@@ -21,9 +22,11 @@
   --shadow: 0 12px 35px #154a4009, 0 2px 6px #12382f05;
   --content: 1344px;
   --gutter: clamp(24px, 6.25vw, 128px);
-  --ease: cubic-bezier(.22,.72,.23,1);
+  --ease: cubic-bezier(0.22, 0.72, 0.23, 1);
 }
-:root[data-theme="dark"] {
+
+/* Giao diện tối */
+:root[data-theme='dark'] {
   color-scheme: dark;
   --paper: #081c1c;
   --muted: #193936;
