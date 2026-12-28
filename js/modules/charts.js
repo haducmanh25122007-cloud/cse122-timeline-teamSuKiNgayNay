@@ -11,5 +11,5 @@ export function bars(rows, title, max = 100, unit = '%') {
   return `<svg class="chart" viewBox="0 0 428 ${Math.max(rows.length,1)*53}" role="img" aria-label="${esc(title + '. ' + rows.map(([l,n])=>l+' '+n+unit).join(', '))}">${values}</svg>`;
 }
 export function ring(percent) {
-  return `<svg viewBox="0 0 120 120" role="img" width="132" height="132" aria-label="Hoàn thành ${percent}%"><circle cx="60" cy="60" r="50" stroke="var(--muted)" stroke-width="10" fill="none"/><circle cx="60" cy="60" r="50" fill="none" stroke="var(--gold)" stroke-width="10" pathLength="100" stroke-linecap="round" stroke-dasharray="${percent} 100" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle" fill="var(--ink)" font-size="22" font-weight="700">${percent}%</text></svg>`;
+  return `<svg class="ring" viewBox="0 0 120 120" role="img" width="132" height="132" aria-label="Hoàn thành ${percent}%"><circle cx="60" cy="60" r="50" stroke="var(--muted)" stroke-width="10" fill="none"/><circle cx="60" cy="60" r="50" fill="none" stroke="var(--accent)" stroke-width="10" pathLength="100" stroke-linecap="round" stroke-dasharray="${percent} 100" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle" fill="var(--ink)" font-size="22" font-weight="700">${percent}%</text></svg>`;
 }

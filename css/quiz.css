@@ -1,13 +1,3 @@
-.quiz-hero { background: var(--blue); color: #fdf9ef; display: grid; grid-template-columns: 1.25fr 1fr; gap: 6%; align-items: center; padding: clamp(28px,4.4vw,65px); border-radius: 18px; position: relative; overflow: hidden; isolation: isolate }
-.quiz-hero::before { position: absolute; content:''; width: 540px; height: 540px; border: 1px solid #d5ba72; border-radius: 100%; left:-27%; top: 30%; box-shadow: 0 0 0 8px var(--blue),0 0 0 9px #d5ba72,0 0 0 22px var(--blue),0 0 0 25px #d5ba72; opacity: .16; z-index: -1 }
-.quiz-hero h2 { color: white; font-size: clamp(27px,3.3vw,46px) }
-.quiz-hero .eyebrow { color: #ffe2a1 }
-.quiz-hero .tag { color: white; border: 1px solid #ffffff55; background: #ffffff12 }
-.quiz-hero .primary { padding-inline: 24px; background: var(--card); color: var(--accent); border-color: var(--card) }
-.quiz-hero .primary:hover { background: var(--muted) }
-.exam-sheet { background: var(--paper); color: var(--ink); border-radius: 12px; padding: clamp(20px,2.2vw,32px); font-size: 14px; box-shadow: 5px 5px 0 #ac8640 }
-.exam-sheet .rowline { font: 900 22px/1.45 var(--serif); color: var(--accent) }
-.exam-sheet p { color: var(--sub) }
 .exam-layout { display: grid; grid-template-columns: minmax(0,1fr) 332px; gap: 26px; align-items: start }
 .answer-map { position: sticky; top: 18px; gap: 15px; padding: 22px }
 .answer-map .cluster { font-size: 11px; justify-content: space-between }
@@ -33,7 +23,7 @@ progress::-webkit-progress-value { background: var(--success) }
 .bronze { color: var(--bronze) }
 .choice { padding: 15px 17px; display: flex; align-items: baseline; gap: 13px; border-radius: 10px; background: var(--paper); cursor: pointer; border: 1px solid var(--line); font-weight: 400; font-size: 15px; color: var(--ink) }
 .choice input { position: relative; top: 3px }
-.choice:has(input:checked), .choice:hover { border-color: var(--accent); background: color-mix(in srgb,var(--red) 6%,var(--card)); color: var(--accent) }
+.choice:has(input:checked), .choice:hover { border-color: var(--accent); background: color-mix(in srgb,var(--jade) 6%,var(--card)); color: var(--accent) }
 .choice:has(input:disabled) { cursor: default }
 #question legend, .review-row legend { color: var(--ink); font-weight: 600; font-size: 18px; line-height: 1.7; margin-bottom: 19px }
 .reading { margin: 0; border-left: 3px solid var(--gold); background: var(--paper); padding: 20px; font-size: 15px; line-height: 1.8 }
@@ -69,3 +59,34 @@ progress::-webkit-progress-value { background: var(--success) }
   #question .eyebrow { font-size: 10px; letter-spacing: .08em }
   #question .eyebrow::before { display: none }
 }
+
+/* Ưu tiên đồng hồ và câu trả lời trong phiên làm bài. */
+[data-page=student-quiz] .title-row { background:none; margin-bottom:26px; padding:0; border-radius:0; overflow:visible; color:var(--ink) }
+[data-page=student-quiz] .title-row::before,[data-page=student-quiz] .title-row::after { content:none }
+[data-page=student-quiz] .title-row .eyebrow { color:var(--accent) }
+[data-page=student-quiz] .title-row h1 { color:var(--ink); font-size:clamp(30px,3.05vw,47px) }
+[data-page=student-quiz] .title-row p { color:var(--sub) }
+[data-page=student-quiz] .title-row :focus-visible { outline-color:var(--bronze); box-shadow:none }
+.quiz-hero { display:grid; grid-template-columns:minmax(0,1.22fr) minmax(0,1fr); gap:6%; align-items:center; padding:clamp(30px,4.6vw,70px); border-radius:26px; color:#fffdf5; background:linear-gradient(91deg,#042f2ef7 5%,#052d2dd6 38%,#082e2c66 92%),url('../assets/exhibit/temple.webp') center 45% / cover; position:relative; overflow:hidden; isolation:isolate }
+.quiz-hero h2 { color:#fffdf5; font-size:clamp(32px,3.65vw,58px); max-width:14ch }
+.quiz-hero .eyebrow { color:var(--gold) }
+.quiz-hero .tag { color:white; background:#06232299; border-color:#fff7 }
+.quiz-hero .primary { min-height:50px; padding-inline:25px }
+.quiz-hero p { max-width:52ch; text-wrap:pretty }
+.exam-sheet { background:color-mix(in srgb,var(--card) 95%,transparent); backdrop-filter:blur(16px); color:var(--ink); border-radius:17px; padding:clamp(22px,2.4vw,36px); font-size:14px; box-shadow:0 18px 46px #031e1c46, inset 0 3px 0 var(--gold) }
+.exam-sheet .rowline { font:700 24px/1.35 var(--serif); color:var(--accent) }
+.exam-sheet p { color:var(--sub) }
+.exam-sheet .list-item:last-child { border:0; padding-bottom:0 }
+#mode-body > .grid3 .panel { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between }
+#mode-body > .grid3 .panel h2 { font:600 29px/1.2 var(--sans); color:var(--accent) }
+.choice { transition:border-color .2s, background-color .2s; border-radius:13px; background:var(--card) }
+.choice:has(input:focus-visible) { outline:2px solid var(--accent); outline-offset:3px }
+.clock { color:var(--accent); font-variant-numeric:tabular-nums }
+.clock .red { color:var(--error) }
+:root[data-theme=dark] .clock .red { color:#ffb3ad }
+.task-choice[aria-pressed=true] { box-shadow:inset 3px 0 0 var(--accent) }
+#task-list { gap:8px }
+@media(max-width:900px) { .quiz-hero { gap:24px; grid-template-columns:minmax(0,1fr) minmax(0,1fr) } }
+@media(max-width:680px) { .quiz-hero { grid-template-columns:minmax(0,1fr); padding:22px; border-radius:19px } .exam-sheet { padding:19px } .exam-sheet .rowline { font-size:21px } .quiz-tabs .pill { min-height:44px } }
+
+[data-page=student-quiz] .timed-exam .title-row { background:var(--paper); padding:10px 0; margin-bottom:16px }

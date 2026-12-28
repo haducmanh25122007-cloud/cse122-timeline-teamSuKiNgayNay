@@ -52,10 +52,14 @@ try {
   await journey('Khách, điều hướng di động, gallery và câu mẫu', '', async (p, { open, login }) => {
     await open('index');
     await p.click('[data-hero="1"]');
+    await p.waitForSelector('#hero-image[data-event="e12"]:not([aria-busy])');
     assert.equal(await p.innerText('#slide-index'), '02');
-    await p.click('#nav-toggle');
+    await p.focus('#nav-toggle');
+    await p.keyboard.press('Enter');
+    assert.equal(await p.locator('#site-nav a:focus-visible').count(),1);
     assert.equal(await p.getAttribute('#nav-toggle', 'aria-expanded'), 'true');
     await p.keyboard.press('Escape');
+    assert.equal(await p.locator('#nav-toggle:focus-visible').count(),1);
     await p.click('#theme');
     await login('visitor');
     assert.equal(await p.getAttribute('html', 'data-theme'), 'dark');

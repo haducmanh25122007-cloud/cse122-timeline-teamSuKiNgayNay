@@ -6,6 +6,12 @@
 
 ![Trang chủ với ảnh tư liệu Điện Biên Phủ](design/mockups/index-1440-light.jpg)
 
+## Khám phá triển lãm
+
+Dùng mũi tên ở ảnh bìa để chuyển qua bốn sự kiện hoặc chọn thẳng năm 1945, 1954, 1973 hay 1975. Mở tên sự kiện để xem tư liệu, tác giả và bối cảnh. Thanh đọc ở mép trên theo dõi vị trí cuộn. Nếu thiết bị bật giảm chuyển động, nội dung sẽ hiện ngay.
+
+Giao diện sử dụng xanh ngọc, vàng đồng, Playfair Display và Be Vietnam Pro. Xem [quy tắc thiết kế và ba mẫu tham khảo](design/design-system.md) cùng [ảnh điện thoại](design/mockups/index-390-light.jpg). Ảnh nền và biểu tượng nằm trong kho, tách riêng khỏi 20 ảnh JPEG ở thư viện lịch sử.
+
 ## Thử trong ba phút
 
 1. Chọn **Đăng nhập → Học sinh → Trục thời gian**. Tìm “Điện Biên Phủ”, mở ảnh và xem thông tin tác giả. Chuyển giữa ba bộ sách để xem số bài của từng bộ.
@@ -70,9 +76,11 @@ npx json-server --watch test-results/demo.json --port 3001 --host 127.0.0.1
 ```powershell
 npm ci
 npm test
+npm run qa:scroll
+npm run qa:interaction
 ```
 
-Bộ thử ưu tiên Chrome đã cài. Nếu máy chưa có Chrome, dùng `npx playwright install chromium`. Có thể chạy riêng `npm run check`, `npm run qa` và `npm run journeys`. Ma trận tạo ảnh toàn trang và báo cáo tại `test-results/`. Đặt `$env:MOCKUPS='1'` trước khi chạy để lưu lại bộ ảnh trình bày trong `design/mockups/`.
+Bộ thử ưu tiên Chrome đã cài. Nếu máy chưa có Chrome, dùng `npx playwright install chromium`. Có thể chạy riêng `npm run check`, `npm run qa` và `npm run journeys`. Hai lệnh sau kiểm tra cuộn tới chân trang, đổi ảnh khi mạng chậm, giảm chuyển động và đồng hồ thi. Ma trận tạo ảnh toàn trang và báo cáo tại `test-results/`. Đặt `$env:MOCKUPS='1'` trước khi chạy để lưu lại bộ ảnh trình bày trong `design/mockups/`.
 
 ## Tài liệu bàn giao
 
@@ -82,7 +90,7 @@ Bộ thử ưu tiên Chrome đã cài. Nếu máy chưa có Chrome, dùng `npx p
 | Đường dẫn và tiêu chí kiểm tra | [23 màn hình](docs/screen-list.md) |
 | CSE122-67ANM01 · Sử Ký Ngày Nay · VJZUD4 | [Phân công nhóm](docs/team-assignment.md) |
 | Trợ lý mô phỏng, cách duyệt và giới hạn | [Báo cáo sử dụng AI](docs/ai-usage-report.md) |
-| Giấy phép ảnh và xuất xứ | [Hồ sơ 20 ảnh](docs/image-attributions.md) |
+| Giấy phép ảnh và xuất xứ | [20 ảnh tư liệu và ảnh nền](docs/image-attributions.md) |
 | Bảng màu, phông, bố cục và quy tắc tương tác | [Hệ thống thiết kế](design/design-system.md) · [Tình trạng Figma](design/figma-link.txt) |
 | Phạm vi kiểm tra và cách tái hiện | [Biên bản QA](docs/qa-report.md) |
 

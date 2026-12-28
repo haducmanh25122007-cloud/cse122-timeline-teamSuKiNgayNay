@@ -21,7 +21,10 @@ function dashboard() {
     <div class="stack"><section class="panel stack"><header class="rowline"><h2>Tiến độ học tập</h2>${tag(active('periods').length+' chủ đề')}</header><div class="flex">${ring(pct(list))}<p class="sub small grow">Đã học <strong>${complete.length}</strong> trên ${list.length} mốc. Hãy đánh dấu sau khi đọc để cập nhật tiến độ.</p></div>
     ${bars(active('periods').map(p=>[p.short,pct(list.filter(e=>e.periodId===p.id))]),'Tiến độ theo chủ đề')}
     ${link(href('student-causality'),'Khám phá sơ đồ nhân quả','graph')}</section>
-    <section class="panel stack-sm"><h2>Điểm thi thử</h2>${results.slice(0,3).map(r=>`<div class="rowline list-item"><span class="sub">${date(r.createdAt)}</span><strong>${r.score}/10</strong></div>`).join('') || '<p>Chưa có bài thi thử.</p>'}${link(href('student-quiz')+'?mode=history','Lịch sử làm bài','arrow','text-link')}</section></div>
+    </div>
+    <section class="panel stack recent-scores"><header class="rowline"><h2>Điểm thi thử</h2>${link(href('student-quiz')+'?mode=history','Lịch sử làm bài','arrow','text-link')}</header>
+      <div class="scores">${results.slice(0,3).map(r=>`<div class="rowline"><span class="sub">${date(r.createdAt)}</span><strong>${r.score}/10</strong></div>`).join('') || '<p>Chưa có bài thi thử.</p>'}</div>
+    </section>
   </div></div></div>`;
 }
 function timeline() {

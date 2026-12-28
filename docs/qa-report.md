@@ -1,6 +1,6 @@
 # Biên bản kiểm thử Sử Ký Số
 
-Ngày 28/12/2026 theo giờ máy kiểm thử (UTC+7). Chrome 160.0.8195.44 trên Windows. Công cụ chạy Playwright với hồ sơ tạm, ngôn ngữ tiếng Việt và chế độ giảm chuyển động.
+Ngày 28/12/2026 theo giờ máy kiểm thử (UTC+7). Chrome 160.0.8195.44 trên Windows. Playwright dùng hồ sơ tạm và ngôn ngữ tiếng Việt. Ma trận bố cục bật giảm chuyển động để chụp ảnh ổn định. Lượt cuộn và kiểm tra tương tác bật hiệu ứng.
 
 ## Kết quả
 
@@ -9,11 +9,15 @@ Ngày 28/12/2026 theo giờ máy kiểm thử (UTC+7). Chrome 160.0.8195.44 trê
 | Ma trận 23 trang × 3 khổ × 2 giao diện | 138/138 ca đạt |
 | Lỗi JavaScript, Console mức lỗi và HTTP ≥ 400 | 0 trong ma trận |
 | Tải tài nguyên bị ngắt | 0 trong ma trận |
-| Liên kết nội bộ duy nhất ở trạng thái mở trang | 73 địa chỉ, 24 tệp được kiểm tra qua HTTP, 0 đích hoặc điểm neo thiếu |
+| Liên kết nội bộ duy nhất ở trạng thái mở trang | 74 địa chỉ, 24 tệp được kiểm tra qua HTTP, 0 đích hoặc điểm neo thiếu |
 | Ảnh JPEG trong danh mục | 20/20 ảnh giải mã thành công, chiều rộng và chiều cao khớp thông tin ảnh |
+| Ảnh bìa, dải tư liệu, họa tiết và vân giấy | 21/21 tệp WebP, SVG và PNG giải mã được trong Chrome |
 | Tràn ngang toàn trang | 0 trường hợp. Trục và sơ đồ có vùng cuộn riêng |
-| Biến gốc trong `css/tokens.css` | 20/20 có nơi sử dụng |
-| Kịch bản tương tác | 11 hành trình đạt |
+| Biến gốc trong `css/tokens.css` | 21/21 có nơi sử dụng |
+| Kịch bản nghiệp vụ | 11 hành trình đạt |
+| Cuộn đến chân trang với hiệu ứng | 138/138 lượt, 433/433 phần tử đã kích hoạt, 0 lỗi và 0 cảnh báo |
+| Ảnh bìa và dải năm | 24/24 lựa chọn ở 6 kích thước. Đúng ảnh, liên kết và năm. Căn giữa nút năm không tạo vùng cuộn riêng trong ảnh bìa |
+| Bàn phím, đổi nhanh, giảm chuyển động, đồng hồ thi | 7/7 trường hợp trong bộ tương tác |
 | Ảnh chụp để thuyết trình | [Bộ 38 ảnh](../design/mockups/README.md) |
 
 ## Điều kiện chạy
@@ -23,6 +27,30 @@ Ngày 28/12/2026 theo giờ máy kiểm thử (UTC+7). Chrome 160.0.8195.44 trê
 - Mỗi ca chờ tiêu đề, phông, giải mã các ảnh kể cả ảnh tải chậm và hai khung vẽ. Kiểm tra đường dẫn, giao diện, màu nền, vùng nội dung, chân trang hiển thị, một h1, ID duy nhất, nhãn biểu mẫu, nút, thuộc tính ảnh, vị trí mốc giữa trục và biên màn hình.
 - Các bản gốc ảnh Genève 742 × 570, Cách mạng tháng Tám 640 × 384 và Berlin 661 × 498 nhỏ hơn 800 px. Giữ nguyên độ phân giải, không nội suy để tăng kích thước tệp. Thông tin chi tiết ở [hồ sơ ảnh](image-attributions.md).
 - Liên kết trong các tệp Markdown được kiểm tra đường dẫn cục bộ. Các trang nguồn bên ngoài được mở riêng khi đối chiếu [học liệu](learning-sources.md). Trang đề tài của học phần yêu cầu đăng nhập. Trạng thái HTTP hợp lệ không xác nhận quyền xem nội dung bị giới hạn.
+
+## Độ tương phản
+
+Tỉ lệ tương phản giữa các màu đặc theo độ chói tương đối sRGB. Các giá trị này áp dụng cho từng cặp màu, chưa tính các nền ảnh có lớp phủ.
+
+| Cặp màu | Sáng | Tối |
+|---|---|---|
+| Chữ chính trên nền trang | 13,28:1 | 16,03:1 |
+| Liên kết trên nền thẻ | 7,55:1 | 9,69:1 |
+| Chữ trắng trên nút xanh | 7,25:1 | 5,65:1 |
+| Chữ xanh đậm trên nút vàng | 10,10:1 | 10,10:1 |
+
+## Tương tác và hiệu năng
+
+Bộ [kiểm tra cuộn](../tests/scroll.mjs) đi qua tất cả 23 trang ở sáu cặp kích thước và giao diện. Khổ 320 × 740, 768 × 1024, 1440 × 960 dùng giao diện sáng. Khổ 390 × 844, 691 × 917 và 1024 × 768 dùng giao diện tối. Kiểm tra từng bước cuộn, vị trí chân trang, ảnh, phần chữ bị cắt, trạng thái xuất hiện và thanh tiến độ. Kiểm tra bổ sung trang chủ ở 33 chiều rộng từ 320 đến 2560 px với bốn vai trò cho 132 trường hợp, không phát hiện chồng lấn trong các nhóm điều khiển đã đo.
+
+Bộ [kiểm tra tương tác](../tests/interaction.mjs) giữ phản hồi ảnh năm 1945, chọn ngay 1973 rồi trả ảnh cũ về. Năm, ảnh và liên kết vẫn khớp lựa chọn cuối. Thử phóng ảnh khi rê chuột, bật giảm chuyển động ngay trên trang, xác minh không còn hiệu ứng đang chạy. Đồng hồ thi vẫn ở mép trên khi cuộn Phần II ở 320, 390, 768, 1024 và 1440 px.
+
+| Khổ trang chủ | Đứng yên | Ba lượt cuộn | Trung vị khoảng cách giữa các khung |
+|---|---|---|---|
+| 1440 × 960 sáng | 60 fps | 60, 60, 60 fps | 16,7 ms |
+| 390 × 844 tối | 60 fps | 60, 60, 60 fps | 16,7 ms |
+
+Bảng ghi lần đo sau khi sửa vùng cuộn riêng của ảnh bìa. Trước đó, lượt đầu trên khổ 1440 px đạt 54 fps. Mỗi lượt ghi 128 lần gọi `requestAnimationFrame` sau khi đã tải ảnh và phông. Tính tốc độ trung bình trên 120 khoảng thời gian cuối. Đây là phép đo lịch vẽ của Chrome trên máy thử. Kết quả thay đổi theo thiết bị, tải của máy và lần cuộn. Khổ di động được mô phỏng trên máy tính.
 
 ## Ma trận từng màn hình
 
@@ -75,6 +103,8 @@ Bài thử hết giờ rút ngắn hạn của lượt thứ hai trong bộ nh�
 ```powershell
 npm ci
 npm test
+npm run qa:scroll
+npm run qa:interaction
 ```
 
-Chi tiết mã nguồn ở [kiểm tra tĩnh](../tests/check.mjs), [chấm điểm](../tests/scoring.mjs), [ma trận trình duyệt](../tests/browser.mjs) và [hành trình](../tests/journeys.mjs). Đọc `test-results/qa.json` và `test-results/screens/` sau khi chạy. Hai đầu ra này được loại khỏi Git để giữ kho gọn. Xem hướng dẫn tạo lại ảnh trong [README](../README.md).
+Chi tiết mã nguồn ở [kiểm tra tĩnh](../tests/check.mjs), [chấm điểm](../tests/scoring.mjs), [ma trận trình duyệt](../tests/browser.mjs) và [hành trình](../tests/journeys.mjs). Báo cáo nằm trong `test-results/qa.json`, `test-results/scroll/report.json` và `test-results/interaction/report.json`. Thư mục `test-results/` được loại khỏi Git. Xem hướng dẫn tạo lại ảnh trong [README](../README.md).

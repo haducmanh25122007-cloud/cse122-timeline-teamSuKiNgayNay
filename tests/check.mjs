@@ -103,6 +103,14 @@ for (const f of modules) {
   assert.doesNotMatch(read(f), /\son(?:click|input|change|load|error|submit)\s*=/i, f);
   for (const [, ref] of read(f).matchAll(/from\s+['"]([^'"]+)['"]/g)) target(f, ref);
 }
+// Kiểm tra các nguồn động mà cú pháp URL trong CSS không liệt kê được.
+const attributions = read('docs/image-attributions.md');
+for (const f of readdirSync('assets/exhibit').filter(f=>f.endsWith('.webp'))) {
+  assert.ok(attributions.includes('../assets/exhibit/'+f+')'), 'Thiếu ghi công '+f);
+}
+for (const key of ['dien-bien','ba-dinh','dinh-doc-lap','paris']) {
+  assert.ok(existsSync('assets/exhibit/'+key+'.webp') && photos[key], 'Thiếu ảnh bìa '+key);
+}
 const tokens = new Set([...read('css/tokens.css').matchAll(/(--[\w-]+)\s*:/g)].map(m => m[1]));
 const used = new Set([...cssFiles.concat(modules).map(read).join('\n').matchAll(/var\(\s*(--[\w-]+)/g)].map(m => m[1]));
 assert.deepEqual([...tokens].filter(t => !used.has(t)), [], 'Biến :root thừa');

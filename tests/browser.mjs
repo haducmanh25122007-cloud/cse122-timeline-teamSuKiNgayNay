@@ -1,5 +1,5 @@
 import { readdirSync, mkdirSync, writeFileSync, existsSync } from 'node:fs';
-import { start,base } from './harness.mjs';
+import { start,base,preparePage } from './harness.mjs';
 import { photos } from '../js/photos.js';
 
 const pages=['index',...readdirSync('pages').filter(f=>f.endsWith('.html')).map(f=>f.slice(0,-5))];
@@ -13,24 +13,18 @@ const {context,close,browser,target}=await start();
 const version=browser.version();
 let index=0, completed=0;
 async function worker() {
-  const ctx=await context();const p=await ctx.newPage();
-  p.setDefaultTimeout(15000);let tc={name:'setup'};
-  const issue=message=>problems.push({...tc,message});
-  p.on('pageerror',e=>issue(e.message));
-  p.on('console',m=>{if(m.type()==='error')issue(m.text().slice(0,280));});
-  p.on('requestfailed',r=>issue(r.url()+' '+r.failure()?.errorText));
-  p.on('response',r=>{if(r.status()>=400)issue(r.url()+' '+r.status());});
+  const ctx=await context();
   while(index<tasks.length) {
-    tc=tasks[index++];const {name,width,theme}=tc;
+    const tc=tasks[index++];const {name,width,theme}=tc;
+    const p=await preparePage(ctx,{width,height:width===1440?960:width===768?1024:844,theme,uid:idFor(name)});
+    p.setDefaultTimeout(15000);
+    const issue=message=>problems.push({...tc,message});
+    p.on('pageerror',e=>issue(e.message));
+    p.on('console',m=>{if(m.type()==='error')issue(m.text().slice(0,280));});
+    p.on('requestfailed',r=>issue(r.resourceType()+' '+r.url()+' '+r.failure()?.errorText));
+    p.on('response',r=>{if(r.status()>=400)issue(r.url()+' '+r.status());});
     try {
       const filename=src(name);
-      // Rời trang cũ trước khi đổi kích thước để tránh tải lại phông theo breakpoint.
-      await p.goto(base+'assets/icons/seal.svg');
-      await p.setViewportSize({width,height:width===1440?960:width===768?1024:844});
-      await p.evaluate(({uid,theme})=>{
-        if(uid)sessionStorage.setItem('skn.session',uid);else sessionStorage.removeItem('skn.session');
-        localStorage.setItem('skn.theme',theme);
-      },{uid:idFor(name),theme});
       await p.goto(base+filename,{waitUntil:'load',timeout:35000});
       await p.waitForSelector('main h1');
       const inspection=await p.evaluate(async({name,width,theme})=>{
@@ -51,7 +45,7 @@ async function worker() {
         need(q('h1').length===1 && !document.querySelector('h1').innerText.includes('Không mở được'),'h1');
         need(document.body.dataset.page===name && location.pathname.endsWith('/'+name+'.html'),'route '+location.pathname);
         need(document.documentElement.dataset.theme===theme,'theme');
-        need(getComputedStyle(document.body).backgroundColor===(theme==='dark'?'rgb(20, 18, 16)':'rgb(250, 247, 240)'),'background');
+        need(getComputedStyle(document.body).backgroundColor===(theme==='dark'?'rgb(8, 28, 28)':'rgb(245, 247, 243)'),'background');
         need(window.innerWidth===width && document.documentElement.scrollWidth<=width && document.body.scrollWidth<=width,'page overflow');
         const offscreen=q('main *,header.mast *,footer *').filter(el=>{
           if(el.closest('svg,.diagram,.rail,.preview-list,.table-wrap,.halo,.hero-image,.preview-route,.auth-picture,.lesson-banner,.frame,dialog,[hidden]'))return false;
@@ -64,7 +58,7 @@ async function worker() {
         need(q('button').every(b=>b.textContent.trim()||b.getAttribute('aria-label')),'button label');
         need(q('input,select,textarea').every(el=>el.labels?.length || el.getAttribute('aria-label')),'field label');
         need(q('[onclick]').length===0,'inline handlers');
-        need(document.fonts.check('900 24px Merriweather','Lịch sử') && document.fonts.check('400 14px "Be Vietnam Pro"','Học sinh'),'font');
+        need(document.fonts.check('700 24px "Playfair Display"','Lịch sử') && getComputedStyle(document.querySelector('h1')).fontFamily.includes('Playfair Display') && document.fonts.check('400 14px "Be Vietnam Pro"','Học sinh'),'font');
         const links=q('a[href]').map(a=>a.href);
         const ids=q('[id]').map(el=>el.id);
         return {problems,links,ids,imgs:imgs.length,title:document.querySelector('h1').textContent,scrollWidth:document.documentElement.scrollWidth};
@@ -77,6 +71,7 @@ async function worker() {
       }
       if(++completed%12===0)console.log('QA',completed,'/',tasks.length,'·',problems.length,'lỗi');
     } catch(err){issue(err.message.slice(0,350));}
+    finally { await p.close(); }
   }
   await ctx.close();
 }
@@ -102,9 +97,18 @@ try {
     const img=new Image();img.src=new URL('../images/'+name+'.jpg',location.href);await img.decode();
     return {name,width:img.naturalWidth,height:img.naturalHeight,ok:img.naturalWidth===info.width&&img.naturalHeight===info.height};
   })),Object.entries(photos));
-  for(const entry of media)if(!entry.ok)problems.push(entry);await c.close();
-  const data={version,target,checkedAt:new Date().toISOString(),pages:pages.length,cases:results.length,links:seen.size,documents:files.size,images:media,problems,results};
+  for(const entry of media)if(!entry.ok)problems.push(entry);
+  // Gồm cả ảnh CSS, vân giấy, họa tiết và bốn ảnh bìa theo năm.
+  const exhibit = await p.evaluate(async names=>Promise.all(names.map(async name=>{
+    const img = new Image();
+    img.src = new URL('../exhibit/'+name,location.href);
+    try { await img.decode(); } catch { return {name,ok:false}; }
+    return {name,width:img.naturalWidth,height:img.naturalHeight,ok:img.naturalWidth>0 && img.naturalHeight>0};
+  })),readdirSync('assets/exhibit'));
+  for (const entry of exhibit) if(!entry.ok) problems.push(entry);
+  await c.close();
+  const data={version,target,checkedAt:new Date().toISOString(),pages:pages.length,cases:results.length,links:seen.size,documents:files.size,images:media,exhibit,problems,results};
   writeFileSync(report+'/qa.json',JSON.stringify(data,null,2));
-  console.log(version,results.length+' cases',seen.size+' links',media.length+' photos',problems.length+' errors');
+  console.log(version,results.length+' cases',seen.size+' links',media.length+' photos',exhibit.length+' exhibit assets',problems.length+' errors');
   if(problems.length || results.length!==138){console.log(problems.slice(0,16));process.exitCode=1;}
 } finally { await close(); }

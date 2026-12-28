@@ -9,6 +9,8 @@
     "api": "json-server --watch db.json --port 3001 --host 127.0.0.1",
     "check": "node tests/check.mjs && node tests/scoring.mjs",
     "qa": "node tests/browser.mjs",
+    "qa:scroll": "node tests/scroll.mjs",
+    "qa:interaction": "node tests/interaction.mjs",
     "test": "npm run check && npm run qa && npm run journeys",
     "journeys": "node tests/journeys.mjs"
   },

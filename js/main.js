@@ -1,3 +1,4 @@
+import { setupMotion } from './motion.js';
 import { init, simulation, setSimulation, usingFallback, wait, setBase } from './api.js';
 import { allowed, role } from './auth.js';
 import { $, main, shell, page, href, empty, btn, toast } from './ui.js';
@@ -23,6 +24,7 @@ async function start() {
   if (demo && mode === 'empty') return notice('Chưa có dữ liệu','Chế độ danh sách rỗng đang bật. Các bản ghi vẫn được giữ nguyên.','archive');
   const mod = await import(`./modules/${document.body.dataset.module}.js`);
   await mod.render();
+  setupMotion();
   if (usingFallback()) toast('Không kết nối được API. Đang dùng dữ liệu trên trình duyệt.');
   if (location.hash) requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
 }

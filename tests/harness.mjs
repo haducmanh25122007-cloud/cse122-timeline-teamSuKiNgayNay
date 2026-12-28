@@ -5,8 +5,21 @@ import { chromium } from 'playwright';
 
 const root = process.cwd();
 const mime = { '.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.json':'application/json',
-  '.svg':'image/svg+xml', '.jpg':'image/jpeg', '.png':'image/png', '.woff2':'font/woff2', '.md':'text/plain' };
+  '.svg':'image/svg+xml', '.jpg':'image/jpeg', '.png':'image/png', '.webp':'image/webp', '.woff2':'font/woff2', '.md':'text/plain' };
 export const base = 'http://127.0.0.1:8080/';
+// Tạo trang theo đúng kích thước ngay từ đầu, không điều hướng qua một tệp ảnh
+// để thiết lập vai trò. Mỗi lượt kiểm tra nhận một phiên riêng.
+export async function preparePage(context, {width,height,theme,uid}) {
+  const page = await context.newPage();
+  await page.setViewportSize({width,height});
+  await page.addInitScript(({uid,theme})=>{
+    if (window !== window.top) return;
+    localStorage.setItem('skn.theme',theme);
+    if (uid) sessionStorage.setItem('skn.session',uid);
+    else sessionStorage.removeItem('skn.session');
+  },{uid,theme});
+  return page;
+}
 export async function start() {
   const server = createServer(async(req,res)=>{
     try {

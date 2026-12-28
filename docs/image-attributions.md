@@ -24,3 +24,24 @@
 | [105mm Howitzer Used at Dienbienphu, 1954 (9732175909).jpg](https://commons.wikimedia.org/wiki/File:105mm_Howitzer_Used_at_Dienbienphu,_1954_%289732175909%29.jpg) | Pháo 105 mm từng được sử dụng tại Điện Biên Phủ, trưng bày tại Hà Nội | Gary Todd from Xinzheng, China | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | [trong-phao.jpg](../assets/images/trong-phao.jpg) · 1280 × 853 |
 | [03806-Hanoi (32111269204).jpg](https://commons.wikimedia.org/wiki/File:03806-Hanoi_%2832111269204%29.jpg) | Hành lang trong khu Văn Miếu – Quốc Tử Giám, Hà Nội, năm 2016 | xiquinhosilva | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [van-mieu.jpg](../assets/images/van-mieu.jpg) · 1280 × 855 |
 | [Hanoi Citadel.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Citadel.jpg) | Cổng thành tại khu Hoàng thành Thăng Long, Hà Nội | Gryffindor | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [hoang-thanh.jpg](../assets/images/hoang-thanh.jpg) · 1222 × 1550 |
+
+## Ảnh nền và bản cắt WebP
+
+Ảnh nền chân trang và dải ảnh tại trang khám phá, dựng trục là [Panorama of Ricefields in Muong Thanh Valley – Dien Bien Phu – Vietnam – 01](https://commons.wikimedia.org/wiki/File:Panorama_of_Ricefields_in_Muong_Thanh_Valley_-_Dien_Bien_Phu_-_Vietnam_-_01_%2848178533987%29.jpg), do [Adam Jones](https://www.flickr.com/photos/adam_jones/48178533987/) chụp ngày 02/07/2019. Ảnh gốc 4.598 × 1.078 px. [Bản toàn cảnh](../assets/exhibit/valley.webp) và [bản cắt ngang](../assets/exhibit/valley-strip.webp) đã thu nhỏ, cắt khung, chuyển sang WebP và giữ giấy phép [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Đây là ảnh phong cảnh đương đại.
+
+Các ảnh WebP còn lại được chuyển từ cùng nguồn với ảnh JPEG trong bảng. Bản Điện Biên Phủ dùng tông xanh ngọc và màu giấy. Các bản thu nhỏ, cắt khung và thay đổi sắc độ giữ ghi công và giấy phép tương ứng ở trên. Kho tư liệu và trình xem ảnh lớn tiếp tục dùng bản JPEG.
+
+| Tên ảnh trong kho | Bản dùng trong giao diện |
+|---|---|
+| [dien-bien.jpg](../assets/images/dien-bien.jpg) | [dien-bien.webp](../assets/exhibit/dien-bien.webp) |
+| [ba-dinh.jpg](../assets/images/ba-dinh.jpg) | [ba-dinh.webp](../assets/exhibit/ba-dinh.webp) · [ba-dinh-strip.webp](../assets/exhibit/ba-dinh-strip.webp) |
+| [dinh-doc-lap.jpg](../assets/images/dinh-doc-lap.jpg) | [dinh-doc-lap.webp](../assets/exhibit/dinh-doc-lap.webp) · [dinh-doc-lap-strip.webp](../assets/exhibit/dinh-doc-lap-strip.webp) |
+| [paris.jpg](../assets/images/paris.jpg) | [paris.webp](../assets/exhibit/paris.webp) · [paris-strip.webp](../assets/exhibit/paris-strip.webp) |
+| [hoang-thanh.jpg](../assets/images/hoang-thanh.jpg) | [gate.webp](../assets/exhibit/gate.webp) · [gate-strip.webp](../assets/exhibit/gate-strip.webp) |
+| [van-mieu.jpg](../assets/images/van-mieu.jpg) | [temple.webp](../assets/exhibit/temple.webp) · [temple-strip.webp](../assets/exhibit/temple-strip.webp) |
+| [ianta.jpg](../assets/images/ianta.jpg) | [yalta-strip.webp](../assets/exhibit/yalta-strip.webp) |
+| [asean.jpg](../assets/images/asean.jpg) | [asean-strip.webp](../assets/exhibit/asean-strip.webp) |
+| [nha-rong.jpg](../assets/images/nha-rong.jpg) | [harbour-strip.webp](../assets/exhibit/harbour-strip.webp) |
+| [sai-gon.jpg](../assets/images/sai-gon.jpg) | [city-strip.webp](../assets/exhibit/city-strip.webp) |
+| [lien-hop-quoc.jpg](../assets/images/lien-hop-quoc.jpg) | [un-strip.webp](../assets/exhibit/un-strip.webp) |
+| [truong-sa.jpg](../assets/images/truong-sa.jpg) | [sea-strip.webp](../assets/exhibit/sea-strip.webp) |

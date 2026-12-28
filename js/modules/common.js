@@ -17,7 +17,7 @@ function redirect(user) {
   else go(dashboard());
 }
 function signIn() {
-  access('Đăng nhập','Chọn một vai trò để trải nghiệm hoặc dùng tài khoản đã đăng ký.',`<section class="stack-sm"><strong>Đăng nhập nhanh</strong><div class="quick grid2">${[['visitor','compass'],['student','book'],['teacher','users'],['admin','settings']].map(([r,i])=>btn(roles[r],`data-role="${r}"`,i)).join('')}</div></section>
+  access('Đăng nhập','Chọn một vai trò để trải nghiệm hoặc dùng tài khoản đã đăng ký.',`<section class="stack-sm"><strong>Đăng nhập nhanh</strong><div class="quick grid2">${[['visitor','compass'],['student','school'],['teacher','users'],['admin','shield']].map(([r,i])=>btn(roles[r],`data-role="${r}"`,i)).join('')}</div></section>
     <div class="or">hoặc đăng nhập bằng email</div>
     <form class="stack-sm">${email()}${password()}<div class="rowline"><span class="small sub">Tài khoản thực hành</span>${link(href('forgot-password'),'Quên mật khẩu?','','text-link')}</div>${submit('Đăng nhập','arrow')}</form>
     <p class="centered small">Chưa có tài khoản? ${link(href('register'),'Đăng ký học sinh','','text-link')}</p>`);

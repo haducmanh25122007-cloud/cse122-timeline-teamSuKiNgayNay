@@ -24,7 +24,7 @@ export const link = (url, title, glyph = '', cls = 'button') => `<a class="${cls
 export const btn = (title, attr, glyph = '', cls = 'button') => `<button class="${cls}" type="button" ${attr}>${icon(glyph)}${esc(title)}</button>`;
 export const circular = (label, glyph, attr) => btn('', `aria-label="${esc(label)}" title="${esc(label)}" ${attr}`, glyph, 'icon-btn');
 export const submit = (text = 'Lưu thay đổi', glyph = 'check') => `<button class="button primary" type="submit">${icon(glyph)}${esc(text)}</button>`;
-export const heading = (kicker, title, desc = '', actions = '') => `<header class="title-row"><div><div class="eyebrow">${esc(kicker)}</div><h1>${esc(title)}</h1>${desc ? `<p>${esc(desc)}</p>` : ''}</div>${actions}</header>`;
+export const heading = (kicker, title, desc = '', actions = '') => `<header class="title-row"><div class="title-text"><div class="eyebrow">${esc(kicker)}</div><h1>${esc(title)}</h1>${desc ? `<p>${esc(desc)}</p>` : ''}</div>${actions}</header>`;
 export const empty = (title = 'Chưa có dữ liệu', info = 'Nội dung sẽ xuất hiện tại đây khi có dữ liệu.', actions = '', glyph = 'archive') => `<section class="empty full">${icon(glyph)}<h3>${esc(title)}</h3><p>${esc(info)}</p>${actions}</section>`;
 export const tag = (title, type = '') => `<span class="tag ${type}">${esc(title)}</span>`;
 export const photo = (key, eager = false) => {
@@ -104,15 +104,17 @@ const menus = {
 };
 export function shell() {
   const me = current(); const signed = role() !== 'visitor';
-  const brand = `<a class="brand" href="${href('index')}"><img src="${root}assets/icons/seal.svg" width="45" height="48" alt="">Sử Ký Số</a>`;
+  const brand = `<a class="brand" href="${href('index')}"><img src="${root}assets/icons/seal.svg" width="44" height="44" alt="">Sử Ký Số</a>`;
+  const symbols = {index:'landmark', 'visitor-preview':'timeline', gallery:'photo', quiz:'quiz', dashboard:'grid', timeline:'timeline', causality:'graph', submission:'file', assignment:'quiz', event:'calendar', user:'users', config:'settings'};
   const menu = menus[role()].map(([slug,label]) => {
     const [name, hash] = slug.split('#');
-    return `<a href="${href(name)}${hash ? '#'+hash : ''}" ${page===name && (!hash ? !location.hash : location.hash === '#'+hash) ? 'aria-current="page"' : ''}>${label}</a>`;
+    const symbol = symbols[hash || name] || symbols[name.split('-')[1]];
+    return `<a href="${href(name)}${hash ? '#'+hash : ''}" ${page===name && (!hash ? !location.hash : location.hash === '#'+hash) ? 'aria-current="page"' : ''}>${icon(symbol)}${label}</a>`;
   }).join('');
   const account = signed ? `<a class="icon-btn" aria-label="Thông báo" href="${href('notifications')}">${icon('bell')}</a>
     <div class="account"><button id="account-menu" aria-label="Tài khoản" aria-expanded="false" aria-controls="account-list" class="avatar">${esc(me.name.split(' ').slice(-2).map(s => s[0]).join('').toUpperCase())}</button>
     <div id="account-list" class="pop" hidden><header><strong>${esc(me.name)}</strong><small>${roles[role()]}</small></header>
-    <a href="${href(dashboard())}">${icon('grid')}Tổng quan</a><a href="${href('profile')}">${icon('user')}Hồ sơ cá nhân</a><a href="${href('settings')}">${icon('settings')}Cài đặt</a><button id="logout">${icon('out')}Đăng xuất</button></div></div>` : link(href('login'),'Đăng nhập','arrow','button primary');
+    <a href="${href(dashboard())}">${icon('grid')}Tổng quan</a><a href="${href('profile')}">${icon('user')}Hồ sơ cá nhân</a><a href="${href('settings')}">${icon('settings')}Cài đặt</a><button id="logout">${icon('out')}Đăng xuất</button></div></div>` : link(href('login'),'Đăng nhập','open','button primary');
   $('.mast').innerHTML = `<div class="wrap mast-inner">${brand}<nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">${menu}</nav><div class="tools">${circular('Giao diện','moon','id="theme"')}${account}${circular('Mở điều hướng','menu','id="nav-toggle" aria-controls="site-nav" aria-expanded="false"')}</div></div>`;
   $('.site-footer').innerHTML = `<div class="wrap stack"><div class="rowline">${brand}<div class="actions">${link(href('visitor-preview')+'#gallery','Kho tư liệu','','')}${link(href('settings'),'Cài đặt','','')}${link(root+'docs/image-attributions.md','Nguồn hình ảnh','','')}</div></div><div class="rowline"><span>Sử Ký Ngày Nay · CSE122-67ANM01</span><span>TimeLine &nbsp; / &nbsp; BTL-09</span></div></div>`;
   theme(localStorage.getItem('skn.theme') || 'light');
@@ -125,10 +127,34 @@ export function shell() {
       if (!button) continue;
       const open = button === target && button.getAttribute('aria-expanded') !== 'true';
       button.setAttribute('aria-expanded', String(open));
-      if (panel === '#site-nav') $(panel).classList.toggle('open',open);
+      if (panel === '#site-nav') {
+        $(panel).classList.toggle('open',open);
+        button.setAttribute('aria-label',open?'Đóng điều hướng':'Mở điều hướng');
+        button.title = button.getAttribute('aria-label');
+        const next = open ? 'close' : 'menu';
+        if (button.dataset.symbol !== next) {
+          button.innerHTML = icon(next);
+          button.dataset.symbol = next;
+        }
+      }
       else $(panel).hidden = !open;
     }
   }
-  document.addEventListener('click', e => toggle(e.target.closest('#nav-toggle,#account-menu')));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') toggle(null); });
+  document.addEventListener('click', e => {
+    const trigger = e.target.closest('#nav-toggle,#account-menu');
+    toggle(trigger);
+    if (trigger?.id === 'nav-toggle' && trigger.getAttribute('aria-expanded') === 'true') {
+      $('#site-nav a')?.focus({preventScroll:true});
+    }
+  });
+  document.addEventListener('focusin', e => {
+    if (!e.target.closest('.mast')) toggle(null);
+  });
+  matchMedia('(max-width:1020px)').addEventListener('change', () => toggle(null));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const open = $('.mast [aria-expanded=true]');
+    toggle(null);
+    open?.focus();
+  });
 }

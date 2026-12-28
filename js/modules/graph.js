@@ -80,7 +80,7 @@ export function graph(parent, links, focus, onSelect) {
       ${lines(e.title).map((line,i)=>`<text x="95" y="${57+i*19}">${esc(line)}</text>`).join('')}</g>`;
   }).join('');
   parent.innerHTML=`<div class="graph-tools rowline"><div class="cluster">${tag(pos.size+' mốc')}<small class="sub">Kéo để di chuyển · Chọn mốc để xem liên hệ</small></div><div class="cluster">${circular('Thu nhỏ','minus','data-graph-zoom="-1"')}<output>100%</output>${circular('Phóng to','plus','data-graph-zoom="1"')}${circular('Đưa về mốc chính','reset','data-graph-reset')}</div></div>
-    <div class="diagram" tabindex="0" role="region" aria-label="Sơ đồ kéo và thu phóng"><svg aria-label="Các mốc và quan hệ" role="group" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><defs><marker id="${marker}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--gold)"/></marker></defs>${paths}${nodes}</svg></div>`;
+    <div class="diagram" tabindex="0" role="region" aria-label="Sơ đồ kéo và thu phóng"><svg aria-label="Các mốc và quan hệ" role="group" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><defs><marker id="${marker}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="var(--bronze)"/></marker></defs>${paths}${nodes}</svg></div>`;
   const area=$('.diagram',parent), drawing=$('svg',area);
   let scale=1, selected=focus;
   function pan(id) {
