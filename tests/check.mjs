@@ -4,6 +4,10 @@ import assert from 'node:assert/strict';
 import { photos } from '../js/photos.js';
 const read = f => readFileSync(f, 'utf8');
 assert.equal(read('db.json'), read('assets/data/db.json'));
+// Khi mở ảnh riêng, trình duyệt còn có thể hỏi biểu tượng ở gốc website.
+const favicon = readFileSync('favicon.ico');
+assert.equal(favicon.readUInt32LE(), 0x00010000, 'Định dạng ICO');
+assert.ok(favicon.readUInt16LE(4) > 0, 'Thiếu kích thước biểu tượng');
 const data = JSON.parse(read('db.json'));
 const min = {
   users: 8,
