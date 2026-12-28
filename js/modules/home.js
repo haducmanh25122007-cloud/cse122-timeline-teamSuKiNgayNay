@@ -17,13 +17,31 @@ export function render() {
     .map((event, index) => ({ event, index }))
     .sort((a, b) => a.event.date.localeCompare(b.event.date));
   const years = chronology
-    .map(
-      ({ event, index }) =>
-        `
-          <button type="button" data-year="${index}" aria-label="${esc(event.year + ' · ' + event.title)}" aria-pressed="false"><span>${esc(event.year)}</span>
-          <i aria-hidden="true"></i></button>
-        `
-    )
+    .map(({ event, index }) => {
+      const label = esc(event.year + ' · ' + event.title);
+      const year = `<span>${esc(event.year)}</span><i aria-hidden="true"></i>`;
+      return `<button type="button" data-year="${index}" aria-label="${label}" aria-pressed="false">${year}</button>`;
+    })
+    .join('');
+  const topics = active('periods')
+    .map((period, index) => {
+      const image = period.image || records.find(e => e.periodId === period.id)?.image;
+      return `
+        <a class="topic" href="${preview}?period=${esc(period.id)}">
+          <div class="frame">
+            ${photo(image)}
+            <span class="topic-no">Chủ đề ${pad(index + 1)}</span>
+          </div>
+          <div class="topic-body">
+            <div class="rowline">
+              <h3>${esc(period.short || period.title)}</h3>
+              ${icon('open')}
+            </div>
+            <p>${esc(period.description)}</p>
+          </div>
+        </a>
+      `;
+    })
     .join('');
   main.innerHTML = `
     <section class="hero" aria-label="Triển lãm nổi bật" aria-roledescription="Trình chiếu">
@@ -66,25 +84,7 @@ export function render() {
         ${link(preview, 'Tất cả sự kiện', 'arrow', 'text-link')}
       </header>
       <div class="topic-grid">
-        ${active('periods')
-        .map(
-          (p, i) => `
-            <a class="topic" href="${preview}?period=${esc(p.id)}">
-            <div class="frame">
-              ${photo(p.image || records.find(e => e.periodId === p.id)?.image)}
-              <span class="topic-no">Chủ đề ${pad(i + 1)}</span>
-            </div>
-            <div class="topic-body">
-              <div class="rowline">
-                <h3>${esc(p.short || p.title)}</h3>
-                ${icon('open')}
-              </div>
-              <p>${esc(p.description)}</p>
-            </div>
-            </a>
-          `
-        )
-        .join('')}
+        ${topics}
       </div>
     </section>
     <section class="wrap learn-band">
