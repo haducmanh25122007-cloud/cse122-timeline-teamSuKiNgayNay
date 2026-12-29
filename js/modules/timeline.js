@@ -28,6 +28,7 @@ import {
 import { gallery, showPhoto } from './gallery.js';
 import { milestoneDate } from './dates.js';
 import { summarize, note } from './assistant.js';
+import { renderLessons } from './lessons.js';
 // Lọc trước khi sắp xếp để không thay đổi thứ tự của dữ liệu gốc.
 function filterEvents(records, filters) {
   const { route, period, era, book, query } = filters;
@@ -43,10 +44,11 @@ function filterEvents(records, filters) {
     return fold([event.title, event.figures, event.year].join(' ')).includes(keyword);
   });
   if (order) return matches.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
-  return matches.sort((a, b) => a.date.localeCompare(b.date));
+  return matches.sort((a, b) => a.year - b.year || a.date.localeCompare(b.date));
 }
 
 export function render() {
+  if (params.get('view') === 'lessons' || params.has('lessonId')) return renderLessons();
   const initial = events();
   const me = current();
   let selected =
@@ -61,7 +63,7 @@ export function render() {
       : preferred;
   main.innerHTML = `
     <div class="wrap within">
-      ${heading('Không gian học tập', 'Trục thời gian', 'Kéo dải mốc hoặc chọn một sự kiện để mở hồ sơ tư liệu.', link('#gallery', 'Kho tư liệu', 'photo'))}
+      ${heading('Không gian học tập', 'Trục thời gian', 'Kéo dải mốc hoặc chọn một sự kiện để mở hồ sơ tư liệu.', link(href('student-timeline') + '?view=lessons', 'Nội dung bài học', 'book') + link('#gallery', 'Kho tư liệu', 'photo'))}
       <div class="stack-lg">
         <section class="panel stack timeline-panel" aria-label="Khám phá sự kiện">
           <form class="filters" id="timeline-filters">
@@ -241,7 +243,7 @@ export function render() {
         .map(
           e =>
             `
-              <button type="button" data-milestone="${esc(e.id)}" class="milestone"><time datetime="${esc(e.date)}">${e.year}</time><span class="dot"></span>
+              <button type="button" data-milestone="${esc(e.id)}" class="milestone"><time datetime="${esc(e.date)}">${e.year < 0 ? Math.abs(e.year) + ' TCN' : e.year}</time><span class="dot"></span>
               ${photo(e.image)}
               <strong>${esc(e.title)}</strong></button>
             `

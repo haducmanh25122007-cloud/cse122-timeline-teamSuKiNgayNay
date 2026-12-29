@@ -168,7 +168,7 @@ time { color: var(--sub); }
   pointer-events: none;
   background:
     linear-gradient(97deg, #073d37 15%, #073d37f5 32%, #073934ab 61%, #062d2c44 86%, #041c1c74),
-    url('../assets/exhibit/bronze.svg') -165px 47% / 570px no-repeat;
+    url('../assets/images/dong-son.jpg') -165px 47% / 570px no-repeat;
 }
 :is(.button, .icon-btn, .text-link, .pill, .tag) {
   display: inline-flex;

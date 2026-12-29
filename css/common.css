@@ -41,7 +41,7 @@
   aspect-ratio: 1;
   width: 105%;
   opacity: 0.096;
-  background: url('../assets/exhibit/bronze.svg') center / contain no-repeat;
+  background: url('../assets/images/dong-son.jpg') center / contain no-repeat;
   pointer-events: none;
 }
 .auth-picture strong {

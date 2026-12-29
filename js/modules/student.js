@@ -35,6 +35,7 @@ export function render() {
           ['Lượt thi thử', results.length, 'quiz'],
           ['Bài cần nộp', tasks.length, 'file']
         ])}
+        <section class="panel rowline"><div class="stack-sm"><span class="eyebrow">Thư viện học tập</span><h2>Nội dung bài học lớp 10, 11, 12</h2><p>Đã hoàn thành ${(me.completedLessonIds || []).length}/${active('lessons').length} bài. Chọn khối, chương và bộ sách để tiếp tục đọc.</p></div>${link(href('student-timeline') + '?view=lessons', 'Mở nội dung bài học', 'book', 'button primary')}</section>
         <div class="dash-grid">
           <div class="stack">
             ${

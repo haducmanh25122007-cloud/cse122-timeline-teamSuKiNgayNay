@@ -1,4 +1,4 @@
-// Đọc và lưu chín danh mục qua API hoặc bản dữ liệu trên thiết bị.
+// Đọc học liệu, tiến độ và dữ liệu nghiệp vụ qua API hoặc bản lưu trên thiết bị.
 // Để trống khi chạy Pages. Có thể đổi trong Cài đặt mà không cần sửa mã.
 export const API_BASE_URL = '';
 export const collections = [
@@ -10,23 +10,27 @@ export const collections = [
   'quizQuestions',
   'quizResults',
   'assignments',
-  'submissions'
+  'submissions',
+  'grades',
+  'chapters',
+  'lessons'
 ];
 const dbKey = 'skn.data.v1';
+const curriculumVersion = '2026-12-curriculum-3';
 const baseKey = 'skn.api';
 const seed = new URL('../assets/data/db.json', import.meta.url);
 let base = '';
 let offline = false;
 export const db = {};
-export const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
-export const byId = (name, id) => db[name]?.find(row => String(row.id) === String(id));
-export const active = name => (db[name] || []).filter(row => row.status === 'active');
+export const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+export const byId = (name, id) => db[name]?.find((row) => String(row.id) === String(id));
+export const active = (name) => (db[name] || []).filter((row) => row.status === 'active');
 export const getBase = () => localStorage.getItem(baseKey) ?? API_BASE_URL;
 export const isRemote = () => Boolean(base);
 export const usingFallback = () => offline;
 export const simulation = () => localStorage.getItem('skn.sim') || 'normal';
-export const setSimulation = mode => localStorage.setItem('skn.sim', mode);
-export const clone = obj => JSON.parse(JSON.stringify(obj));
+export const setSimulation = (mode) => localStorage.setItem('skn.sim', mode);
+export const clone = (obj) => JSON.parse(JSON.stringify(obj));
 
 export function setBase(value) {
   value = value.trim().replace(/\/+$/, '');
@@ -58,7 +62,7 @@ async function request(url, method = 'GET', data) {
 // Kiểm tra cấu trúc dữ liệu trước khi gắn vào giao diện.
 function assertData(data) {
   for (const key of collections) {
-    if (!Array.isArray(data[key]) || data[key].some(row => row.id == null))
+    if (!Array.isArray(data[key]) || data[key].some((row) => row.id == null))
       throw Error(`Thiếu dữ liệu ${key}.`);
   }
   return data;
@@ -70,8 +74,11 @@ export async function init() {
   offline = false;
   if (base) {
     try {
-      const rows = await Promise.all(collections.map(name => request(`${base}/${name}`)));
-      Object.assign(db, assertData(Object.fromEntries(collections.map((key, i) => [key, rows[i]]))));
+      const rows = await Promise.all(collections.map((name) => request(`${base}/${name}`)));
+      Object.assign(
+        db,
+        assertData(Object.fromEntries(collections.map((key, i) => [key, rows[i]])))
+      );
       return;
     } catch {
       offline = true;
@@ -79,8 +86,46 @@ export async function init() {
     }
   }
   const stored = localStorage.getItem(dbKey);
-  const data = assertData(stored ? JSON.parse(stored) : await request(seed));
-  if (!stored) localStorage.setItem(dbKey, JSON.stringify(data));
+  let data = stored ? JSON.parse(stored) : await request(seed);
+  if (stored && localStorage.getItem('skn.curriculum.version') !== curriculumVersion) {
+    const fresh = await request(seed);
+    // Giữ tài khoản, bài nộp, kết quả thi và dữ liệu do người dùng tạo.
+    for (const name of [
+      'grades',
+      'chapters',
+      'lessons',
+      'periods',
+      'events',
+      'timelines',
+      'quizQuestions'
+    ]) {
+      const old = data[name] || [];
+      data[name] = [
+        ...fresh[name].map((row) => {
+          const previous = old.find((x) => x.id === row.id);
+          if (!previous || ['grades', 'chapters', 'lessons'].includes(name)) return row;
+          // Cập nhật nội dung biên soạn đã sửa, giữ trạng thái quản trị của bản ghi.
+          if (name === 'quizQuestions' && row.origin === 'authored')
+            return { ...row, status: previous.status ?? row.status };
+          return {
+            ...row,
+            ...previous,
+            lessonId: row.lessonId,
+            lessonIds: row.lessonIds,
+            chapterId: row.chapterId,
+            grade: row.grade,
+            difficulty: row.difficulty,
+            origin: row.origin,
+            ...(name === 'events' ? { image: row.image, photoNote: row.photoNote } : {})
+          };
+        }),
+        ...old.filter((row) => !fresh[name].some((x) => x.id === row.id))
+      ];
+    }
+  }
+  data = assertData(data);
+  localStorage.setItem(dbKey, JSON.stringify(data));
+  localStorage.setItem('skn.curriculum.version', curriculumVersion);
   Object.assign(db, data);
 }
 
@@ -88,6 +133,7 @@ export async function init() {
 export async function restore() {
   const data = assertData(await request(seed));
   localStorage.setItem(dbKey, JSON.stringify(data));
+  localStorage.setItem('skn.curriculum.version', curriculumVersion);
   for (const key of Object.keys(localStorage)) {
     if (/^skn\.(draft|attempt|ai|notes|log|sim)\b/.test(key)) localStorage.removeItem(key);
   }
@@ -109,7 +155,7 @@ export function logAction(action, label) {
 }
 
 export function uid() {
-  return Array.from(crypto.getRandomValues(new Uint32Array(3)), n => n.toString(36)).join('');
+  return Array.from(crypto.getRandomValues(new Uint32Array(3)), (n) => n.toString(36)).join('');
 }
 // Truyền id để sửa, bỏ qua id để tạo mới. Không xóa dữ liệu đang được tham chiếu.
 
@@ -122,13 +168,16 @@ export async function save(name, values, id) {
     !prev &&
     name === 'submissions' &&
     db.submissions.some(
-      s => s.assignmentId === values.assignmentId && s.userId === values.userId && s.status !== 'draft'
+      (s) =>
+        s.assignmentId === values.assignmentId && s.userId === values.userId && s.status !== 'draft'
     )
   ) {
     throw Error('Bài này đã được nộp. Hãy tải lại trang để xem kết quả.');
   }
   if (name === 'quizResults' && values.token) {
-    const existing = db.quizResults.find(r => r.token === values.token && r.userId === values.userId);
+    const existing = db.quizResults.find(
+      (r) => r.token === values.token && r.userId === values.userId
+    );
     if (existing) return existing;
   }
   if (id != null && !prev) throw Error('Không tìm thấy bản ghi. Hãy tải lại trang.');
@@ -143,7 +192,7 @@ export async function save(name, values, id) {
   };
   if (
     name === 'users' &&
-    db.users.some(u => u.id !== item.id && u.email.toLowerCase() === item.email.toLowerCase())
+    db.users.some((u) => u.id !== item.id && u.email.toLowerCase() === item.email.toLowerCase())
   ) {
     throw Error('Email này đã được sử dụng.');
   }
@@ -151,7 +200,7 @@ export async function save(name, values, id) {
     const path = `${base}/${name}` + (prev ? '/' + encodeURIComponent(prev.id) : '');
     item = { ...item, ...(await request(path, prev ? 'PUT' : 'POST', item)) };
   }
-  const rows = prev ? db[name].map(r => (r.id === prev.id ? item : r)) : [...db[name], item];
+  const rows = prev ? db[name].map((r) => (r.id === prev.id ? item : r)) : [...db[name], item];
   if (!base) localStorage.setItem(dbKey, JSON.stringify({ ...db, [name]: rows }));
   db[name] = rows;
   logAction(prev ? 'Cập nhật' : 'Tạo mới', item.title || item.name || item.label || name);
