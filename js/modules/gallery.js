@@ -1,12 +1,21 @@
 // Lọc ảnh tư liệu và mở trình xem ảnh bằng chuột hoặc bàn phím.
 import { photos } from '../photos.js';
-import { $, esc, modal, circular, photo, credit, on, btn, pad, icon } from '../ui.js';
+import { $, esc, modal, circular, photo, credit, on, btn, pad, icon, href } from '../ui.js';
+
+const photoKinds = {
+  historical: 'Ảnh lịch sử cùng thời',
+  portrait: 'Ảnh nhân vật lịch sử',
+  document: 'Bản chụp văn kiện, tư liệu',
+  artifact: 'Ảnh chụp hiện vật',
+  site: 'Ảnh chụp di tích, địa điểm'
+};
+const photoDetails = item => `<small class="sub">${esc(photoKinds[item.kind] || 'Ảnh tư liệu')} · ${item.width} × ${item.height} px</small>`;
 
 function historyNote(key) {
   if (key !== 'van-mieu') return '';
   return `
     <p class="small">Liên hệ Lịch sử 10 · Văn minh Đại Việt. Triều Lý dựng Văn Miếu năm 1070 và lập Quốc Tử Giám năm 1076.
-    Kết nối tri thức bài 10, Chân trời sáng tạo bài 18, Cánh diều bài 15.
+    <a href="${href('student-timeline')}?view=lessons&lessonId=l10-18">Đọc bài Văn minh Đại Việt</a>.
     <a href="https://www.vanmieu.gov.vn/vi/introduction/site-history" target="_blank" rel="noopener">Lịch sử di tích ↗</a>
     </p>
   `;
@@ -39,6 +48,7 @@ export function showPhoto(keys, start = 0) {
         </div>
         <figcaption>
           ${credit(key)}
+          ${photoDetails(item)}
           ${historyNote(key)}
         </figcaption>
       </figure>
@@ -84,6 +94,7 @@ export function gallery(parent, keys = Object.keys(photos), initial = 6) {
         <div class="stack-sm">
           <div class="eyebrow">Bộ sưu tập · ${pad(list.length)} ảnh</div>
           <h2>Kho tư liệu lịch sử</h2>
+          <p class="sub small">Ảnh lịch sử, bản chụp văn kiện và di tích có nguồn, tác giả, giấy phép. Niên đại ảnh được ghi trong chú thích khi khác mốc sự kiện.</p>
         </div>
       </header>
       <div class="grid3">${list
@@ -96,6 +107,7 @@ export function gallery(parent, keys = Object.keys(photos), initial = 6) {
                 <span>${icon('expand')}</span></button>
                 <figcaption>
                   ${credit(key)}
+                  ${photoDetails(photos[key])}
                 </figcaption>
               </figure>
             `
