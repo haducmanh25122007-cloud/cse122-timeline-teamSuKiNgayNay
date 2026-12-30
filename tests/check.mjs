@@ -18,7 +18,10 @@ const min = {
   quizQuestions: 48,
   quizResults: 6,
   assignments: 6,
-  submissions: 8
+  submissions: 8,
+  grades: 3,
+  chapters: 19,
+  lessons: 50
 };
 assert.deepEqual(Object.keys(data).sort(), Object.keys(min).sort());
 for (const [key, count] of Object.entries(min)) {
@@ -28,12 +31,13 @@ for (const [key, count] of Object.entries(min)) {
 }
 const ids = key => new Set(data[key].map(row => row.id));
 const events = ids('events');
-assert.equal(Object.keys(photos).length, 20);
+assert.ok(Object.keys(photos).length >= 47, 'Ảnh tư liệu cho cả ba khối');
 for (const [name, p] of Object.entries(photos)) {
   assert.ok(p.author && p.license && p.source.startsWith('https://commons.wikimedia.org/wiki/File:'));
   const bytes = readFileSync('assets/images/' + name + '.jpg');
   assert.equal(bytes.readUInt16BE(), 0xffd8);
   assert.equal(bytes.readUInt16BE(bytes.length - 2), 0xffd9);
+  assert.ok(p.width >= 800, 'Chiều rộng ảnh ' + name);
 }
 for (const e of [...data.events, ...data.quizQuestions]) {
   assert.ok(ids('periods').has(e.periodId));
@@ -43,7 +47,7 @@ for (const e of [...data.events, ...data.quizQuestions]) {
   );
 }
 for (const e of data.events)
-  assert.ok(photos[e.image] && e.year === Number(e.date.slice(0, 4)) && e.meaning && e.detail);
+  assert.ok(photos[e.image] && e.year === Number(e.date.match(/^-?\d+/)?.[0]) && e.meaning && e.detail, e.id);
 for (const t of data.timelines) assert.ok(t.eventIds.every(id => events.has(id)));
 for (const c of data.causalityLinks) assert.ok(events.has(c.fromEventId) && events.has(c.toEventId));
 const visited = new Set();
@@ -131,11 +135,12 @@ const paper = data.quizQuestions.filter(q => q.examCode === '0801');
 assert.equal(paper.filter(q => q.type === 'mcq').length, 24);
 assert.equal(paper.filter(q => q.type === 'tf').length, 4);
 assert.equal(new Set(paper.map(q => q.periodId)).size, 6);
-assert.equal(data.quizQuestions.length, 60);
-assert.equal(data.periods.length, 6);
+assert.ok(data.quizQuestions.length >= 260);
+assert.equal(data.quizQuestions.filter(q => q.origin === 'exam').length, 60);
+assert.equal(data.periods.length, 19);
 assert.equal(new Set(data.timelines.flatMap(t => t.eventIds)).size, events.size);
 assert.equal(
-  new Set(data.quizQuestions.map(q => [q.examYear, q.examCode, q.type, q.number].join('-'))).size,
+  new Set(data.quizQuestions.filter(q => q.origin === 'exam').map(q => [q.examYear, q.examCode, q.type, q.number].join('-'))).size,
   60
 );
 for (const c of data.causalityLinks) {

@@ -13,7 +13,7 @@
 ## Quy tắc làm việc
 
 - Mỗi tệp có một người phụ trách. Khi cần thay đổi tệp dùng chung, ghi đề nghị trong task để người sở hữu sửa. Người khác được nhập mô-đun và dùng chức năng hiện có.
-- SV1 quản lý `sv1-visitor-student.css`, `responsive.css` và mã trang khách, học sinh. SV2 quản lý `sv2-teacher.css`, mã giáo viên, trợ lý, hai tệp dữ liệu, tầng API và công cụ soạn học liệu. SV3 quản lý `sv3-admin.css`, các kiểu dùng chung, khung trang, xác thực và kiểm thử. Xem [kiểm kê màn hình](screen-list.md) và [kịch bản từng video](obs-video-script-guide.md).
+- SV1 quản lý `sv1-visitor-student.css`, `responsive.css`, mã trang khách/học sinh, mô-đun đọc bài, ôn tập, `js/photos.js`, ảnh JPEG, ba manifest ảnh và công cụ lấy ảnh. SV2 quản lý `sv2-teacher.css`, mã giáo viên, trợ lý, hai tệp dữ liệu, chỉ mục SGK, tầng API và công cụ soạn học liệu. SV3 quản lý `sv3-admin.css`, các kiểu dùng chung, khung trang, xác thực, phông, tài nguyên nền dùng chung, kiểm thử, công cụ đóng gói và hồ sơ phân công. Xem [kiểm kê màn hình](screen-list.md) và [kịch bản từng video](obs-video-script-guide.md).
 - Tạo task, tách nhánh từ `dev`, hiểu và thử mã, commit theo từng thay đổi, đẩy nhánh bằng tài khoản cá nhân và mở PR vào `dev`. Mô tả cách thử, ảnh, phạm vi và video. Ghi đúng người đã chỉnh sửa và khai báo [việc dùng AI](ai-usage-report.md).
 - SV2 review phần của SV3 và SV1. SV3 hoặc SV1 review phần của SV2. Người khác xem và duyệt trước khi hợp nhất. Chọn thứ tự **SV3 → SV2 → SV1**. Sau khi tích hợp đủ, kiểm thử lại `dev` rồi mới mở PR từ `dev` vào `main`.
 - Viết commit ngắn, mô tả thay đổi cụ thể với `feat:`, `fix:`, `style:`, `refactor:` hoặc `docs:`. Tránh nội dung chung chung và commit rỗng. Mỗi người tự thực hiện và giải thích ít nhất một luồng hoàn chỉnh từ giao diện đến dữ liệu, có phần sửa trực tiếp khi quay.
@@ -21,9 +21,23 @@
 ## Điểm giao nhau
 
 - SV1 và SV2 thống nhất `event.id`, `textbookRefs` và cách sắp xếp `eventIds`. Kiểm tra một trục vừa lưu bằng tài khoản học sinh.
-- SV2 và SV3 kiểm tra chín danh mục API, trạng thái lưu trữ và khôi phục. Dùng bản sao dữ liệu để thử ghi từ xa.
+- SV2 và SV3 kiểm tra 12 danh mục API, trạng thái lưu trữ và khôi phục. Dùng bản sao dữ liệu để thử ghi từ xa.
 - SV3 và SV1 rà bố cục đầu trang, chân trang, nhãn điều khiển, SVG, khung ảnh và thứ tự hiển thị trên thiết bị nhỏ.
 - Cả nhóm dùng cùng kịch bản nộp và chấm một bài. Đối chiếu điểm, nhận xét và thông báo ở cả hai đầu luồng.
+
+## Ba gói bàn giao
+
+`scripts/package-students.py` quyết định chủ sở hữu từ đường dẫn, không lấy lại phân công từ gói cũ. Công cụ chặn sai số trang **8 / 5 / 10**, trùng đường dẫn kể cả khác hoa thường, thiếu tệp hoặc checksum không khớp. Mỗi gói chỉ chứa phần phụ trách; ghép đủ ba thư mục `code/` để chạy ứng dụng.
+
+```powershell
+python scripts/package-students.py --plan
+python scripts/package-students.py
+python scripts/package-students.py --check
+```
+
+`--plan` và `--check` chỉ đọc. Lệnh không có cờ đồng bộ ba thư mục và ZIP tại `../BTL09_CHIA_3_SV/`; đặt `--destination` khi dùng vị trí khác. Trước khi đồng bộ, công cụ sao lưu nguyên bản các gói, hướng dẫn và sửa riêng vào `_history/` trong thư mục phân phối.
+
+`manifest-upgrade.json` ghi nhánh, commit, SHA-256 cây nguồn, trạng thái chưa commit, số tệp và checksum từng ZIP. `manifest.json` trong mỗi gói ghi số byte và SHA-256 từng tệp. Công cụ đối chiếu lại nguồn, bản giải nén và mọi mục trong ZIP. Chạy lại sau commit cuối để các manifest ghi đúng mã phiên bản bàn giao. Báo cáo tổng quan và hướng dẫn cá nhân được dựng lại theo danh sách mới; bằng chứng QA/Git của phiên cũ được giữ cùng bản sao lưu.
 
 ## Lịch sử trước khi chia lại mã nguồn
 

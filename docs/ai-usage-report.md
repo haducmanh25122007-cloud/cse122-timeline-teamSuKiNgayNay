@@ -2,6 +2,8 @@
 
 ## Trong quá trình thực hiện
 
+Đợt nâng cấp ngày 30/12/2026 dùng ChatGPT Codex để hoàn thiện cây 51 bài học/19 chương, 204 câu ôn tập tự biên soạn, giao diện bốn cấp đề, 73 ảnh tư liệu nguồn mở, migration dữ liệu và các bộ kiểm thử. Các ảnh được lấy từ nguồn tư liệu có giấy phép; không dùng ảnh sinh mới cho sự kiện. Mã được kiểm tra bằng Chrome tại cổng 8080, và thay đổi được ghi bằng tài khoản Git thực tế của phiên làm việc. Các gói sinh viên phân theo trách nhiệm tệp, không chứng minh từng sinh viên tự viết nội dung do AI hỗ trợ.
+
 Trợ lý lập trình đã hỗ trợ thiết kế, triển khai HTML/CSS/JavaScript, chuẩn hóa dữ liệu, đối chiếu nguồn công khai, tạo bộ kiểm thử, viết tài liệu và vận hành Git. Phần ảnh chính sử dụng JPEG có tác giả và giấy phép trên Wikimedia Commons. Từng ảnh được lưu cùng kích thước, chú thích và liên kết nguồn trong [hồ sơ ảnh](image-attributions.md).
 
 Các đề thi, đáp án và số bài được gắn nguồn riêng. Đoạn dẫn và bảng ở một số câu được lược thuật để đọc trên màn hình. Câu thực hành do giáo viên tạo được tách khỏi bộ đề gốc. Việc đối chiếu nguồn trực tuyến và kiểm thử phần mềm chưa thay thế thẩm định chuyên môn của giáo viên Lịch sử.

@@ -74,7 +74,7 @@ function apiPanel(root) {
           ${tag(connection(), isRemote() ? 'good' : usingFallback() ? 'warn' : 'info')}
         </div>
         ${field('endpoint', 'URL gốc JSON Server hoặc MockAPI', getBase(), 'url', 'placeholder="http://127.0.0.1:3001"')}
-        <p class="small sub">Để trống để dùng bản cục bộ. API cần hỗ trợ GET, POST và PUT cho cả 9 danh mục. Nếu không đọc được, hệ thống tự chuyển về dữ liệu trên thiết bị.</p>
+        <p class="small sub">Để trống để dùng bản cục bộ. API cần hỗ trợ GET, POST và PUT cho cả ${collections.length} danh mục. Nếu không đọc được, hệ thống tự chuyển về dữ liệu trên thiết bị.</p>
         <details>
           <summary>Danh mục cần có</summary>
           <p class="small sub breakable">${collections.join(' · ')}</p>

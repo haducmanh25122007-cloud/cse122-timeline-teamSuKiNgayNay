@@ -191,6 +191,7 @@ async function worker() {
       results.push({ ...tc, ...inspection });
       await p.screenshot({
         path: `${images}/${name}-${width}-${theme}.jpg`,
+        timeout: 45000,
         quality: 83,
         animations: 'disabled',
         type: 'jpeg',
@@ -221,7 +222,7 @@ async function worker() {
   await ctx.close();
 }
 try {
-  await Promise.all(Array.from({ length: Number(process.env.QA_WORKERS || 3) }, worker));
+  await Promise.all(Array.from({ length: Number(process.env.QA_WORKERS || 2) }, worker));
   const seen = new Set();
   const files = new Set();
   for (const r of results)

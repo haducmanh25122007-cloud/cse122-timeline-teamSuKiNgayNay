@@ -20,25 +20,25 @@ Xem [phân công](docs/team-assignment.md), [danh mục 23 trang](docs/screen-li
 
 Dùng mũi tên ở ảnh bìa để chuyển qua bốn sự kiện hoặc chọn thẳng năm 1945, 1954, 1973 hay 1975. Mở tên sự kiện để xem tư liệu, tác giả và bối cảnh. Thanh đọc ở mép trên theo dõi vị trí cuộn. Nếu thiết bị bật giảm chuyển động, nội dung sẽ hiện ngay.
 
-Giao diện sử dụng xanh ngọc, vàng đồng, Playfair Display và Be Vietnam Pro. Xem [quy tắc thiết kế và ba mẫu tham khảo](design/design-system.md) cùng [ảnh điện thoại](design/mockups/index-390-light.jpg). Ảnh nền và biểu tượng nằm trong kho, tách riêng khỏi 20 ảnh JPEG ở thư viện lịch sử.
+Giao diện sử dụng xanh ngọc, vàng đồng, Playfair Display và Be Vietnam Pro. Xem [quy tắc thiết kế và ba mẫu tham khảo](design/design-system.md) cùng [ảnh điện thoại](design/mockups/index-390-light.jpg). Thư viện có 73 ảnh JPEG tư liệu thật lưu cục bộ, rộng từ 809 px, kèm tác giả và giấy phép. Họa tiết trống đồng SVG đã được thay bằng ảnh hiện vật thật.
 
 ## Thử trong ba phút
 
 1. Chọn **Đăng nhập → Học sinh → Trục thời gian**. Tìm “Điện Biên Phủ”, mở ảnh và xem thông tin tác giả. Chuyển giữa ba bộ sách để xem số bài của từng bộ.
 2. Mở **Xem chuỗi nhân quả**. Chọn **Truy vết từng bước** để đọc quan hệ giữa chiến thắng ngày 7/5/1954 và việc đàm phán tại Genève.
-3. Vào **Ôn thi THPT → Luyện tập**. Chọn năm và loại câu hỏi, trả lời rồi theo liên kết trong lời giải về đúng mốc. Đề bấm giờ dùng mã 0801 năm 2025, gồm 24 câu chọn đáp án và 4 nhóm đúng/sai, thời gian 50 phút.
+3. Mở **Nội dung bài học** từ tổng quan hoặc trục thời gian. Chọn khối → chương → bài, tìm theo nội dung, đối chiếu ba bộ sách và đánh dấu hoàn thành. Nút cuối bài mở đúng đề ôn hoặc mốc liên quan. **Ôn thi THPT** có đủ cấp bài / chương / khối / thi thử. Hai đề bấm giờ gồm mã 0801 năm 2025 và đề GDPT 2018 tự biên soạn, mỗi đề có 24 câu lựa chọn + 4 nhóm đúng/sai trong 50 phút.
 4. Trong **Bài tập**, lưu nháp và nộp một bài. Đăng xuất ở ảnh đại diện, chọn **Giáo viên → Bài tập → Chấm bài**. Cho điểm, nhận xét và mở lại tài khoản học sinh để xem phản hồi.
 5. Chọn **Quản trị viên → Cấu hình → API và dữ liệu** để thử trạng thái tải, rỗng hoặc lỗi. Khôi phục mẫu sẽ thay dữ liệu thực hành trên trình duyệt và kết thúc phiên hiện tại.
 
 ## Chạy cục bộ
 
-Mở terminal trong thư mục chứa `index.html`. Chế độ mặc định chỉ cần Python 3 và trình duyệt hiện đại.
+Mở terminal trong thư mục chứa `index.html`. Máy chủ tĩnh chỉ cần Node.js 22 trở lên, không cần cài thư viện để chạy.
 
 ```powershell
-python -m http.server 8000 --bind 127.0.0.1
+npm start
 ```
 
-Truy cập [trang chủ cục bộ](http://127.0.0.1:8000/). Mở qua HTTP để trình duyệt nạp được ES Modules và JSON. GitHub Pages phục vụ trực tiếp các tệp trong nhánh `main`. Bootstrap 6.0.0-alpha.2 được tham chiếu từ jsDelivr. Phông và ảnh nằm trong kho.
+Truy cập [trang chủ cục bộ](http://127.0.0.1:8080/). Mở qua HTTP để trình duyệt nạp được ES Modules và JSON. GitHub Pages phục vụ trực tiếp các tệp trong nhánh `main`. Bootstrap 6.0.0-alpha.2 được tham chiếu từ jsDelivr. Phông và ảnh nằm trong kho. Có thể đổi cổng bằng biến `PORT`.
 
 ### Tài khoản thực hành
 
@@ -69,19 +69,25 @@ Copy-Item db.json test-results/demo.json
 npx json-server --watch test-results/demo.json --port 3001 --host 127.0.0.1
 ```
 
-Để trống URL để quay lại dữ liệu trên thiết bị. Một MockAPI tương thích cần hỗ trợ GET danh sách, POST và PUT theo `id` cho cả chín danh mục. Với Pages, dùng dịch vụ HTTPS cho phép CORS. Nếu tải API không thành công, ứng dụng dùng bản đã lưu trên máy hoặc `assets/data/db.json`. Khi ghi từ xa thất bại, giao diện báo lỗi để người dùng thử lại. Hai nguồn không tự hợp nhất. Nút khôi phục không sửa máy chủ từ xa.
+Để trống URL để quay lại dữ liệu trên thiết bị. Một MockAPI tương thích cần hỗ trợ GET danh sách, POST và PUT theo `id` cho cả 12 danh mục. Với Pages, dùng dịch vụ HTTPS cho phép CORS. Nếu tải API không thành công, ứng dụng dùng bản đã lưu trên máy hoặc `assets/data/db.json`. Khi ghi từ xa thất bại, giao diện báo lỗi để người dùng thử lại. Hai nguồn không tự hợp nhất. Nút khôi phục không sửa máy chủ từ xa.
 
 ## Dữ liệu và kiểm thử
 
 | Danh mục | Số bản ghi ban đầu | Danh mục | Số bản ghi ban đầu |
 |---|---:|---|---:|
-| `users` | 9 | `quizQuestions` | 60 |
-| `periods` | 6 | `quizResults` | 6 |
-| `events` | 51 | `assignments` | 6 |
-| `timelines` | 6 | `submissions` | 8 |
-| `causalityLinks` | 34 | Ảnh JPEG lưu kèm | 20 |
+| `users` | 9 | `quizQuestions` | 264 |
+| `periods` | 19 | `quizResults` | 6 |
+| `events` | 83 | `assignments` | 6 |
+| `timelines` | 9 | `submissions` | 8 |
+| `causalityLinks` | 34 | Ảnh JPEG lưu kèm | 73 |
+| `grades` | 3 | `chapters` | 19 |
+| `lessons` | 51 | Bộ SGK được đối chiếu | 3 |
 
-60 câu giữ mã đề, số câu, giải thích và liên hệ bài học ở ba bộ sách. Phần trích dẫn và bảng tư liệu được lược thuật có xuất xứ. Các mốc, câu hỏi và liên kết có thể tra cứu trong [hồ sơ học liệu](docs/learning-sources.md). Bài làm và điểm mẫu là dữ liệu minh họa.
+51 bài gồm 21 bài lớp 10, 13 bài lớp 11 và 17 bài lớp 12, đối chiếu đủ mục lục của ba bộ SGK. Mỗi bài có mục tiêu, bốn phần kiến thức, niên biểu, tư liệu và hai đường dẫn học tiếp. Tiến độ được lưu theo tài khoản.
+
+264 câu gồm 60 câu từ các đề đã đối chiếu và 204 câu tự biên soạn. Đề chính thức 2025 mã 0801 có đủ 28 câu; các năm 2021–2024 hiện là tuyển chọn sáu câu/năm, đề tham khảo có tám câu, kèm liên kết mở toàn bộ nguồn. Không gắn nhãn các bộ tuyển chọn này là đề đầy đủ. Có thêm đề GDPT 2018 do nhóm biên soạn đúng cấu trúc 24 + 4. Mỗi kết quả lưu phạm vi và phân tích theo khối, chương, bài vào `quizResults`.
+
+Phần trích dẫn và bảng tư liệu được lược thuật có xuất xứ; đoạn trích nguyên văn được phân biệt với đoạn đọc biên soạn. Các mốc, câu hỏi và liên kết có thể tra cứu trong [hồ sơ học liệu](docs/learning-sources.md). Bài làm và điểm mẫu là dữ liệu minh họa. `node scripts/build-curriculum.mjs` dựng đồng thời hai tệp dữ liệu và giữ bản ghi người dùng. `python scripts/media-complete.py` kiểm tra ảnh, kích thước và SHA-256; thêm `--download` để khôi phục ảnh thiếu từ nguồn.
 
 ```powershell
 npm ci
@@ -90,7 +96,9 @@ npm run qa:scroll
 npm run qa:interaction
 ```
 
-Bộ thử ưu tiên Chrome đã cài. Nếu máy chưa có Chrome, dùng `npx playwright install chromium`. Có thể chạy riêng `npm run check`, `npm run qa` và `npm run journeys`. Hai lệnh sau kiểm tra cuộn tới chân trang, đổi ảnh khi mạng chậm, giảm chuyển động và đồng hồ thi. Ma trận tạo ảnh toàn trang và báo cáo tại `test-results/`. Đặt `$env:MOCKUPS='1'` trước khi chạy để lưu lại bộ ảnh trình bày trong `design/mockups/`.
+Bộ thử ưu tiên Chrome đã cài. Nếu máy chưa có Chrome, dùng `npx playwright install chromium`. Có thể chạy riêng `npm run check`, `npm run qa`, `npm run journeys`, `npm run qa:lessons` và `npm run qa:levels`. Đặt `$env:BTL09_PORT='8080'` khi muốn kiểm thử trực tiếp máy chủ `npm start` đang chạy. Ma trận tạo ảnh toàn trang và báo cáo tại `test-results/`. Đặt `$env:MOCKUPS='1'` trước khi chạy để lưu lại bộ ảnh trình bày trong `design/mockups/`.
+
+`npm run qa:history` kiểm tra lưu sự kiện/giai đoạn trước Công nguyên, năm sau Công nguyên dưới 1000, ngày nhuận và thứ tự niên đại. Bộ kiểm tra cũng xác nhận năm 0, ngày không tồn tại và khoảng thời gian đảo ngược bị từ chối.
 
 ## Tài liệu bàn giao
 
@@ -100,7 +108,7 @@ Bộ thử ưu tiên Chrome đã cài. Nếu máy chưa có Chrome, dùng `npx p
 | Đường dẫn và tiêu chí kiểm tra | [23 màn hình](docs/screen-list.md) |
 | CSE122-67ANM01 · Sử Ký Ngày Nay · VJZUD4 | [Phân công nhóm](docs/team-assignment.md) |
 | Trợ lý mô phỏng, cách duyệt và giới hạn | [Báo cáo sử dụng AI](docs/ai-usage-report.md) |
-| Giấy phép ảnh và xuất xứ | [20 ảnh tư liệu và ảnh nền](docs/image-attributions.md) |
+| Giấy phép ảnh và xuất xứ | [73 ảnh tư liệu và ảnh nền](docs/image-attributions.md) |
 | Bảng màu, phông, bố cục và quy tắc tương tác | [Hệ thống thiết kế](design/design-system.md) · [Tình trạng Figma](design/figma-link.txt) |
 | Phạm vi kiểm tra và cách tái hiện | [Biên bản QA](docs/qa-report.md) |
 

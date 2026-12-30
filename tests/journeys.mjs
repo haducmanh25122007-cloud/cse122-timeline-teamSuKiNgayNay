@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import jsonServer from 'json-server';
 import { start, base } from './harness.mjs';
+import { photos } from '../js/photos.js';
 
 // Mỗi hành trình bắt đầu trong một hồ sơ trống. Máy chủ thử chỉ ghi vào bộ nhớ.
 const seed = JSON.parse(readFileSync('db.json', 'utf8'));
@@ -82,7 +83,7 @@ try {
       await p.click('[data-event=e16]');
       assert.match(await p.innerText('.preview-detail h2'), /Điện Biên Phủ/);
       while (await p.locator('[data-more]').count()) await p.click('[data-more]');
-      assert.equal(await p.locator('[data-photo]').count(), 20);
+      assert.equal(await p.locator('[data-photo]').count(), Object.keys(photos).length);
       await p
         .locator('[data-photo]')
         .filter({ has: p.locator('img[src$="van-mieu.jpg"]') })
@@ -267,7 +268,7 @@ try {
       await p.click('#practice');
       for (let i = 0; i < 4; i++) await p.check('[data-answer="' + i + '"][value="1"]');
       const expected = seed.quizQuestions.find(q => q.examCode === 'Tham khảo' && q.type === 'tf');
-      await p.click('#question .notice a[href*="student-timeline"]');
+      await p.click('#question .notice a[href*="student-timeline.html?event="]');
       await p.waitForSelector('[data-milestone="' + expected.relatedEventId + '"][aria-pressed=true]');
       await open('student-quiz');
       await p.click('aside [data-finish]');

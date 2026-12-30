@@ -5,13 +5,17 @@
   "description": "BTL-09 • Sử Ký Ngày Nay – học lịch sử qua tư liệu",
   "type": "module",
   "scripts": {
-    "start": "python -m http.server 8000 --bind 127.0.0.1",
+    "start": "node scripts/serve.mjs",
     "api": "json-server --watch db.json --port 3001 --host 127.0.0.1",
-    "check": "node tests/check.mjs && node tests/scoring.mjs",
+    "check": "node tests/check.mjs && node tests/scoring.mjs && node tests/curriculum.mjs",
+    "qa:lessons": "node tests/lessons.mjs",
+    "qa:levels": "node tests/quiz-levels.mjs",
+    "qa:migration": "node tests/migration.mjs",
+    "qa:history": "node tests/historical-editing.mjs",
     "qa": "node tests/browser.mjs",
     "qa:scroll": "node tests/scroll.mjs",
     "qa:interaction": "node tests/interaction.mjs",
-    "test": "npm run check && npm run qa && npm run journeys",
+    "test": "npm run check && npm run qa && npm run journeys && npm run qa:lessons && npm run qa:levels && npm run qa:migration && npm run qa:history",
     "journeys": "node tests/journeys.mjs"
   },
   "devDependencies": {
