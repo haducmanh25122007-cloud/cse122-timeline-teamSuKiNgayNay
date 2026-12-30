@@ -537,7 +537,7 @@ function source(q, book = '') {
         ${refs}
       </div>
       <div>
-        ${q.sourceUrl && /^https:\/\//.test(q.sourceUrl) ? `<a href="${esc(q.sourceUrl)}" target="_blank" rel="noopener">${esc(q.source)} ↗</a>` : esc(q.source)}
+        ${q.examCode !== 'CURRICULUM' && q.sourceUrl && /^https:\/\//.test(q.sourceUrl) ? `<a href="${esc(q.sourceUrl)}" target="_blank" rel="noopener">${esc(q.source)} ↗</a>` : esc(q.source)}
       </div>
     </div>
   `;

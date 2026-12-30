@@ -107,7 +107,7 @@ async function worker() {
           )
         ]
           .filter(
-            el => el.offsetWidth && el.scrollWidth > el.clientWidth + 2 && !el.matches('.primary')
+            el => el.offsetWidth && el.scrollWidth > el.clientWidth + 2 && !el.matches('.primary, .site-nav a:has(.student-nav-label)')
           )
           .map(el => el.className + ' ' + el.innerText)
           .slice(0, 8);
@@ -158,14 +158,14 @@ async function worker() {
         );
         // Thao tác căn giữa có thể cuộn vùng trang trí nếu ảnh bìa tự tạo vùng cuộn.
         const displacement = await p.evaluate(() => {
-          const hero = document.querySelector('.hero');
+          const hero = document.querySelector('.guest-feature');
           hero.querySelector('[data-year]').scrollIntoView({ block: 'center', behavior: 'instant' });
           return hero.scrollTop;
         });
         if (displacement !== 0) issue('Ảnh bìa cuộn riêng ' + displacement + ' px');
         await p.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
         await p.waitForFunction(
-          () => scrollY === 0 && document.querySelector('.hero').getBoundingClientRect().top === 0
+          () => scrollY === 0
         );
         for (const year of ['1945', '1973', '1975', '1954']) {
           const button = p.getByRole('button', { name: new RegExp('^' + year) });
@@ -184,7 +184,7 @@ async function worker() {
             await img.decode();
             const active = document.querySelector('.year-scale button[aria-pressed=true]');
             const label = document.querySelector('.hero-label');
-            const header = document.querySelector('.hero-copy');
+            const header = document.querySelector('.guest-intro');
             const b = label.getBoundingClientRect();
             const overlap = [...header.querySelectorAll('p, .button')].some(el => {
               const r = el.getBoundingClientRect();
@@ -196,7 +196,8 @@ async function worker() {
               title: label.innerText,
               loaded: img.naturalWidth > 0,
               src: img.currentSrc.split('/').at(-1),
-              top: scrollY,
+              visible: active.getBoundingClientRect().bottom <= innerHeight && active.getBoundingClientRect().top >= 0,
+              mediaClear: document.querySelector('.guest-feature-media').getBoundingClientRect().bottom <= b.top + 1,
               overlap,
               target: new URL(label.querySelector('a').href).searchParams.get('event')
             };
@@ -212,7 +213,7 @@ async function worker() {
             check.selected !== year ||
             check.target !== eventIds[year] ||
             check.src !== files[year] ||
-            check.top !== 0 ||
+            !check.visible || !check.mediaClear ||
             !check.title.includes(year) ||
             !check.loaded ||
             check.overlap

@@ -1,0 +1,76 @@
+@import url('./student-dashboard.css');
+
+/* Cùng bố cục với trang học sinh, thay các thẻ bài học bằng dữ liệu quản lý. */
+.staff-home .grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
+.staff-home .kpi {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 17px 20px;
+  gap: 4px;
+  border-radius: 18px;
+  align-content: center;
+  font-size: 12px;
+}
+.staff-home .kpi::before { display: none; }
+.staff-home .kpi strong { grid-column: 1; font-size: 26px; font-weight: 700; }
+.staff-home .kpi .icon { grid-column: 2; grid-row: 1 / 3; width: 38px; height: 38px; align-self: center; }
+.staff-home .kpi:nth-child(2) .icon { background: var(--home-soft); color: #847cdb; }
+.staff-home .kpi:nth-child(3) .icon { background: #e4f8f1; color: #21866c; }
+.staff-home .kpi:nth-child(4) .icon { background: #fff5de; color: #a66a0a; }
+.staff-home .home-layout { align-items: stretch; }
+.staff-home .home-primary { grid-template-rows: auto 1fr; align-content: stretch; }
+.staff-home .home-aside { grid-template-rows: 1fr auto; align-content: stretch; }
+.staff-home .home-quiz-promo { display: flex; flex-direction: column; justify-content: center; align-items: start; }
+.staff-home .home-quiz-promo :is(h2, p) { max-width: 72%; }
+.staff-home .home-quiz-promo p { font-size: 11px; }
+.staff-home .home-quiz-mark { right: 9%; top: 36%; opacity: 1; }
+.staff-home .home-quiz-mark .icon { width: 29px; height: 29px; }
+.staff-home .home-quiz-start { font-size: 11px; }
+.staff-home .home-card-head { margin-bottom: 10px; }
+.staff-home .home-task { padding-block: 11px; }
+.staff-home .home-task:last-child { padding-bottom: 0; }
+.staff-home .home-task-copy { overflow-wrap: anywhere; }
+.staff-home .home-progress-overview { padding-bottom: 0; }
+.staff-date { font-size: 10px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.staff-shortcuts .home-task-icon { height: 32px; }
+.staff-shortcuts .home-task:nth-of-type(2n) .home-task-icon { color: var(--accent); background: var(--muted); }
+.staff-roles { display: flex; flex-direction: column; }
+.staff-roles .staff-bars { flex: 1; align-content: space-evenly; }
+.staff-source { display: flex; gap: 7px; color: var(--sub); align-items: center; font-size: 11px; padding-top: 13px; border-top: 1px solid var(--line); }
+.staff-source .icon { width: 15px; height: 15px; color: var(--accent); }
+.staff-topics, .staff-history { margin-top: 23px; }
+.staff-bars { display: grid; gap: 20px 32px; margin: 0; padding: 12px 0 16px; list-style: none; }
+.staff-topics .staff-bars { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.staff-bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-content: end; font-size: 12px; line-height: 1.65; }
+.staff-bars li > span:first-child { overflow-wrap: anywhere; }
+.staff-bars li strong { align-self: end; color: var(--sub); font-variant-numeric: tabular-nums; font-size: 11px; font-weight: 500; }
+.staff-bars .home-course-progress { grid-column: 1 / -1; height: 6px; }
+.staff-bars li:nth-child(3n + 1) .home-course-progress > span { background: var(--accent); }
+.staff-bars li:nth-child(3n) .home-course-progress > span { background: #42b397; }
+html[data-theme='dark'] .staff-home .kpi:nth-child(3) .icon { background: #203e39; color: #81dac0; }
+html[data-theme='dark'] .staff-home .kpi:nth-child(4) .icon { background: #463827; color: #ffdb87; }
+@media (max-width: 1330px) {
+  .staff-home .grid4 { gap: 10px; }
+  .staff-home .kpi { padding: 14px; font-size: 11px; }
+  .staff-home .kpi .icon { width: 32px; height: 32px; padding: 7px; }
+}
+@media (max-width: 1080px) {
+  .staff-home .home-aside { grid-template-rows: auto; align-items: stretch; }
+  .staff-home .home-quiz-promo { min-height: 0; }
+  .staff-home .home-quiz-promo h2 { font-size: 20px; }
+  .staff-home .staff-grading { display: flex; flex-direction: column; justify-content: center; }
+  .staff-topics .staff-bars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .staff-home .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .staff-home .kpi strong { font-size: 21px; }
+  .staff-topics, .staff-history { margin-top: 18px; }
+}
+@media (max-width: 580px) {
+  .staff-topics .staff-bars { grid-template-columns: 1fr; }
+  .staff-home .home-greeting { flex-direction: column; }
+  .staff-home .home-class { display: inline-flex; }
+  .staff-home .home-card-head { flex-wrap: wrap; }
+  .staff-home .kpi { padding: 12px; }
+  .staff-home .kpi .icon { width: 28px; height: 28px; }
+}

@@ -1,25 +1,15 @@
 // Dùng chung bố cục và trường nhập cho các biểu mẫu tài khoản.
 import { dashboard, login, allowed } from '../auth.js';
-import { main, href, go, params, esc, link, photo, field } from '../ui.js';
+import { main, href, go, params, esc, link, field } from '../ui.js';
 
-function access(title, intro, html, image = 'van-mieu') {
+function access(title, intro, html) {
   main.innerHTML = `
-    <section class="wrap within auth-layout">
-      <figure class="auth-picture">
-        ${photo(image, true)}
-        <figcaption>
-          <div class="eyebrow">Sử Ký Ngày Nay</div>
-          <strong>${image === 'van-mieu' ? 'Văn Miếu – Quốc Tử Giám' : 'Bến Nhà Rồng'}</strong>
-          <small>${image === 'van-mieu' ? 'Hà Nội · 2016' : 'Thành phố Hồ Chí Minh · 2013'}</small>
-        </figcaption>
-      </figure>
-      <div class="auth-box stack">
-        <header class="stack-sm">
-          <h1>${esc(title)}</h1>
-          <p class="sub">${esc(intro)}</p>
-        </header>
-        ${html}
-      </div>
+    <section class="auth-box" aria-labelledby="access-title">
+      <header>
+        <h1 id="access-title">${esc(title)}</h1>
+        ${intro ? `<p class="sub">${esc(intro)}</p>` : ''}
+      </header>
+      ${html}
     </section>
   `;
 }

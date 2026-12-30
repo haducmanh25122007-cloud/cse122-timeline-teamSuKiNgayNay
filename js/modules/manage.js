@@ -13,7 +13,7 @@ import {
   empty,
   table,
   on,
-  fold
+  params, fold
 } from '../ui.js';
 import { active, byId, db, save, archive } from '../api.js';
 import { photos } from '../photos.js';
@@ -186,7 +186,7 @@ export function tabs(root, items, selected, show) {
 export function manageList(root, config) {
   root.innerHTML = `
     <div class="filters">
-      ${field('search', 'Tìm kiếm', '', 'search', 'placeholder="Nhập từ khóa…"', 'search')}
+      ${field('search', 'Tìm kiếm', params.get('q') || '', 'search', 'placeholder="Nhập từ khóa…"', 'search')}
       ${field(
         'status',
         'Hiển thị',

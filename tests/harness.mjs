@@ -5,6 +5,7 @@ import { chromium } from 'playwright';
 
 const root = process.cwd();
 const mime = {
+  '.ico': 'image/x-icon',
   '.html': 'text/html',
   '.js': 'text/javascript',
   '.css': 'text/css',

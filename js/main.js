@@ -1,7 +1,7 @@
 // Khởi động trang theo vai trò và trạng thái dữ liệu.
 import { setupMotion } from './motion.js';
 import { init, simulation, setSimulation, usingFallback, wait, setBase } from './api.js';
-import { allowed, role } from './auth.js';
+import { allowed, role, dashboard } from './auth.js';
 import { $, main, shell, page, href, empty, btn, toast } from './ui.js';
 
 // Hiển thị lỗi kèm cách thử lại hoặc trở về bản dữ liệu cục bộ.
@@ -39,6 +39,10 @@ async function start() {
     await init();
   } catch (err) {
     notice('Không tải được dữ liệu', err.message, 'alert', true);
+    return;
+  }
+  if (page === 'index' && role() !== 'visitor') {
+    location.replace(href(dashboard()));
     return;
   }
   if (!allowed(page)) {

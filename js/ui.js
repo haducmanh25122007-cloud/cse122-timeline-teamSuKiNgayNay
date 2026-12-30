@@ -3,6 +3,7 @@ import { photos } from './photos.js';
 import { icon } from './icons.js';
 import { active, byId } from './api.js';
 import { role, current, roles, dashboard, logout } from './auth.js';
+import { festivalBrand, festivalRail, festivalCharm, festivalBadge, festivalButton, setupFestival } from './student-festival.js';
 export { icon };
 export const $ = (selector, root = document) => root.querySelector(selector);
 export const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -190,6 +191,7 @@ export function theme(value) {
   if (control) {
     control.innerHTML = icon(value === 'dark' ? 'sun' : 'moon');
     const label = value === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối';
+    if (control.classList.contains('access-mode')) control.append(value === 'dark' ? 'Chế độ sáng' : 'Chế độ tối');
     control.title = label;
     control.setAttribute('aria-label', label);
   }
@@ -197,12 +199,14 @@ export function theme(value) {
 const menus = {
   visitor: [
     ['index', 'Trang chủ'],
+    ['curriculum', 'Giáo trình'],
     ['visitor-preview', 'Trục thời gian'],
     ['visitor-preview#gallery', 'Kho tư liệu'],
     ['visitor-preview#quiz', 'Ôn thi THPT']
   ],
   student: [
     ['student-dashboard', 'Tổng quan'],
+    ['curriculum', 'Giáo trình'],
     ['student-timeline', 'Trục thời gian'],
     ['student-causality', 'Nhân quả'],
     ['student-quiz', 'Ôn thi THPT'],
@@ -210,6 +214,7 @@ const menus = {
   ],
   teacher: [
     ['teacher-dashboard', 'Tổng quan'],
+    ['curriculum', 'Giáo trình'],
     ['teacher-event-manage', 'Sự kiện'],
     ['teacher-timeline-build', 'Trục thời gian'],
     ['teacher-causality-build', 'Nhân quả'],
@@ -217,6 +222,7 @@ const menus = {
   ],
   admin: [
     ['admin-dashboard', 'Tổng quan'],
+    ['curriculum', 'Giáo trình'],
     ['admin-user-management', 'Tài khoản'],
     ['admin-config', 'Cấu hình']
   ]
@@ -226,36 +232,48 @@ const menus = {
 export function shell() {
   const me = current();
   const signed = role() !== 'visitor';
-  const brand = `
-    <a class="brand" href="${href('index')}"><img src="${root}assets/icons/seal.svg" width="44" height="44" alt="">Sử Ký Số</a>
-  `;
+  const accessPage = ['login', 'register', 'forgot-password'].includes(page);
+  const home = href(dashboard());
+  const searchLabel = {
+    student: 'Tìm bài học, sự kiện',
+    teacher: 'Tìm bài học, sự kiện, bài tập',
+    admin: 'Tìm tài khoản, lớp',
+    visitor: 'Tìm bài học, sự kiện'
+  }[role()];
+  document.body.classList.toggle('student-workspace', !accessPage);
+  document.body.dataset.workspace = role();
+  document.body.style.setProperty('--nav-count', menus[role()].length);
+  const reading = (page === 'student-timeline' && params.has('lessonId')) ||
+    (['student-timeline', 'visitor-preview'].includes(page) && params.get('view') === 'lessons');
+  const coursePath = href(role() === 'student' ? 'student-timeline' : 'visitor-preview') + '?view=lessons';
   const symbols = {
     index: 'landmark',
     'visitor-preview': 'timeline',
     gallery: 'photo',
     quiz: 'quiz',
     dashboard: 'grid',
-    timeline: 'timeline',
+    curriculum: 'book', timeline: 'timeline',
     causality: 'graph',
     submission: 'file',
     assignment: 'quiz',
     event: 'calendar',
     user: 'users',
-    config: 'settings'
+    config: 'layers'
   };
   const menu = menus[role()]
     .map(([slug, label]) => {
       const [name, hash] = slug.split('#');
       const symbol = symbols[hash || name] || symbols[name.split('-')[1]];
-      const url = href(name) + (hash ? '#' + hash : '');
-      const selected = page === name && location.hash === (hash ? '#' + hash : '');
-      return `<a href="${url}" ${selected ? 'aria-current="page"' : ''}>${icon(symbol)}${label}</a>`;
+      const url = name === 'curriculum' ? coursePath : href(name) + (hash ? '#' + hash : '');
+      const selected = reading ? name === 'curriculum' : page === name && location.hash === (hash ? '#' + hash : '');
+      return `<a href="${url}" aria-label="${esc(label)}" title="${esc(label)}" ${selected ? 'aria-current="page"' : ''}>${icon(symbol)}<span class="student-nav-label">${esc(label)}</span></a>`;
     })
     .join('');
   const account = signed
     ? `
       <a class="icon-btn" aria-label="Thông báo" href="${href('notifications')}">${icon('bell')}</a>
       <div class="account">
+        <span class="student-identity"><strong>${esc(me.name)}</strong><small>${esc(roles[role()])}${me.className ? ' · ' + esc(me.className) : ''}</small></span>
         <button id="account-menu" aria-label="Tài khoản" aria-expanded="false" aria-controls="account-list" class="avatar">${esc(
           me.name
             .split(' ')
@@ -277,76 +295,100 @@ export function shell() {
       </div>
     `
     : link(href('login'), 'Đăng nhập', 'open', 'button primary');
-  $('.mast').innerHTML = `
-    <div class="wrap mast-inner">
-      ${brand}
-      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
-        ${menu}
-      </nav>
-      <div class="tools">
-        ${circular('Giao diện', 'moon', 'id="theme"')}
-        ${account}
-        ${circular('Mở điều hướng', 'menu', 'id="nav-toggle" aria-controls="site-nav" aria-expanded="false"')}
+  $('.mast').innerHTML = accessPage ? `
+    <div class="access-topbar">
+      <a class="access-logo" href="${home}"><img src="${root}assets/icons/favicon.svg" width="36" height="36" alt="">Sử Ký Số</a>
+      <button type="button" id="theme" class="access-mode"></button>
+    </div>
+  ` : `
+    <div class="student-rail">
+      ${festivalRail(root)}
+      <a class="student-rail-brand" href="${home}" aria-label="Sử Ký Số · Trang chủ" title="Sử Ký Số">${festivalBrand(root)}</a>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">${menu}</nav>
+      ${festivalCharm(root)}
+      <div class="student-rail-tools">
+        <a href="${href('settings')}" aria-label="Cài đặt" title="Cài đặt" ${page === 'settings' ? 'aria-current="page"' : ''}>${icon('settings')}</a>
+        <a href="${home}" aria-label="Trang chủ" title="Trang chủ">${icon('landmark')}</a>
       </div>
+    </div>
+    <div class="wrap mast-inner">
+      <a class="student-topbar-brand" href="${home}">${festivalBrand(root)}<span>Sử Ký Số</span></a>
+      <span class="student-topbar-context">${festivalBadge()}</span>
+      <form class="student-search" id="student-search" role="search">
+        <label class="student-visually-hidden" for="student-search-query">${searchLabel}</label>
+        <input id="student-search-query" name="query" type="search" placeholder="${searchLabel}…" maxlength="160" required>
+        <button type="submit" aria-label="Tìm kiếm" title="Tìm kiếm">${icon('search')}</button>
+      </form>
+      <div class="tools">${festivalButton()}${circular('Giao diện', 'moon', 'id="theme"')}${account}</div>
     </div>
   `;
-  $('.site-footer').innerHTML = `
-    <div class="wrap stack">
-      <div class="rowline">
-        ${brand}
-        <div class="actions">
-          ${link(href('visitor-preview') + '#gallery', 'Kho tư liệu', '', '')}
-          ${link(href('settings'), 'Cài đặt', '', '')}
-          ${link(root + 'docs/image-attributions.md', 'Nguồn hình ảnh', '', '')}
-        </div>
-      </div>
-      <div class="rowline">
-        <span>Sử Ký Ngày Nay · CSE122-67ANM01</span>
-        <span>TimeLine &nbsp; / &nbsp; BTL-09</span>
-      </div>
-    </div>
+  $('.site-footer').innerHTML = accessPage ? `
+    <nav aria-label="Trợ giúp đăng nhập"><a href="${href('visitor-preview')}">Khám phá tư liệu</a><span aria-hidden="true">·</span><a href="${href('settings')}">Cài đặt</a></nav>
+  ` : `
+    <div class="wrap student-footer-inner"><span>Sử Ký Số · Học lịch sử, hiểu hôm nay</span><a href="${root}docs/image-attributions.md">Nguồn hình ảnh</a><span>CSE122 · BTL-09</span></div>
   `;
   theme(localStorage.getItem('skn.theme') || 'light');
+  if (!accessPage) setupFestival(root);
   $('#theme').addEventListener('click', () =>
     theme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark')
   );
+  $('#student-search')?.addEventListener('submit', e => {
+    e.preventDefault();
+    const query = $('#student-search-query').value.trim();
+    if (!query) return;
+    const keyword = fold(query);
+    const rows = [];
+    if (role() !== 'admin') {
+      for (const item of active('lessons').filter(l => fold(l.title).includes(keyword))) {
+        rows.push({ title: item.title, detail: 'Giáo trình · Lớp ' + item.grade, glyph: 'book',
+          url: coursePath + '&lessonId=' + encodeURIComponent(item.id) });
+      }
+    }
+    if (role() === 'admin') {
+      for (const user of active('users')) {
+        if (!fold([user.name, user.email, user.className].join(' ')).includes(keyword)) continue;
+        rows.push({ title: user.name, detail: [roles[user.role], user.className, user.email].filter(Boolean).join(' · '),
+          glyph: 'user', url: href('admin-user-management') + '?q=' + encodeURIComponent(user.email) });
+      }
+    } else {
+      for (const event of events()) {
+        if (!fold([event.title, event.figures, event.year].join(' ')).includes(keyword)) continue;
+        const url = role() === 'teacher'
+          ? href('teacher-event-manage') + '?q=' + encodeURIComponent(event.title)
+          : href(role() === 'student' ? 'student-timeline' : 'visitor-preview') + '?event=' + encodeURIComponent(event.id);
+        rows.push({ title: event.title, detail: 'Sự kiện lịch sử · ' + event.year, url, glyph: 'timeline' });
+      }
+      if (role() === 'teacher') {
+        for (const task of active('assignments')) {
+          if (task.teacherId !== me.id || !fold(task.title + ' ' + task.className).includes(keyword)) continue;
+          rows.push({ title: task.title, detail: 'Bài tập · ' + task.className, glyph: 'file',
+            url: href('teacher-assignment') + '?q=' + encodeURIComponent(task.title) });
+        }
+      }
+    }
+    modal('Kết quả tìm kiếm', `
+      <p class="sub">${rows.length} kết quả cho “${esc(query)}”</p>
+      <div class="student-search-results">${rows.slice(0, 30).map(item => `
+        <a class="student-search-result" href="${esc(item.url)}">${icon(item.glyph)}<span><strong>${esc(item.title)}</strong><small>${esc(item.detail)}</small></span>${icon('right')}</a>
+      `).join('') || empty('Chưa tìm thấy nội dung', 'Thử một từ khóa khác.', '', 'search')}</div>
+      ${rows.length > 30 ? '<p class="small sub">Hiển thị 30 kết quả đầu tiên. Thêm từ khóa để tìm chính xác hơn.</p>' : ''}
+    `);
+  });
   $('#logout')?.addEventListener('click', () => {
     logout();
     go('index');
   });
-  const pairs = [
-    ['#nav-toggle', '#site-nav'],
-    ['#account-menu', '#account-list']
-  ];
+  const accountButton = $('#account-menu');
+  if (!accountButton) return;
   function toggle(target) {
-    for (const [trigger, panel] of pairs) {
-      const button = $(trigger);
-      if (!button) continue;
-      const open = button === target && button.getAttribute('aria-expanded') !== 'true';
-      button.setAttribute('aria-expanded', String(open));
-      if (panel === '#site-nav') {
-        $(panel).classList.toggle('open', open);
-        button.setAttribute('aria-label', open ? 'Đóng điều hướng' : 'Mở điều hướng');
-        button.title = button.getAttribute('aria-label');
-        const next = open ? 'close' : 'menu';
-        if (button.dataset.symbol !== next) {
-          button.innerHTML = icon(next);
-          button.dataset.symbol = next;
-        }
-      } else $(panel).hidden = !open;
-    }
+    const open = target === accountButton && accountButton.getAttribute('aria-expanded') !== 'true';
+    accountButton.setAttribute('aria-expanded', String(open));
+    $('#account-list').hidden = !open;
   }
-  document.addEventListener('click', e => {
-    const trigger = e.target.closest('#nav-toggle,#account-menu');
-    toggle(trigger);
-    if (trigger?.id === 'nav-toggle' && trigger.getAttribute('aria-expanded') === 'true') {
-      $('#site-nav a')?.focus({ preventScroll: true });
-    }
-  });
+  document.addEventListener('click', e => toggle(e.target.closest('#account-menu')));
   document.addEventListener('focusin', e => {
-    if (!e.target.closest('.mast')) toggle(null);
+    if (!e.target.closest('.account')) toggle(null);
   });
-  matchMedia('(max-width:1020px)').addEventListener('change', () => toggle(null));
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;
     const open = $('.mast [aria-expanded=true]');

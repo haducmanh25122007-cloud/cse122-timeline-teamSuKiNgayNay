@@ -15,7 +15,7 @@ function historyNote(key) {
   if (key !== 'van-mieu') return '';
   return `
     <p class="small">Liên hệ Lịch sử 10 · Văn minh Đại Việt. Triều Lý dựng Văn Miếu năm 1070 và lập Quốc Tử Giám năm 1076.
-    <a href="${href('student-timeline')}?view=lessons&lessonId=l10-18">Đọc bài Văn minh Đại Việt</a>.
+    <a href="${href('visitor-preview')}?view=lessons&lessonId=l10-18">Đọc bài Văn minh Đại Việt</a>.
     <a href="https://www.vanmieu.gov.vn/vi/introduction/site-history" target="_blank" rel="noopener">Lịch sử di tích ↗</a>
     </p>
   `;

@@ -7,6 +7,10 @@ import { course12, chapters12 } from './course12.mjs';
 import { course12more } from './course12b.mjs';
 import { details } from './course-details.mjs';
 import { courseQuotes } from './course-quotes.mjs';
+import { enrichment10 } from './lesson-enrichment-10.mjs';
+import { enrichment11 } from './lesson-enrichment-11.mjs';
+import { enrichment12 } from './lesson-enrichment-12.mjs';
+const enrichment = { ...enrichment10, ...enrichment11, ...enrichment12 };
 const previous = JSON.parse(fs.readFileSync('db.json', 'utf8'));
 const books = JSON.parse(fs.readFileSync('assets/data/book-index.json', 'utf8'));
 const all = [
@@ -113,6 +117,9 @@ for (const [g, rows, titles] of all) {
       periodId = pid(g, c);
     const extra = details[lessonId];
     if (!extra) throw Error('Thiếu phân tích ' + lessonId);
+    const extension = enrichment[lessonId];
+    if (!extension?.sections?.length || extension.review?.length !== 2)
+      throw Error('Thiếu nội dung mở rộng hoặc câu tự kiểm tra ' + lessonId);
     const refs = Object.fromEntries(
       ['KNTT', 'CTST', 'CD'].map((b, i) => [b, ref(g, nums[i], ['kn', 'ct', 'cd'][i])])
     );
@@ -162,6 +169,7 @@ for (const [g, rows, titles] of all) {
       periodId,
       order: n,
       title,
+      updatedAt: '2026-12-30T00:00:00.000Z',
       summary: context.split('. ')[0] + '.',
       objectives: [
         'Trình bày bối cảnh và các nội dung chính của ' + title.toLowerCase() + '.',
@@ -173,8 +181,10 @@ for (const [g, rows, titles] of all) {
         { title: 'Bối cảnh lịch sử', paragraphs: [context] },
         { title: 'Diễn biến và kiến thức trọng tâm', paragraphs: [progress, extra.focus] },
         { title: 'Nhân vật, sự kiện và tư liệu tiêu biểu', paragraphs: [figures] },
-        { title: 'Ý nghĩa và bài học kinh nghiệm', paragraphs: [meaning] }
+        { title: 'Ý nghĩa và bài học kinh nghiệm', paragraphs: [meaning] },
+        ...extension.sections
       ],
+      review: extension.review,
       chronology: extra.dates.map(([year, label]) => ({
         year,
         label,
@@ -186,7 +196,7 @@ for (const [g, rows, titles] of all) {
       relatedEventIds: related,
       textbookRefs,
       textbookSources,
-      sources: sourceList,
+      sources: [...sourceList, ...(extension.sources || [])],
       quote: courseQuotes[lessonId] || {
         text: progress.split('. ')[0] + '.',
         citation: 'Nội dung do nhóm biên soạn; đối chiếu ' + sourceList[0].title,
@@ -196,7 +206,10 @@ for (const [g, rows, titles] of all) {
       readingMinutes: Math.max(
         4,
         Math.ceil(
-          [context, progress, figures, meaning, extra.focus].join(' ').split(/\s+/).length / 170
+          [context, progress, figures, meaning, extra.focus,
+            ...extension.sections.flatMap(section => section.paragraphs),
+            ...extension.review.flatMap(item => [item.question, item.answer])
+          ].join(' ').split(/\s+/).length / 170
         )
       ),
       image: attributions[eventId]?.image || data.events.find((e) => e.id === eventId).image

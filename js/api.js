@@ -16,7 +16,7 @@ export const collections = [
   'lessons'
 ];
 const dbKey = 'skn.data.v1';
-const curriculumVersion = '2026-12-curriculum-3';
+const curriculumVersion = '2026-12-curriculum-4';
 const baseKey = 'skn.api';
 const seed = new URL('../assets/data/db.json', import.meta.url);
 let base = '';

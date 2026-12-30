@@ -49,34 +49,36 @@ import { access, email, password, loginLink, redirect } from './access.js';
 function signIn() {
   access(
     'Đăng nhập',
-    'Chọn một vai trò để trải nghiệm hoặc dùng tài khoản đã đăng ký.',
+    '',
     `
-      <section class="stack-sm">
-        <strong>Đăng nhập nhanh</strong>
-        <div class="quick grid2">
-          ${[
-            ['visitor', 'compass'],
-            ['student', 'school'],
-            ['teacher', 'users'],
-            ['admin', 'shield']
-          ]
-            .map(([r, i]) => btn(roles[r], `data-role="${r}"`, i))
-            .join('')}
+      <form class="access-login">
+        <div class="access-input">
+          ${icon('user')}
+          ${field('email', 'Email', '', 'email', 'required autocomplete="username" maxlength="130" placeholder="Email tài khoản Sử Ký Số"')}
         </div>
-      </section>
-      <div class="or">hoặc đăng nhập bằng email</div>
-      <form class="stack-sm">
-        ${email()}
-        ${password()}
-        <div class="rowline">
-          <span class="small sub">Tài khoản thực hành</span>
-          ${link(href('forgot-password'), 'Quên mật khẩu?', '', 'text-link')}
+        <div class="access-input">
+          ${icon('shield')}
+          ${field('password', 'Mật khẩu', '', 'password', 'required minlength="8" maxlength="96" autocomplete="current-password" placeholder="Mật khẩu"')}
+          <button type="button" id="show-password" aria-label="Hiện mật khẩu" aria-controls="password" aria-pressed="false">${icon('eye')}</button>
         </div>
-        ${submit('Đăng nhập', 'arrow')}
+        ${link(href('forgot-password'), 'Quên mật khẩu?', '', 'text-link forgot')}
+        ${submit('Đăng nhập', '')}
       </form>
-      <p class="centered text-center small">Chưa có tài khoản? ${link(href('register'), 'Đăng ký học sinh', '', 'text-link')}</p>
+      <div class="access-divider">Hoặc dùng tài khoản mẫu</div>
+      <div class="access-roles">
+        ${[['student', 'school'], ['teacher', 'users'], ['admin', 'shield']]
+          .map(([r, glyph]) => btn(roles[r], `data-role="${r}"`, glyph)).join('')}
+      </div>
+      <p>Chưa có tài khoản? ${link(href('register'), 'Đăng ký học sinh', '', 'text-link')}</p>
+      ${btn('Xem với tư cách khách', 'data-role="visitor"', 'compass', 'access-guest')}
     `
   );
+  $('#show-password').addEventListener('click', event => {
+    const show = $('#password').type === 'password';
+    $('#password').type = show ? 'text' : 'password';
+    event.currentTarget.setAttribute('aria-pressed', String(show));
+    event.currentTarget.setAttribute('aria-label', show ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
+  });
   on(main, 'click', '[data-role]', b => {
     if (b.dataset.role === 'visitor') {
       logout();
@@ -91,7 +93,7 @@ function signIn() {
     if (!u) return toast('Không có tài khoản mẫu đang hoạt động cho vai trò này.');
     redirect(u);
   });
-  formAction($('form'), async v => {
+  formAction($('form', main), async v => {
     const u = findEmail(v.email);
     if (!u || !(await matches(u, v.password))) throw Error('Email hoặc mật khẩu chưa đúng.');
     redirect(u);
@@ -105,7 +107,7 @@ function forgot() {
     'Nhập email tài khoản thực hành. Mã xác nhận mô phỏng chỉ hiển thị trên trình duyệt này.',
     `<form class="stack">${email()}${submit('Tạo mã xác nhận', 'send')}</form><p>Quay lại ${loginLink}</p>`
   );
-  formAction($('form'), v => {
+  formAction($('form', main), v => {
     const user = findEmail(v.email);
     if (!user || user.status !== 'active') throw Error('Không tìm thấy tài khoản đang hoạt động.');
     const code = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000));
@@ -157,7 +159,7 @@ function profile() {
       </section>
     </div>
   `;
-  formAction($('form'), async v => {
+  formAction($('form', main), async v => {
     if (v.name.length < 2) throw Error('Họ và tên quá ngắn.');
     await save('users', v, u.id);
     $('h2').textContent = v.name;
@@ -214,8 +216,8 @@ function settings() {
       ${heading('Tùy chọn', 'Cài đặt', 'Giao diện và tùy chọn được ghi nhớ trên thiết bị này.')}
       <form class="panel stack">
         ${field('theme-mode', 'Giao diện', document.documentElement.dataset.theme, [
-          ['light', 'Sáng · Giấy ấm'],
-          ['dark', 'Tối · Sơn mài']
+          ['light', 'Chế độ sáng'],
+          ['dark', 'Chế độ tối']
         ])}
         ${field('book-choice', 'Bộ sách mặc định', localStorage.getItem(key), [['', 'Tất cả bộ sách'], ...books()], '')}
         ${field('simulation', 'Mô phỏng dữ liệu', simulation(), [
@@ -239,7 +241,7 @@ function settings() {
       </section>
     </div>
   `;
-  formAction($('form'), v => {
+  formAction($('form', main), v => {
     theme(v['theme-mode']);
     localStorage.setItem(key, v['book-choice']);
     setSimulation(v.simulation);

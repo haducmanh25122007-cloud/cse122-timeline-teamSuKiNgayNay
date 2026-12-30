@@ -83,6 +83,10 @@ async function worker() {
             return img.decode().catch(() => {});
           })
         );
+        await Promise.all([
+          document.fonts.load('700 24px "Be Vietnam Pro"', 'Lịch sử'),
+          document.fonts.load('400 14px "Be Vietnam Pro"', 'Học sinh')
+        ]);
         await document.fonts.ready;
         need(
           [...document.fonts].every(f => f.status !== 'error'),
@@ -105,9 +109,14 @@ async function worker() {
           'route ' + location.pathname
         );
         need(document.documentElement.dataset.theme === theme, 'theme');
+        const studentWorkspace = document.body.classList.contains('student-workspace');
+        const expectedBackground = studentWorkspace
+          ? width <= 760
+            ? theme === 'dark' ? 'rgb(20, 28, 48)' : 'rgb(242, 244, 250)'
+            : theme === 'dark' ? 'rgb(120, 28, 46)' : 'rgb(169, 31, 55)'
+          : theme === 'dark' ? 'rgb(20, 28, 48)' : 'rgb(243, 245, 251)';
         need(
-          getComputedStyle(document.body).backgroundColor ===
-            (theme === 'dark' ? 'rgb(8, 28, 28)' : 'rgb(245, 247, 243)'),
+          getComputedStyle(document.body).backgroundColor === expectedBackground,
           'background'
         );
         need(
@@ -166,9 +175,10 @@ async function worker() {
           q('[onclick],[oninput],[onchange],[onsubmit],[onload],[onerror]').length === 0,
           'inline handlers'
         );
+        const headingFont = 'Be Vietnam Pro';
         need(
-          document.fonts.check('700 24px "Playfair Display"', 'Lịch sử') &&
-            getComputedStyle(document.querySelector('h1')).fontFamily.includes('Playfair Display') &&
+          document.fonts.check('700 24px "' + headingFont + '"', 'Lịch sử') &&
+            getComputedStyle(document.querySelector('h1')).fontFamily.includes(headingFont) &&
             document.fonts.check('400 14px "Be Vietnam Pro"', 'Học sinh'),
           'font'
         );
@@ -214,6 +224,7 @@ async function worker() {
       if (++completed % 12 === 0)
         console.log('QA', completed, '/', tasks.length, '·', problems.length, 'lỗi');
     } catch (err) {
+      console.error('Lỗi kiểm tra', name, width, theme, err.message.slice(0, 170));
       issue(err.message.slice(0, 350));
     } finally {
       await p.close();

@@ -1,10 +1,4 @@
 /* Giáo viên · Biên tập, xem trước và chấm bài */
-[data-page='teacher-dashboard'] .title-row { --cover: url('../assets/exhibit/gate-strip.webp'); }
-[data-page='teacher-event-manage'] .title-row { --cover: url('../assets/exhibit/yalta-strip.webp'); }
-[data-page='teacher-timeline-build'] .title-row { --cover: url('../assets/exhibit/valley-strip.webp'); }
-[data-page='teacher-causality-build'] .title-row { --cover: url('../assets/exhibit/asean-strip.webp'); }
-[data-page='teacher-assignment'] .title-row { --cover: url('../assets/exhibit/temple-strip.webp'); }
-
 /* Danh sách sự kiện */
 .record-name { min-width: 225px; max-width: 430px; }
 .record-name img {
@@ -13,18 +7,6 @@
   border-radius: 10px;
   width: 80px;
 }
-.quick-links { gap: 12px; }
-.quick-links a {
-  justify-content: space-between;
-  text-align: left;
-  padding: 16px;
-  border-radius: 15px;
-  background: var(--muted);
-  border-color: transparent;
-  color: var(--ink);
-}
-.quick-links .icon { color: var(--accent); stroke-width: 1.7; }
-
 /* Dựng trục, sơ đồ và ngân hàng câu hỏi */
 .builder {
   display: grid;

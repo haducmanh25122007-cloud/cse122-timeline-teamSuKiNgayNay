@@ -134,42 +134,9 @@ time { color: var(--sub); }
   gap: 18px 28px;
   margin-bottom: 26px;
   flex-wrap: wrap;
-  padding: clamp(24px, 2.7vw, 39px) clamp(26px, 3.2vw, 50px);
-  border-radius: 24px;
-  overflow: hidden;
-  color: white;
-  background: var(--night);
 }
 .title-text { max-width: min(100%, 780px); flex: 1 1 420px; }
-.title-row h1 { color: #fffdf4; text-wrap: balance; }
-.title-row p {
-  max-width: 62ch;
-  color: #e0eee9;
-  margin-top: 10px;
-  text-wrap: pretty;
-  font-size: 14px;
-}
-.title-row .eyebrow { color: var(--gold); margin-bottom: 10px; }
-.title-row::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: var(--cover, url('../assets/exhibit/gate-strip.webp')) right 48% / cover no-repeat;
-  left: 26%;
-  opacity: 0.92;
-}
-.title-row::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    linear-gradient(97deg, #073d37 15%, #073d37f5 32%, #073934ab 61%, #062d2c44 86%, #041c1c74),
-    url('../assets/images/dong-son.jpg') -165px 47% / 570px no-repeat;
-}
+.title-row p { max-width: 62ch; text-wrap: pretty; }
 :is(.button, .icon-btn, .text-link, .pill, .tag) {
   display: inline-flex;
   justify-content: center;

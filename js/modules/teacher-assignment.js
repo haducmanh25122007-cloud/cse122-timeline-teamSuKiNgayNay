@@ -4,7 +4,7 @@ import {
   main,
   params,
   esc,
-  heading,
+  href, heading,
   btn,
   link,
   field,
@@ -323,7 +323,9 @@ function bank(root) {
                 <p class="sub small">${Object.entries(q.textbookRefs)
                 .map(([k, v]) => esc(bookNames[k] + ' · ' + v))
                 .join(' / ')}</p>
-                ${q.examCode === 'GV' ? `<div class="actions">${editButton(q.id)}${archiveButton(q, 'quizQuestions')}</div>` : link(q.sourceUrl, 'Xem nguồn đề', 'arrow', 'text-link')}
+                ${q.examCode === 'GV' ? `<div class="actions">${editButton(q.id)}${archiveButton(q, 'quizQuestions')}</div>` : q.examCode === 'CURRICULUM'
+                  ? link(href('visitor-preview') + '?view=lessons&lessonId=' + encodeURIComponent(q.lessonId), 'Đọc giáo trình', 'book', 'text-link')
+                  : link(q.sourceUrl, 'Xem nguồn đề', 'arrow', 'text-link')}
               </div>
             </details>
           `

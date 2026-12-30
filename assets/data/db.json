@@ -14229,7 +14229,7 @@
   "lessons": [
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-01",
       "grade": 10,
@@ -14269,6 +14269,23 @@
           "paragraphs": [
             "Học lịch sử rèn năng lực đặt câu hỏi, kiểm chứng và trình bày có căn cứ. Tính khách quan không có nghĩa người học hoàn toàn không có quan điểm, mà đòi hỏi quan điểm phải đối diện được với chứng cứ. Trong môi trường số, ghi rõ nguồn, giữ nguyên ngữ cảnh và sẵn sàng sửa kết luận là những nguyên tắc cần thiết."
           ]
+        },
+        {
+          "title": "Từ dấu vết quá khứ đến một nhận định có căn cứ",
+          "paragraphs": [
+            "Hãy thử đọc một bức ảnh lễ hội theo ba lớp thông tin. Lớp quan sát gồm trang phục, đồ vật, vị trí con người và chữ xuất hiện trong ảnh. Lớp giải thích liên hệ những chi tiết ấy với địa điểm, thời gian và hoạt động. Lớp kiểm chứng yêu cầu tìm chú thích gốc, người chụp hoặc ảnh khác. Cách làm này giúp tránh biến một suy đoán hợp lí thành sự thật đã được xác nhận.",
+            "Phiến đá Rosetta có văn bản bằng ba hệ chữ nhưng không vì vậy mà phản ánh toàn bộ đời sống Ai Cập. Một văn bản chính thức thường được tạo ra với người đọc, mục đích và hoàn cảnh cụ thể. Người học cần hỏi văn bản muốn khẳng định điều gì, bỏ qua điều gì và có thể được đối chiếu với nguồn nào. Sử liệu quý vẫn có phạm vi chứng minh nhất định."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao hai bài viết dùng cùng một bức ảnh vẫn có thể đưa ra kết luận khác nhau?",
+          "answer": "Hai tác giả có thể đặt câu hỏi và lựa chọn chi tiết khác nhau. Cần xem họ sử dụng chú thích, hoàn cảnh và nguồn đối chiếu ra sao. Kết luận thuyết phục hơn là kết luận giải thích được bằng chứng và nêu rõ giới hạn của ảnh."
+        },
+        {
+          "question": "Phát hiện thêm tư liệu có làm thay đổi hiện thực lịch sử không?",
+          "answer": "Sự việc đã xảy ra không thay đổi theo tư liệu mới. Điều có thể thay đổi là hiểu biết của con người về sự việc ấy. Vì vậy cần cập nhật nhận thức nhưng không đồng nhất nhận thức với chính quá khứ."
         }
       ],
       "chronology": [
@@ -14310,6 +14327,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-1-hien-thuc-lich-su-va-nhan-thuc-lich-su.jsp"
         },
         {
+          "title": "British Museum · Hướng dẫn triển lãm Giải mã chữ tượng hình",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Hiện thực lịch sử và nhận thức lịch sử (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-1-hien-thuc-lich-su-va-nhan-thuc-lich-su.jsp"
         }
@@ -14327,7 +14348,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-02",
       "grade": 10,
@@ -14367,6 +14388,23 @@
           "paragraphs": [
             "Giá trị của lịch sử thể hiện ở khả năng giúp con người hiểu mình và tôn trọng người khác. Vận dụng bài học phải xét điều kiện cụ thể, tránh sao chép máy móc một quyết định trong quá khứ. Sản phẩm học tập tốt cần có câu hỏi rõ, nguồn có thể kiểm tra và kết luận tương xứng với bằng chứng thu thập được."
           ]
+        },
+        {
+          "title": "Thiết kế một dự án lịch sử ngay trong cộng đồng",
+          "paragraphs": [
+            "Một dự án nhỏ nên bắt đầu bằng câu hỏi đủ hẹp, chẳng hạn một ngôi chợ đã thay đổi chức năng như thế nào qua các thế hệ. Nhóm học sinh xác định khoảng thời gian, khu vực khảo sát và loại thông tin cần thu thập. Bản đồ, ảnh gia đình, văn bản quản lí và lời kể người buôn bán có thể bổ sung cho nhau. Không cần gom thật nhiều tài liệu nếu chưa biết chúng trả lời câu hỏi nào.",
+            "Trong lúc phỏng vấn, cần ghi ngày, người cung cấp, hoàn cảnh trò chuyện và xin phép trước khi công bố ảnh hoặc lời kể. Kí ức cá nhân giúp hiểu trải nghiệm, cảm xúc và cách cộng đồng nhìn quá khứ, còn mốc hành chính nên đối chiếu với hồ sơ tương ứng. Nếu lời kể khác nhau, có thể trình bày sự khác biệt và tiếp tục tìm nguồn, thay vì tự ghép thành một câu chuyện chắc chắn."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Muốn tìm hiểu lịch sử một ngôi chợ, nên phỏng vấn hay đọc hồ sơ trước?",
+          "answer": "Có thể bắt đầu từ nguồn dễ tiếp cận để xác định câu hỏi. Sau đó cần phối hợp lời kể với bản đồ, ảnh và văn bản có liên quan. Không có một loại nguồn duy nhất trả lời tốt mọi khía cạnh của đời sống ngôi chợ."
+        },
+        {
+          "question": "Một sản phẩm kể chuyện hấp dẫn đã đủ được xem là dự án lịch sử tốt chưa?",
+          "answer": "Sự hấp dẫn giúp người xem tiếp nhận nội dung. Dự án còn cần nguồn kiểm tra được, chú thích rõ và kết luận phù hợp chứng cứ. Những chi tiết sáng tạo phải được phân biệt với thông tin đã xác nhận."
         }
       ],
       "chronology": [
@@ -14408,6 +14446,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-2-tri-thuc-lich-su-va-cuoc-song.jsp"
         },
         {
+          "title": "UNESCO · Bảo tồn và phát huy quần thể di tích, đô thị lịch sử Huế",
+          "url": "https://whc.unesco.org/en/280/?id=767"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Tri thức lịch sử và cuộc sống (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-2-tri-thuc-lich-su-va-cuoc-song.jsp"
         }
@@ -14425,7 +14467,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-03",
       "grade": 10,
@@ -14465,6 +14507,23 @@
           "paragraphs": [
             "Nghiên cứu liên ngành làm tăng độ chắc chắn khi nhiều phương pháp cùng hỗ trợ một nhận định. Người học cần biết phân biệt kết quả đo, cách diễn giải và điều chưa rõ. Bài học phương pháp là sử dụng công cụ phù hợp câu hỏi, mô tả cách làm và không biến kết quả có điều kiện thành khẳng định tuyệt đối."
           ]
+        },
+        {
+          "title": "Phối hợp phương pháp khi đọc một di chỉ khảo cổ",
+          "paragraphs": [
+            "Giả sử một hố khai quật có nền nhà, mảnh gốm và hạt cây cháy. Nhà khảo cổ cần ghi vị trí tương đối của chúng trước khi lấy mẫu; người nghiên cứu thực vật có thể hỗ trợ nhận diện hạt cây, còn người phân tích vật liệu xem cách chế tác gốm. Mỗi kết quả chỉ giải đáp một phần câu hỏi về nơi cư trú. Muốn hiểu hoạt động của con người phải kết nối các thông tin trong cùng bối cảnh.",
+            "Niên đại của một mẫu không tự động là niên đại xây toàn bộ công trình. Cần biết mẫu thuộc lớp nào, có thể bị di chuyển hay lẫn với vật liệu khác không và phương pháp đo phù hợp đến đâu. Tương tự, một bản đồ số đẹp chỉ cho thấy dữ liệu được trình bày rõ hơn; độ chính xác lịch sử vẫn phụ thuộc hồ sơ khảo sát, cách chọn điểm và cách giải thích."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao một mảnh gốm còn nguyên vị trí có thể có giá trị nghiên cứu hơn mảnh đẹp nhưng mất xuất xứ?",
+          "answer": "Vị trí giúp xác định quan hệ với nền nhà, lớp đất và hiện vật khác. Những quan hệ ấy hỗ trợ giải thích công năng và trình tự sử dụng. Mảnh đẹp mất bối cảnh vẫn nghiên cứu được một số đặc điểm, nhưng nhiều câu hỏi không còn đủ căn cứ."
+        },
+        {
+          "question": "Kết quả từ hai phương pháp không trùng nhau thì nên xử lí thế nào?",
+          "answer": "Cần kiểm tra mẫu, phạm vi đo và giả định của từng phương pháp. Hai kết quả có thể đang nói về hai thời điểm hoặc hai hoạt động khác nhau. Chưa nên bỏ một kết quả chỉ vì nó không phù hợp cách giải thích ban đầu."
         }
       ],
       "chronology": [
@@ -14506,6 +14565,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-3-su-hoc-voi-cac-linh-vuc-khoa-hoc-khac.jsp"
         },
         {
+          "title": "Society for American Archaeology · Hiện vật và bối cảnh khảo cổ",
+          "url": "https://www.saa.org/Member/SAAMember/About-Archaeology/What-is-Archaeology.aspx"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Sử học với các lĩnh vực khoa học (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-3-su-hoc-voi-cac-linh-vuc-khoa-hoc-khac.jsp"
         }
@@ -14523,7 +14586,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-04",
       "grade": 10,
@@ -14563,6 +14626,23 @@
           "paragraphs": [
             "Bảo tồn và phát triển hỗ trợ nhau khi có kế hoạch dài hạn. Lượng khách tăng không tự chứng minh di sản được bảo vệ tốt. Người học có thể vận dụng bằng cách làm bản đồ di tích, ghi nguồn ảnh và đề xuất hành vi tham quan có trách nhiệm. Cần phân biệt nội dung sáng tạo nghệ thuật với thông tin lịch sử được kiểm chứng."
           ]
+        },
+        {
+          "title": "Cân bằng bảo tồn, tham quan và đời sống cư dân",
+          "paragraphs": [
+            "Một điểm di sản không chỉ gồm công trình nổi tiếng ở trung tâm. Đường đi, mặt nước, cây xanh, khu cư trú và những hoạt động gắn với nơi chốn cũng góp phần tạo nên ý nghĩa. Với Huế, cách đọc mối liên hệ giữa thành quách, lăng tẩm và cảnh quan giúp người học hiểu di sản như một tổng thể. Nếu chỉ giữ một mặt tiền đẹp mà phá vỡ không gian xung quanh, nhiều thông tin lịch sử có thể bị mất.",
+            "Khi đề xuất mở tuyến du lịch, nên đặt ba nhóm câu hỏi: di tích chịu tác động gì, người dân được tham gia thế nào và khách tiếp nhận thông tin có chính xác không. Một lối đi thuận tiện có thể giảm việc giẫm lên dấu tích; một bảng chú thích tốt có thể giúp khách phân biệt phần gốc với phần tu bổ. Số người đến thăm chỉ là một chỉ báo, không thay thế đánh giá tình trạng bảo tồn."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Một di tích được sơn mới hoàn toàn có chắc được bảo tồn tốt hơn không?",
+          "answer": "Bề ngoài mới không cho biết mức độ giữ gìn dấu tích gốc. Cần kiểm tra hồ sơ, vật liệu và mục tiêu của việc can thiệp. Bảo tồn có thể ưu tiên gia cố và giữ thông tin cũ hơn là làm công trình giống một bản dựng mới."
+        },
+        {
+          "question": "Vì sao cư dân quanh di sản cần tham gia xây dựng tuyến tham quan?",
+          "answer": "Họ có tri thức và sinh hoạt gắn với địa điểm. Hoạt động tham quan tác động trực tiếp đến việc đi lại, nghề nghiệp và không gian sống của họ. Sự tham gia giúp phương án phù hợp hơn và tạo động lực gìn giữ di sản."
         }
       ],
       "chronology": [
@@ -14604,6 +14684,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-4-su-hoc-voi-mot-so-linh-vuc-nganh-hien-dai.jsp"
         },
         {
+          "title": "UNESCO · Hồ sơ Di sản thế giới Quần thể di tích Cố đô Huế",
+          "url": "https://whc.unesco.org/en/list/678"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Sử học với bảo tồn di sản và du lịch (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-4-su-hoc-voi-mot-so-linh-vuc-nganh-nghe-hien-dai.jsp"
         }
@@ -14621,7 +14705,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-05",
       "grade": 10,
@@ -14661,6 +14745,23 @@
           "paragraphs": [
             "Lịch sử văn minh cho thấy sự đa dạng và liên hệ giữa các xã hội. Không nên gắn mỗi phát minh cho một cộng đồng chỉ từ tên gọi hiện đại hoặc xem văn minh phát triển theo một đường thẳng giống nhau. Bài học là ghi nhận đóng góp riêng, xét bối cảnh và nhận diện quá trình giao lưu nhiều chiều."
           ]
+        },
+        {
+          "title": "So sánh văn minh bằng câu hỏi và tiêu chí chung",
+          "paragraphs": [
+            "Để so sánh hai nền văn minh, trước hết cần đặt chúng trong không gian và khoảng thời gian tương ứng. Có thể lập bảng theo các tiêu chí môi trường, sinh kế, tổ chức xã hội, chữ viết và thành tựu. Bảng sẽ giúp thấy một đặc điểm có thể xuất hiện dưới nhiều hình thức khác nhau. Việc một cộng đồng không để lại công trình đồ sộ không đủ để kết luận đời sống văn hóa của họ nghèo nàn.",
+            "Chữ viết cho thấy quan hệ giữa nhu cầu xã hội và sáng tạo kĩ thuật. Những bảng đất sét ghi chép hoạt động quản lí ở Lưỡng Hà gợi cách tìm hiểu ai cần thông tin, thông tin được giữ ở đâu và ai có khả năng đọc. Từ đó có thể nối thành tựu văn hóa với trao đổi, phân phối và tổ chức lao động, thay vì học chữ viết như một tên gọi đứng riêng."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Có thể dùng số công trình kiến trúc còn lại để xếp hạng toàn bộ các nền văn minh không?",
+          "answer": "Không thể vì vật liệu, điều kiện bảo tồn và lịch sử phá hủy khác nhau. Di sản còn lại chỉ là một phần dấu vết của đời sống trước đây. Cần sử dụng nhiều tiêu chí và nhiều loại bằng chứng để so sánh."
+        },
+        {
+          "question": "Vì sao chữ viết nên được học cùng kinh tế và tổ chức xã hội?",
+          "answer": "Việc ghi chép thường đáp ứng nhu cầu thực tế của cộng đồng. Nội dung văn bản cho biết hoạt động quản lí, trao đổi hoặc niềm tin. Đặt chữ viết trong quan hệ ấy giúp giải thích vì sao nó được sử dụng và phát triển."
         }
       ],
       "chronology": [
@@ -14702,6 +14803,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-5-khai-niem-van-minh.jsp"
         },
         {
+          "title": "The Metropolitan Museum of Art · Nguồn gốc chữ viết",
+          "url": "https://www.metmuseum.org/ko/essays/the-origins-of-writing"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Khái quát văn minh thế giới cổ – trung đại (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-5-khai-quat-lich-su-van-minh-the-gioi-co-trung-dai.jsp"
         }
@@ -14719,7 +14824,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-06",
       "grade": 10,
@@ -14759,6 +14864,23 @@
           "paragraphs": [
             "Thành tựu Ai Cập đóng góp cho kho tàng văn hóa nhân loại và việc tìm hiểu xã hội cổ đại. Giải thích kim tự tháp cần dựa vào khảo cổ, dấu tích công cụ và tổ chức lao động, không dựa trên giả thuyết không có chứng cứ. Sự kết hợp giữa môi trường, quyền lực và sáng tạo của con người là điểm cần ghi nhớ."
           ]
+        },
+        {
+          "title": "Đọc kim tự tháp như bằng chứng về cả một xã hội",
+          "paragraphs": [
+            "Một kim tự tháp trước hết là một bộ phận trong không gian mộ táng, quyền lực và tín ngưỡng của Ai Cập cổ đại. Khi quan sát hình ảnh, hãy tìm quan hệ giữa công trình chính, lối tiếp cận, đền và các dấu tích xung quanh. Cách đọc theo quần thể giúp tránh nhìn công trình như một khối đá tách rời đời sống. Hồ sơ Memphis và vùng mộ táng cho thấy nhiều loại kiến trúc, không phải chỉ một kiểu lăng.",
+            "Quy mô xây dựng đặt ra câu hỏi về khai thác vật liệu, vận chuyển, lương thực và phân công công việc. Những câu hỏi này kết nối thành tựu kiến trúc với nông nghiệp, thủ công và quản lí. Người học không cần đoán một kĩ thuật cụ thể khi chưa có bằng chứng. Điều quan trọng là nêu được vì sao một công trình lớn đòi hỏi nhiều loại tri thức và sự phối hợp trong thời gian dài."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Từ quy mô kim tự tháp có thể nêu những câu hỏi nào về tổ chức xã hội?",
+          "answer": "Có thể hỏi ai huy động nguồn lực và lao động được phân công ra sao. Cũng cần tìm cách cung cấp vật liệu, công cụ và lương thực. Những câu hỏi ấy phải được trả lời bằng khảo cổ và văn bản, không bằng suy đoán từ kích thước công trình."
+        },
+        {
+          "question": "Vì sao không nên dùng một lăng mộ để mô tả toàn bộ cư dân Ai Cập?",
+          "answer": "Lăng mộ phản ánh rõ chủ nhân và mục đích mộ táng của nó. Đời sống của những nhóm xã hội khác có thể khác biệt đáng kể. Cần đối chiếu khu cư trú, đồ dùng và văn bản để có bức tranh rộng hơn."
         }
       ],
       "chronology": [
@@ -14805,6 +14927,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-6-mot-so-nen-van-minh-phuong-dong.jsp"
         },
         {
+          "title": "UNESCO · Memphis và vùng kim tự tháp từ Giza đến Dahshur",
+          "url": "https://whc.unesco.org/en/list/86/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Ai Cập (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-6-van-minh-ai-cap.jsp"
         }
@@ -14822,7 +14948,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-07",
       "grade": 10,
@@ -14862,6 +14988,23 @@
           "paragraphs": [
             "Cần nhìn nhận thành tựu và giới hạn của xã hội quân chủ trong bối cảnh. Ảnh hưởng văn hóa không đồng nghĩa các nước tiếp nhận trở thành bản sao của nơi phát sinh. Những khu vực lân cận, trong đó có Việt Nam, tiếp thu có chọn lọc rồi phát triển sáng tạo phù hợp điều kiện và yêu cầu của mình."
           ]
+        },
+        {
+          "title": "Từ một phát minh đến mạng lưới truyền bá tri thức",
+          "paragraphs": [
+            "Giấy và kĩ thuật in nên được tìm hiểu như những khâu liên quan trong quá trình lưu truyền thông tin. Có vật liệu để viết chưa đồng nghĩa mọi người đều được học; còn cần người biết chữ, sách, cơ sở đào tạo và điều kiện tiếp cận. Tương tự, khả năng tạo nhiều bản in giúp mở rộng lưu hành văn bản nhưng nội dung được in vẫn chịu tác động của nhu cầu tôn giáo, văn hóa và quản lí.",
+            "Tranh in Trung Hoa là ví dụ để theo dõi sự thay đổi công năng của một kĩ thuật. Hình ảnh có thể phục vụ thực hành tôn giáo, lễ tiết, thị hiếu nghệ thuật hoặc truyền đạt thông điệp xã hội. Vì vậy, khi gặp một tác phẩm, cần hỏi ai làm, ai dùng, được lưu hành ở đâu và vào thời gian nào. Không nên dùng bốn phát minh như danh sách thay cho việc giải thích ảnh hưởng cụ thể."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao có kĩ thuật in chưa đủ bảo đảm tri thức đến được mọi người?",
+          "answer": "Còn có các điều kiện về học chữ, giá sách và mạng lưới phân phối. Nội dung in cũng được lựa chọn theo nhu cầu của những nhóm cụ thể. Tác động xã hội của kĩ thuật vì vậy cần được xem trong cả môi trường sử dụng."
+        },
+        {
+          "question": "Một sản phẩm dùng kĩ thuật tiếp nhận từ bên ngoài có thể mang bản sắc riêng không?",
+          "answer": "Có thể vì chủ đề, vật liệu và cách thể hiện được điều chỉnh tại địa phương. Cần chỉ ra yếu tố được tiếp nhận và phần sáng tạo cụ thể. Nguồn gốc chung không làm mọi sản phẩm trở nên giống hệt nhau."
         }
       ],
       "chronology": [
@@ -14908,6 +15051,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-6-mot-so-nen-van-minh-phuong-dong.jsp"
         },
         {
+          "title": "The Metropolitan Museum of Art · Hình ảnh in ở Trung Hoa",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/printed-image-in-china"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Trung Hoa cổ – trung đại (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-7-van-minh-trung-hoa-co-trung-dai.jsp"
         }
@@ -14925,7 +15072,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-08",
       "grade": 10,
@@ -14965,6 +15112,23 @@
           "paragraphs": [
             "Khi tìm hiểu tôn giáo cần phân biệt nội dung niềm tin, tổ chức xã hội và dấu tích lịch sử. Không nên coi mọi cư dân Ấn Độ có cùng một tôn giáo hay một truyền thống. Giá trị học tập nằm ở việc nhận diện sáng tạo, trao đổi văn hóa và cách cộng đồng bản địa tiếp biến những yếu tố ngoại nhập."
           ]
+        },
+        {
+          "title": "Nhìn văn minh Ấn Độ qua giao lưu và sự đa dạng",
+          "paragraphs": [
+            "Nam Á là một không gian rộng với nhiều môi trường cư trú, ngôn ngữ và truyền thống. Khi học một thành tựu, cần gắn nó với cộng đồng, vùng và giai đoạn phù hợp thay vì coi toàn bộ lịch sử là một khối thống nhất. Một đô thị cổ, một văn bản tôn giáo và một tác phẩm thời trung đại có thể phản ánh những hoàn cảnh rất khác nhau. Trục thời gian sẽ giúp đặt chúng vào đúng quan hệ.",
+            "Tôn giáo, nghệ thuật và học thuật được truyền đi cùng hoạt động của con người. Thương nhân, người hành hương, tăng lữ và thợ thủ công có thể góp phần kết nối các trung tâm. Di tích Taxila gợi một trường hợp giao thoa nhiều ảnh hưởng trong không gian tiểu lục địa. Khi nhận diện sự gặp gỡ văn hóa, cần xem cả yếu tố từ bên ngoài lẫn cách cư dân tại chỗ chọn lọc và biến đổi chúng."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao sự xuất hiện của biểu tượng tôn giáo giống nhau chưa chứng minh hai xã hội hoàn toàn giống nhau?",
+          "answer": "Biểu tượng có thể được truyền qua giao lưu. Mỗi nơi vẫn có điều kiện kinh tế, tổ chức xã hội và thực hành địa phương riêng. Cần so sánh thêm cách sử dụng biểu tượng và những yếu tố đã được điều chỉnh."
+        },
+        {
+          "question": "Khi trình bày một thành tựu Ấn Độ, ba thông tin nền nào cần xác định?",
+          "answer": "Nên xác định không gian, khoảng thời gian và nhóm người có liên quan. Tiếp đó cần cho biết thành tựu đáp ứng nhu cầu gì. Cách trình bày này tránh gộp những hiện tượng cách nhau nhiều thế kỉ."
         }
       ],
       "chronology": [
@@ -15011,6 +15175,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-6-mot-so-nen-van-minh-phuong-dong.jsp"
         },
         {
+          "title": "UNESCO · Taxila và các lớp giao lưu văn hóa",
+          "url": "https://whc.unesco.org/en/list/139/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Ấn Độ cổ – trung đại (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-8-van-minh-an-do-co-trung-dai.jsp"
         }
@@ -15028,7 +15196,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-09",
       "grade": 10,
@@ -15068,6 +15236,23 @@
           "paragraphs": [
             "Thành tựu cổ điển vừa thể hiện sáng tạo vừa gắn với một xã hội bất bình đẳng dựa trên lao động nô lệ. Đánh giá lịch sử phải nhận diện cả hai mặt. Khi dùng thuật ngữ như công dân, dân chủ, cộng hòa, cần đối chiếu nội hàm ở từng thời kì, tránh gán quyền bình đẳng hiện đại cho toàn bộ xã hội cổ đại."
           ]
+        },
+        {
+          "title": "Thành tựu cổ điển và giới hạn của quyền công dân",
+          "paragraphs": [
+            "Học về Hy Lạp và La Mã cần phân biệt không gian thành bang với một nhà nước mở rộng qua nhiều vùng. Các mô hình chính trị thay đổi theo thời gian, nên những khái niệm như dân chủ, cộng hòa và đế chế phải đặt trong bối cảnh cụ thể. Một tên gọi quen thuộc hiện nay không bảo đảm nội hàm của nó giống trong cổ đại. Hãy luôn hỏi ai có quyền tham gia và ai đứng ngoài hoạt động chính trị.",
+            "Quần thể Acropolis cho thấy nghệ thuật có quan hệ với đời sống công cộng, tín ngưỡng và khả năng huy động nguồn lực của Athens. Khi quan sát một công trình, người học nên giải thích công năng cùng hình thức, thay vì chỉ nhớ tên người thiết kế. Di sản kiến trúc không tự phản ánh quyền lợi bình đẳng của toàn xã hội. Thành tựu nghệ thuật có thể cùng tồn tại với những giới hạn và bất bình đẳng của thời đại."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao phải hỏi ai được tham gia khi đánh giá dân chủ Athens?",
+          "answer": "Quyền chính trị không được phân phối cho mọi cư dân. Xác định phạm vi công dân giúp hiểu cả đóng góp lẫn giới hạn của mô hình ấy. Điều này cũng tránh gán các tiêu chuẩn và quyền hiện đại cho xã hội cổ đại."
+        },
+        {
+          "question": "Một công trình lớn có thể cung cấp thông tin gì ngoài trình độ kiến trúc?",
+          "answer": "Nó gợi thông tin về công năng, tín ngưỡng và cách huy động nguồn lực. Vị trí trong đô thị còn giúp hiểu quan hệ với đời sống cộng đồng. Muốn kết luận về xã hội cần đối chiếu thêm văn bản và những dấu tích khác."
         }
       ],
       "chronology": [
@@ -15114,6 +15299,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-7-mot-so-nen-van-minh-phuong-tay.jsp"
         },
         {
+          "title": "UNESCO · Quần thể Acropolis tại Athens",
+          "url": "https://whc.unesco.org/en/list/404"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Hy Lạp – La Mã cổ đại (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-9-van-minh-hy-lap-la-ma-co-dai.jsp"
         }
@@ -15131,7 +15320,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-10",
       "grade": 10,
@@ -15171,6 +15360,23 @@
           "paragraphs": [
             "Phong trào góp phần giải phóng tư tưởng, mở đường cho sự phát triển khoa học và văn hóa châu Âu cận đại. Nó cũng cho thấy sáng tạo cần điều kiện vật chất, môi trường giao lưu và khả năng đặt câu hỏi. Người học có thể vận dụng bằng cách kiểm tra nguồn của một phát minh, phân biệt danh tiếng cá nhân với đóng góp tập thể qua nhiều thế hệ."
           ]
+        },
+        {
+          "title": "Đọc một tác phẩm Phục hưng bằng bối cảnh và kĩ thuật",
+          "paragraphs": [
+            "Khi xem một bức tranh Phục hưng, có thể bắt đầu từ cách tạo chiều sâu, bố trí nhân vật và xử lí ánh sáng. Những chi tiết ấy cho thấy nghệ sĩ tìm cách thể hiện không gian và cơ thể thuyết phục hơn trên bề mặt phẳng. Tuy nhiên, quan sát kĩ thuật chưa đủ giải thích vì sao tác phẩm được đặt làm. Cần tìm thêm người bảo trợ, nơi trưng bày ban đầu và câu chuyện mà người đương thời muốn truyền đạt.",
+            "Việc quan tâm trở lại di sản cổ điển diễn ra trong một xã hội đang biến đổi về đô thị, thương mại và học thuật. Những hình ảnh tôn giáo vẫn hiện diện trong nghệ thuật, bên cạnh chủ đề thần thoại, chân dung và đời sống con người. Vì vậy không nên giản lược chủ nghĩa nhân văn thành sự phủ định mọi niềm tin. Điểm cần hiểu là sự mở rộng quan tâm đến phẩm giá, khả năng quan sát và sức sáng tạo của con người."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao một tác phẩm có chủ đề tôn giáo vẫn có thể thể hiện tinh thần nhân văn?",
+          "answer": "Chủ đề và cách thể hiện là hai vấn đề liên quan nhưng khác nhau. Nghệ sĩ có thể nhấn mạnh cảm xúc, phẩm giá và vẻ đẹp của con người trong một câu chuyện tôn giáo. Cần xem chi tiết tác phẩm và bối cảnh trước khi kết luận."
+        },
+        {
+          "question": "Khi so sánh hai bức tranh, vì sao cần chọn tiêu chí trước?",
+          "answer": "Tiêu chí giúp tập trung quan sát những chi tiết tương ứng. Nhờ vậy nhận xét không chỉ dựa trên cảm giác đẹp hay xấu. Sau khi mô tả bằng chứng, mới giải thích sự khác biệt bằng bối cảnh và kĩ thuật."
         }
       ],
       "chronology": [
@@ -15217,6 +15423,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-7-mot-so-nen-van-minh-phuong-tay.jsp"
         },
         {
+          "title": "National Gallery · Hành trình qua các kiệt tác Phục hưng",
+          "url": "https://www.nationalgallery.org.uk/paintings/tour-renaissance-masterpieces"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Tây Âu thời Phục hưng (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-10-van-minh-tay-au-thoi-phuc-hung.jsp"
         }
@@ -15234,7 +15444,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-11",
       "grade": 10,
@@ -15274,6 +15484,23 @@
           "paragraphs": [
             "Ý nghĩa lớn là sự chuyển đổi nền tảng sản xuất và đời sống con người. Để giải thích quá trình này cần kết hợp điều kiện kinh tế, thể chế, khoa học và nguồn lực. Vận dụng hôm nay là tăng năng suất đi cùng bảo vệ người lao động, đào tạo nghề và giảm tổn hại môi trường, không đồng nhất mọi đổi mới máy móc với tiến bộ toàn diện."
           ]
+        },
+        {
+          "title": "Vì sao máy móc làm thay đổi cả sản xuất lẫn đời sống?",
+          "paragraphs": [
+            "Một phát minh chỉ tạo tác động rộng khi được chế tạo, đầu tư, vận hành và nối vào quá trình sản xuất. Với máy hơi nước, câu hỏi không chỉ là ai cải tiến mà còn là vì sao nhà máy cần nguồn động lực ấy và có đủ điều kiện sử dụng hay không. Vai trò của người thợ, nhà đầu tư, nguyên liệu và thị trường cần được đặt cạnh đóng góp của cá nhân phát minh.",
+            "Có thể giải thích công nghiệp hóa bằng chuỗi quan hệ: cải tiến động lực và máy móc làm tăng khả năng sản xuất; sản xuất tập trung cần lao động, giao thông và thị trường; sự tập trung ấy lại làm thay đổi đô thị và quan hệ xã hội. Chuỗi này không có nghĩa mọi nơi biến đổi giống nhau. Tốc độ và phạm vi chuyển đổi phụ thuộc nguồn lực cùng lựa chọn của từng xã hội."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao không nên nói một mình James Watt tạo nên toàn bộ cách mạng công nghiệp?",
+          "answer": "Ông có đóng góp quan trọng trong cải tiến động cơ. Tác động rộng còn cần vốn, người chế tạo, nhu cầu sản xuất và thị trường. Cách mạng công nghiệp là một quá trình kinh tế, kĩ thuật và xã hội có nhiều chủ thể tham gia."
+        },
+        {
+          "question": "Sản lượng tăng có đủ để kết luận mọi người lao động đều sống tốt hơn không?",
+          "answer": "Sản lượng là chỉ báo về khả năng sản xuất. Cần xét thêm thu nhập, thời gian, an toàn và điều kiện sinh hoạt của từng nhóm lao động. Những tác động tích cực và tiêu cực có thể diễn ra đồng thời."
         }
       ],
       "chronology": [
@@ -15320,6 +15547,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-8-cach-mang-cong-nghiep-thoi-ki-can-dai.jsp"
         },
         {
+          "title": "Science Museum Group · James Watt và cải tiến động cơ hơi nước",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37593/james-watt"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Các cuộc cách mạng công nghiệp thời cận đại (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-11-cac-cuoc-cach-mang-cong-nghiep-thoi-ki-can-dai.jsp"
         }
@@ -15337,7 +15568,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-12",
       "grade": 10,
@@ -15377,6 +15608,23 @@
           "paragraphs": [
             "Người học cần phát triển kĩ năng số, khả năng tự học và đánh giá nguồn. Không nên coi ứng dụng công nghệ là mục tiêu tách rời nhu cầu xã hội. Một giải pháp phù hợp cần có tính hiệu quả, khả năng tiếp cận, bảo vệ dữ liệu và trách nhiệm. Tiến bộ công nghệ tạo cơ hội nhưng không tự động giải quyết mọi bất bình đẳng."
           ]
+        },
+        {
+          "title": "Phân biệt tự động hóa, kết nối và quyết định của con người",
+          "paragraphs": [
+            "Một dây chuyền tự động có thể thực hiện lặp lại các bước đã được thiết lập; một hệ thống kết nối còn có thể trao đổi dữ liệu giữa nhiều bộ phận. Sự khác nhau ấy giúp người học hiểu vì sao công nghệ số được xem theo nhiều giai đoạn phát triển. Không nên chỉ thấy một thiết bị mới rồi kết luận toàn bộ nền sản xuất đã chuyển đổi, vì cách tổ chức và phạm vi sử dụng cũng rất quan trọng.",
+            "ENIAC là một dấu mốc để tìm hiểu mối liên hệ giữa nhu cầu tính toán, thiết kế phần cứng và công việc lập trình. Nhìn vào quá trình chuẩn bị một bài toán cho máy sẽ thấy thành tựu công nghệ có phần lao động của nhiều nhóm người. Từ đó cần phân biệt khả năng xử lí của công cụ với mục tiêu, dữ liệu và tiêu chí đánh giá do con người lựa chọn."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao học lịch sử máy tính cần tìm hiểu cả người lập trình?",
+          "answer": "Máy cần được chuẩn bị và tổ chức để giải một nhiệm vụ cụ thể. Người lập trình góp phần chuyển yêu cầu thành cách xử lí. Chỉ nhìn cấu tạo thiết bị sẽ bỏ qua một phần quan trọng của quá trình sáng tạo và vận hành."
+        },
+        {
+          "question": "Dùng công cụ số để học nhanh hơn cần đi kèm thói quen nào?",
+          "answer": "Cần kiểm tra nguồn và đối chiếu thông tin trước khi sử dụng. Người học phải phân biệt gợi ý của công cụ với kết luận đã được chứng minh. Đồng thời nên xem việc sử dụng dữ liệu có phù hợp mục đích học tập hay không."
         }
       ],
       "chronology": [
@@ -15423,6 +15671,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-9-cach-mang-cong-nghiep-thoi-ki-hien-dai.jsp"
         },
         {
+          "title": "Computer History Museum · Hồ sơ lịch sử ENIAC",
+          "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78?form=MG0AV3"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Các cuộc cách mạng công nghiệp thời hiện đại (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-12-cac-cuoc-cach-mang-cong-nghiep-thoi-ki-hien-dai.jsp"
         }
@@ -15440,7 +15692,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-13",
       "grade": 10,
@@ -15480,6 +15732,23 @@
           "paragraphs": [
             "Điểm cần hiểu là quan hệ giữa nền tảng bản địa và quá trình tiếp biến. Điều kiện tự nhiên tạo cơ hội và thách thức, còn con người quyết định cách khai thác và tổ chức xã hội. Khi so sánh các quốc gia, cần nhận diện yếu tố chung lẫn khác biệt về môi trường, tộc người và lịch sử giao lưu."
           ]
+        },
+        {
+          "title": "Giải thích giao lưu Đông Nam Á từ nền tảng bản địa",
+          "paragraphs": [
+            "Khi đọc bản đồ Đông Nam Á, nên xác định các thung lũng sông, vùng ven biển, eo biển và tuyến nối lục địa với hải đảo. Những không gian ấy tạo cơ hội sản xuất và đi lại khác nhau. Tuy vậy, vị trí thuận lợi chưa đủ tự hình thành một trung tâm trao đổi; còn cần cư dân, phương tiện, sản phẩm và quan hệ giữa các cộng đồng. Cách giải thích phải có cả môi trường lẫn hoạt động con người.",
+            "Nền tảng bản địa thể hiện ở kinh nghiệm canh tác, cư trú, thủ công và tín ngưỡng được tích lũy lâu dài. Khi văn tự, tôn giáo hoặc ý tưởng tổ chức từ bên ngoài được tiếp nhận, chúng đi vào một xã hội vốn đã có đời sống riêng. Borobudur có thể được dùng làm trường hợp thảo luận mối quan hệ giữa biểu tượng Phật giáo và khả năng sáng tạo tại Java, thay vì coi công trình là bản sao giản đơn."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao không thể chỉ dùng vị trí giao thông để giải thích sự phát triển của một cảng?",
+          "answer": "Cảng còn cần nguồn hàng, người lao động và mạng lưới trao đổi. Hoạt động ở nội địa cũng ảnh hưởng khả năng cung ứng và tiêu thụ. Vị trí tạo điều kiện, còn cách tổ chức của con người quyết định việc sử dụng điều kiện ấy."
+        },
+        {
+          "question": "Nhận diện ảnh hưởng văn hóa bên ngoài cần đi kèm việc tìm hiểu điều gì?",
+          "answer": "Cần tìm nền tảng và nhu cầu của cộng đồng tiếp nhận. Sau đó xem yếu tố mới được chọn lọc, kết hợp hoặc thay đổi như thế nào. Như vậy mới giải thích được cả điểm tương đồng lẫn nét riêng của Đông Nam Á."
         }
       ],
       "chronology": [
@@ -15521,6 +15790,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-10-co-so-hinh-thanh-van-minh-dong-nam-a-thoi-ki-co-trung-dai.jsp"
         },
         {
+          "title": "UNESCO · Quần thể đền Borobudur",
+          "url": "https://whc.unesco.org/en/list/592"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cơ sở hình thành văn minh Đông Nam Á (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-13-co-so-hinh-thanh-van-minh-dong-nam-a-co-trung-dai.jsp"
         }
@@ -15538,7 +15811,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-14",
       "grade": 10,
@@ -15578,6 +15851,23 @@
           "paragraphs": [
             "Thành tựu khu vực là kết quả sáng tạo đa dạng trong một mạng lưới liên hệ. Người học nên lập bảng theo lĩnh vực và quốc gia, chú ý niên đại thay vì gom tất cả vào một nền văn hóa duy nhất. Bảo vệ di sản chung cần hợp tác, tôn trọng cộng đồng và tránh sử dụng di tích để đơn giản hóa những quan hệ lịch sử phức tạp."
           ]
+        },
+        {
+          "title": "So sánh di sản khu vực mà không xóa nhòa khác biệt",
+          "paragraphs": [
+            "Một bảng thành tựu Đông Nam Á nên nêu rõ tên công trình, địa điểm, khoảng thời gian và truyền thống liên quan. Cách ghi ấy giúp tránh nhầm Angkor với Borobudur hoặc gộp những giai đoạn cách xa nhau. Ngoài kiến trúc, cần chú ý văn tự, văn học, nghệ thuật trình diễn và tri thức sinh hoạt. Các loại thành tựu cho thấy đời sống xã hội rộng hơn phạm vi cung đình hay đền tháp.",
+            "Không gian Angkor gợi cách tìm hiểu mối liên hệ giữa đền, đường đi, hệ thống nước và nơi cư trú. Công trình tôn giáo vừa thể hiện niềm tin vừa liên quan đến tổ chức lao động, quyền lực và cảnh quan. Khi so sánh hai trung tâm, nên dùng cùng câu hỏi về công năng và điều kiện hình thành. Chỉ giống nhau ở quy mô lớn chưa đủ để kết luận chúng có cùng cấu trúc xã hội."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao cần học cả hệ thống nước khi tìm hiểu Angkor?",
+          "answer": "Hệ thống ấy giúp đặt đền và đô thị vào cảnh quan sinh hoạt. Nó gợi câu hỏi về kinh tế, tổ chức lao động và cách cư dân quản lí môi trường. Nhờ vậy công trình không bị tách khỏi xã hội đã xây dựng và sử dụng nó."
+        },
+        {
+          "question": "Phân kì chung có làm các quốc gia Đông Nam Á phát triển hoàn toàn cùng nhịp không?",
+          "answer": "Phân kì chỉ khái quát một số xu hướng để tiện theo dõi. Mỗi khu vực có bối cảnh và nhịp biến đổi riêng. Cần kiểm tra niên đại cụ thể trước khi gán một đặc điểm cho toàn khu vực."
         }
       ],
       "chronology": [
@@ -15624,6 +15914,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-11-hanh-trinh-phat-trien-va-thanh-tuu-cua-van-minh-dong-nam-a-thoi-ki-co-trung-dai.jsp"
         },
         {
+          "title": "UNESCO · Quần thể khảo cổ Angkor",
+          "url": "https://whc.unesco.org/en/list/668"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Hành trình và thành tựu văn minh Đông Nam Á (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-14-hanh-trinh-phat-trien-va-thanh-tuu-van-minh-dong-nam-a-co.jsp"
         }
@@ -15641,7 +15935,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-15",
       "grade": 10,
@@ -15681,6 +15975,23 @@
           "paragraphs": [
             "Văn minh Văn Lang – Âu Lạc đặt nền tảng lâu dài cho truyền thống văn hóa Việt cổ. Bài học quan trọng là gắn bảo vệ cộng đồng với lao động và sáng tạo, đồng thời đọc nguồn có phê bình. Khi dùng ảnh hiện vật, cần nêu nơi lưu giữ và niên đại ước định thay vì gán chính xác một năm cho toàn bộ nền văn hóa."
           ]
+        },
+        {
+          "title": "Đọc trống đồng và truyền thuyết bằng hai cách phù hợp",
+          "paragraphs": [
+            "Khi quan sát trống đồng Đông Sơn, nên tách mô tả khỏi diễn giải. Có thể ghi rõ hình người, thuyền, động vật và hoa văn hình học trước khi hỏi chúng phản ánh hoạt động nào. Hình trang trí là nguồn quan trọng nhưng đã qua lựa chọn và cách thể hiện của người chế tác. Vì vậy không nên coi một cảnh trên mặt trống như bức ảnh ghi nguyên vẹn mọi sinh hoạt của cư dân Việt cổ.",
+            "Kĩ thuật chế tác và sự phân bố hiện vật gợi những câu hỏi về chuyên môn hóa, trao đổi và vị trí của đồ đồng trong cộng đồng. Để giải thích, cần kết hợp công cụ sản xuất, khuôn đúc, mộ táng và nơi cư trú. Dấu tích Cổ Loa giúp tìm hiểu tổ chức không gian và hoạt động phòng vệ; còn truyền thuyết về An Dương Vương cho thấy một lớp kí ức văn hóa được lưu truyền."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Truyền thuyết có thể dùng để chứng minh trực tiếp mọi chi tiết về thành Cổ Loa không?",
+          "answer": "Truyền thuyết lưu giữ kí ức, giá trị và cách kể của cộng đồng. Khảo cổ cung cấp dấu tích vật chất với phương pháp kiểm chứng riêng. Cần đối chiếu hai nguồn và không biến yếu tố thần kì thành sự kiện đã được xác nhận."
+        },
+        {
+          "question": "Một hoa văn trên trống đồng nên được trình bày theo trình tự nào?",
+          "answer": "Trước hết mô tả hình dạng và vị trí quan sát được. Tiếp theo đưa ra cách giải thích, kèm hiện vật hoặc nghiên cứu để đối chiếu. Cuối cùng nêu phần còn chưa chắc chắn nếu bằng chứng chưa đủ."
         }
       ],
       "chronology": [
@@ -15727,6 +16038,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-12-van-minh-van-lang-au-lac.jsp"
         },
         {
+          "title": "Bảo tàng Lịch sử quốc gia · Nghệ thuật Đông Sơn",
+          "url": "https://baotanglichsu.vn/VI/Articles/3101/68748/nghe-thuat-djong-son.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Văn Lang – Âu Lạc (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-15-van-minh-van-lang-au-lac.jsp"
         }
@@ -15744,7 +16059,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-16",
       "grade": 10,
@@ -15784,6 +16099,23 @@
           "paragraphs": [
             "Văn minh Chăm-pa là một bộ phận quan trọng của lịch sử và văn hóa Việt Nam, đồng thời thể hiện giao lưu khu vực. Tìm hiểu cần tôn trọng cộng đồng chủ thể, tránh mô tả họ như chỉ thuộc về quá khứ. Bảo tồn vật thể và phi vật thể đòi hỏi kết hợp nghiên cứu di tích với đời sống, ngôn ngữ, nghề và niềm tin hiện tại."
           ]
+        },
+        {
+          "title": "Từ đền tháp Chăm đến một truyền thống văn hóa đang sống",
+          "paragraphs": [
+            "Đền tháp Mỹ Sơn nên được đặt trong quan hệ với địa hình, tín ngưỡng và những giai đoạn xây dựng khác nhau. Khi nhìn ảnh tháp, học sinh có thể xác định vật liệu gạch, bộ phận trang trí bằng đá và các biểu tượng điêu khắc. Từ mô tả ấy mới đặt câu hỏi về kĩ thuật, chức năng và người sử dụng. Không nên chỉ từ màu gạch hoặc kiểu dáng mà tự suy ra niên đại chính xác.",
+            "Ảnh hưởng Ấn Độ thể hiện ở nhiều yếu tố tôn giáo và nghệ thuật, nhưng cư dân Chăm đã lựa chọn và sáng tạo trong điều kiện riêng. Một công trình cần được giải thích bằng cả ý tưởng tiếp nhận lẫn tay nghề, vật liệu và tổ chức tại chỗ. Nhìn giao lưu như quá trình chủ động sẽ tránh cách trình bày Chăm-pa chỉ là nơi thụ hưởng văn hóa của một trung tâm khác."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao tiếp nhận hình tượng tôn giáo không đồng nghĩa thiếu sáng tạo?",
+          "answer": "Hình tượng được thể hiện bằng vật liệu, kĩ thuật và cách bố trí cụ thể tại nơi tiếp nhận. Người chế tác có thể điều chỉnh theo nhu cầu và thẩm mĩ địa phương. Cần phân tích những lựa chọn ấy thay vì chỉ xác định nguồn ảnh hưởng."
+        },
+        {
+          "question": "Một bài giới thiệu tháp Chăm nên phân biệt những lớp thời gian nào?",
+          "answer": "Nên phân biệt thời gian xây dựng, những lần tu bổ và tình trạng quan sát hiện nay. Đời sống cộng đồng hiện tại cũng không hoàn toàn giống thời dựng tháp. Ghi rõ các lớp thời gian giúp người đọc hiểu sự tiếp nối và biến đổi."
         }
       ],
       "chronology": [
@@ -15830,6 +16162,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-13-van-minh-cham-pa-van-minh-phu-nam.jsp"
         },
         {
+          "title": "UNESCO · Khu đền tháp Mỹ Sơn",
+          "url": "https://whc.unesco.org/en/list/949/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Chăm-pa (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-16-van-minh-cham-pa.jsp"
         }
@@ -15847,7 +16183,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-17",
       "grade": 10,
@@ -15887,6 +16223,23 @@
           "paragraphs": [
             "Phù Nam làm rõ vai trò của Nam Bộ trong giao lưu cổ đại và sự đa dạng nguồn gốc văn hóa trên đất nước Việt Nam. Bài học phương pháp là kết hợp khảo cổ với thư tịch, tránh biến một hiện vật đơn lẻ thành kết luận về toàn bộ xã hội. Bảo vệ di chỉ còn giúp lưu giữ thông tin mà việc khai quật thiếu kiểm soát có thể làm mất."
           ]
+        },
+        {
+          "title": "Từ dấu tích Óc Eo đến nhận định về mạng lưới giao thương",
+          "paragraphs": [
+            "Khi gặp một món trang sức hoặc đồng tiền có liên hệ với vùng xa, trước hết cần xác định nơi phát hiện, chất liệu và lớp văn hóa. Hiện vật cho thấy khả năng có mối liên hệ nhưng chưa tự giải thích toàn bộ hành trình của nó. Hàng hóa có thể qua nhiều khâu trung gian, được trao đổi lại hoặc được chế tác theo mẫu tiếp nhận. Muốn nhận định về giao thương phải dùng một tập hợp bằng chứng.",
+            "Với Óc Eo, cần đặt đồ vật trong quan hệ với nơi cư trú, nền kiến trúc, dấu tích sản xuất và đường thủy. Các nhóm bằng chứng hỗ trợ tìm hiểu sự gắn bó giữa nông nghiệp, thủ công và trao đổi. Một trung tâm giao thương không nhất thiết chỉ sống bằng buôn bán. Vùng sản xuất và cộng đồng nội địa cũng góp phần tạo hàng hóa, cung cấp lương thực và duy trì các tuyến kết nối."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Phát hiện một đồng tiền từ vùng xa có chắc chứng minh người ở vùng ấy từng đến trực tiếp không?",
+          "answer": "Chưa chắc vì đồng tiền có thể được trao đổi qua trung gian. Cần xem niên đại, bối cảnh và các nhóm hiện vật đi kèm. Tập hợp chứng cứ rộng hơn mới giúp đánh giá con đường lưu chuyển."
+        },
+        {
+          "question": "Tại sao không nên dùng Phù Nam và Óc Eo như hai tên hoàn toàn đồng nghĩa?",
+          "answer": "Hai khái niệm được hình thành từ những loại nguồn khác nhau. Một tên gắn với thư tịch và lịch sử chính trị, còn một tên gắn với phân loại khảo cổ. Chúng có liên hệ nhưng phạm vi cần được giải thích, không tự mặc định trùng nhau."
         }
       ],
       "chronology": [
@@ -15933,6 +16286,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-13-van-minh-cham-pa-van-minh-phu-nam.jsp"
         },
         {
+          "title": "UNESCO · Hồ sơ Danh sách dự kiến Di tích khảo cổ Óc Eo – Ba Thê",
+          "url": "https://whc.unesco.org/en/tentativelists/6572/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Phù Nam (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-17-van-minh-phu-nam.jsp"
         }
@@ -15950,7 +16307,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-18",
       "grade": 10,
@@ -15990,6 +16347,23 @@
           "paragraphs": [
             "Văn minh Đại Việt khẳng định sức sáng tạo và bản sắc trong quá trình hội nhập khu vực. Tiếp thu chữ viết, tư tưởng hay mô hình tổ chức không loại trừ tự chủ và đổi mới. Khi đánh giá, cần xét cả thành tựu lẫn hạn chế của xã hội quân chủ, đồng thời trân trọng di sản vật thể, tiếng nói và thực hành văn hóa được truyền lại."
           ]
+        },
+        {
+          "title": "Thăng Long và cách nhận diện sự tiếp nối của Đại Việt",
+          "paragraphs": [
+            "Một địa điểm kinh đô có thể lưu nhiều lớp kiến trúc thuộc các thời kì khác nhau. Khi tìm hiểu Thăng Long, việc ghi nhận lớp đất, nền móng, đồ gốm và công trình còn lại giúp nhận diện quá trình xây dựng, sử dụng và thay đổi. Không nên coi tất cả dấu tích trong cùng một khu vực đều được tạo ra cùng lúc. Tính liên tục của một trung tâm không có nghĩa hình thức của nó đứng yên.",
+            "Thành tựu Đại Việt cần được nối với nền tảng độc lập, sản xuất, giáo dục và giao lưu. Một văn bản chữ Nôm, một đồ gốm hay một công trình tôn giáo có thể cho thấy sự kết hợp giữa yếu tố kế thừa và lựa chọn mới. Muốn chứng minh tính sáng tạo, cần chỉ ra đặc điểm cụ thể và hoàn cảnh sử dụng, thay vì chỉ khẳng định chung rằng văn hóa có bản sắc riêng."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Nhiều lớp kiến trúc tại một địa điểm kinh đô giúp giải thích điều gì?",
+          "answer": "Chúng giúp theo dõi các giai đoạn xây dựng và sử dụng. Quan hệ giữa các lớp cho thấy cả sự tiếp nối lẫn thay đổi. Cần đối chiếu niên đại và công năng trước khi gắn dấu tích với một triều đại."
+        },
+        {
+          "question": "Vì sao một bia ghi danh không đại diện đầy đủ cơ hội học tập của mọi người?",
+          "answer": "Bia tập trung vào những người được lựa chọn để ghi danh. Nó không tự cho biết hoàn cảnh của toàn bộ dân cư. Cần sử dụng thêm nguồn về trường học, gia đình và đời sống xã hội để mở rộng cách nhìn."
         }
       ],
       "chronology": [
@@ -16050,6 +16424,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-15-mot-so-thanh-tuu-cua-van-minh-dai-viet.jsp"
         },
         {
+          "title": "UNESCO · Khu trung tâm Hoàng thành Thăng Long – Hà Nội",
+          "url": "https://whc.unesco.org/en/list/1328/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Văn minh Đại Việt (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-18-van-minh-dai-viet.jsp"
         }
@@ -16067,7 +16445,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-19",
       "grade": 10,
@@ -16107,6 +16485,23 @@
           "paragraphs": [
             "Tìm hiểu các dân tộc cần tôn trọng tự nhận diện và tránh khuôn mẫu. Không thể suy tính cách, trình độ hay quyền lợi của một người chỉ từ trang phục hoặc tên dân tộc. Người học có thể khảo sát một nghề hay lễ hội, xin ý kiến người thực hành và ghi rõ bối cảnh để hiểu di sản như một phần đời sống đang tiếp tục."
           ]
+        },
+        {
+          "title": "Tìm hiểu cộng đồng bằng tư liệu và tiếng nói của chủ thể",
+          "paragraphs": [
+            "Một hiện vật trong bảo tàng thường cần chú thích về tên gọi, công dụng, địa điểm, thời gian và người sử dụng. Những thông tin ấy giúp thấy đồ vật thuộc một hoàn cảnh cụ thể, không đại diện cho mọi người trong cộng đồng ở mọi thời điểm. Khi quan sát trang phục hoặc nhà ở, nên đặt câu hỏi về lao động, môi trường và trao đổi, thay vì suy tính cách của con người từ hình thức bên ngoài.",
+            "Danh mục các dân tộc, nhóm ngôn ngữ và không gian cư trú là những công cụ tìm hiểu khác nhau. Sự gần gũi về ngôn ngữ không tự chứng minh các cộng đồng có đời sống giống hệt; cùng một cộng đồng cũng có khác biệt theo vùng, thế hệ và điều kiện sinh hoạt. Cần tránh dùng một ảnh lễ hội để mô tả toàn bộ cuộc sống thường ngày hoặc coi biến đổi văn hóa là mất đi bản sắc."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao một bộ trang phục trưng bày cần có địa điểm và niên đại?",
+          "answer": "Trang phục có thể thay đổi theo vùng, thời gian và mục đích sử dụng. Chú thích giúp người xem hiểu đúng trường hợp đang quan sát. Thiếu thông tin ấy dễ dẫn đến việc coi một mẫu là đại diện bất biến cho cả cộng đồng."
+        },
+        {
+          "question": "Sử dụng tiếng nói của người trong cộng đồng bổ sung điều gì cho nguồn bảo tàng?",
+          "answer": "Họ có thể giải thích cách sử dụng, ý nghĩa và biến đổi trong đời sống. Lời kể cần được ghi rõ hoàn cảnh như mọi nguồn khác. Kết hợp các góc nhìn giúp sản phẩm phong phú mà vẫn giữ khả năng kiểm chứng."
         }
       ],
       "chronology": [
@@ -16153,6 +16548,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-16-cac-dan-toc-tren-dat-nuoc-viet-nam.jsp"
         },
         {
+          "title": "Bảo tàng Dân tộc học Việt Nam · Tài liệu giới thiệu các không gian trưng bày",
+          "url": "https://www.vme.org.vn/modules/frontend/themes/vme.org.vn/assets/files/To-roi-VN.pdf"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Các dân tộc trên đất nước Việt Nam (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-19-cac-dan-toc-tren-dat-nuoc-viet-nam.jsp"
         }
@@ -16170,7 +16569,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-20",
       "grade": 10,
@@ -16210,6 +16609,23 @@
           "paragraphs": [
             "Người học có thể thực hành đoàn kết bằng hợp tác, chống kì thị và kiểm chứng thông tin gây chia rẽ. Không nên biến khác biệt văn hóa thành lí do đánh giá thấp cộng đồng khác. Bài học lịch sử là sức mạnh chung được tạo bởi sự tham gia và quyền lợi được tôn trọng, chứ không chỉ từ lời kêu gọi hoặc biểu tượng."
           ]
+        },
+        {
+          "title": "Đoàn kết từ sự tham gia, bình đẳng và hợp tác cụ thể",
+          "paragraphs": [
+            "Để hiểu sức mạnh đoàn kết trong lịch sử, cần tìm các hình thức phối hợp cụ thể: đóng góp nguồn lực, trao đổi kinh nghiệm, phân công nhiệm vụ và cùng giải quyết khó khăn. Một lời kêu gọi chỉ tạo hiệu quả khi được chuyển thành hoạt động có người tham gia và điều kiện thực hiện. Phân tích theo chủ thể và công việc sẽ làm rõ đóng góp đa dạng của nhiều cộng đồng, thay vì chỉ kể một khẩu hiệu chung.",
+            "Sự thống nhất của quốc gia không đòi hỏi mọi cộng đồng phải có cùng trang phục, tiếng nói hoặc cách thực hành văn hóa. Tôn trọng khác biệt có thể tạo thêm điều kiện để mọi người tham gia vào mục tiêu chung. Tuyên bố của UNESCO về đa dạng văn hóa gợi cách nhìn sự đa dạng gắn với trao đổi và sáng tạo. Khi vận dụng vào lịch sử Việt Nam, vẫn cần dẫn chứng cụ thể của từng thời kì."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Đoàn kết có đồng nghĩa mọi thành viên luôn phải có cùng ý kiến không?",
+          "answer": "Không, khác biệt ý kiến vẫn có thể tồn tại trong hợp tác. Điều cần thiết là tôn trọng, có mục tiêu chung và cách giải quyết bất đồng. Sự tham gia thực chất quan trọng hơn việc chỉ thể hiện đồng ý bên ngoài."
+        },
+        {
+          "question": "Khi phân tích một hoạt động đoàn kết trong lịch sử, cần tìm những bằng chứng nào?",
+          "answer": "Nên tìm người tham gia, nguồn lực được đóng góp và công việc phối hợp. Sau đó đối chiếu kết quả với điều kiện thực hiện. Những bằng chứng ấy giúp giải thích cơ chế tạo nên sức mạnh chung."
         }
       ],
       "chronology": [
@@ -16256,6 +16672,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-17-khoi-dai-doan-ket-dan-toc-trong-lich-su-viet-nam.jsp"
         },
         {
+          "title": "UNESCO · Tuyên bố toàn cầu về đa dạng văn hóa năm 2001",
+          "url": "https://www.unesco.org/en/legal-affairs/unesco-universal-declaration-cultural-diversity"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Khối đại đoàn kết dân tộc Việt Nam (VietJack)",
           "url": "https://vietjack.com/lich-su-10-ct/ly-thuyet-bai-20-khoi-dai-doan-ket-dan-toc-viet-nam.jsp"
         }
@@ -16273,7 +16693,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l10-21",
       "grade": 10,
@@ -16313,6 +16733,23 @@
           "paragraphs": [
             "Bảo tồn cần sự tham gia, đồng thuận và quyền lợi của cộng đồng chủ thể, đồng thời tôn trọng sự lựa chọn đổi mới của họ. Người học có thể lập hồ sơ một nghề với ảnh có chú thích, lời kể của nghệ nhân, bối cảnh sản xuất và cách truyền dạy. Tránh dàn dựng tập quán rồi trình bày như tư liệu quan sát tự nhiên, hoặc dùng khác biệt văn hóa để tạo định kiến."
           ]
+        },
+        {
+          "title": "Lập hồ sơ một thực hành văn hóa mà không tách khỏi đời sống",
+          "paragraphs": [
+            "Một nghề thủ công gồm nhiều yếu tố hơn sản phẩm hoàn chỉnh. Cần quan sát nguyên liệu, công cụ, kĩ năng, cách truyền dạy và hoàn cảnh người thợ làm nghề. Đồ vật có thể được lưu trong bảo tàng, nhưng việc duy trì kĩ năng còn cần người học và môi trường thực hành. Bởi vậy, khi khảo sát đời sống văn hóa, học sinh nên tìm cả vật thể lẫn những tri thức và quan hệ gắn với nó.",
+            "Văn hóa được truyền lại nhưng cũng được cộng đồng điều chỉnh trong hoàn cảnh mới. Thay đổi vật liệu, thời gian tổ chức hoặc cách giới thiệu chưa đủ để kết luận một thực hành đã mất giá trị. Cần hỏi người thực hành coi điều gì là quan trọng và thay đổi ấy phục vụ nhu cầu nào. Khung tiếp cận di sản phi vật thể của UNESCO nhấn mạnh vai trò cộng đồng, sự trao truyền và khả năng tái tạo."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Giữ lại một dụng cụ cũ đã đủ bảo vệ một nghề truyền thống chưa?",
+          "answer": "Dụng cụ lưu giữ thông tin về vật liệu và kĩ thuật. Nghề còn cần người biết làm, người học và điều kiện thực hành. Bảo vệ đồ vật nên được gắn với việc duy trì tri thức và vai trò của cộng đồng."
+        },
+        {
+          "question": "Vì sao phải ghi rõ một cảnh trong hồ sơ là trình diễn theo đề nghị?",
+          "answer": "Một cảnh trình diễn có thể khác sinh hoạt thường ngày về thời gian và cách sắp xếp. Chú thích giúp người xem hiểu hoàn cảnh tạo lập tư liệu. Nhờ vậy sản phẩm vừa có giá trị minh họa vừa không gây nhầm lẫn về điều đã quan sát."
         }
       ],
       "chronology": [
@@ -16359,6 +16796,10 @@
           "url": "https://vietjack.com/lich-su-10-cd/bai-16-cac-dan-toc-tren-dat-nuoc-viet-nam.jsp"
         },
         {
+          "title": "UNESCO · Công ước bảo vệ di sản văn hóa phi vật thể, Điều 2",
+          "url": "https://ich.unesco.org/doc/src/2003_Convention_Basic_Texts-_2020_version-EN.pdf"
+        },
+        {
           "title": "UNESCO · Công ước 2003, Điều 2 (dịch ngắn)",
           "url": "https://ich.unesco.org/en/convention"
         }
@@ -16372,12 +16813,12 @@
         "translation": "Bản dịch ngắn của nhóm từ văn bản gốc tiếng Anh.",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "heritage"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-01",
       "grade": 11,
@@ -16417,6 +16858,24 @@
           "paragraphs": [
             "Ý nghĩa là mở đường cho quan hệ sản xuất và thể chế mới, tác động đến các phong trào sau đó. Phải phân biệt mục tiêu, lực lượng, động lực, hình thức và kết quả khi so sánh. Bài học phân tích là đặt tuyên ngôn bên cạnh thực tiễn thực hiện, nhận diện cả bước tiến lẫn giới hạn lịch sử thay vì coi một văn bản là toàn bộ đời sống xã hội."
           ]
+        },
+        {
+          "title": "Từ nguyên tắc quyền con người đến thay đổi thể chế",
+          "paragraphs": [
+            "Để giải thích một cuộc cách mạng, hãy tách điều kiện lâu dài khỏi tác nhân làm xung đột bùng nổ. Sự phát triển kinh tế và những rào cản quyền lực tạo mâu thuẫn tích tụ; một quyết định thuế khóa hay khủng hoảng chính trị có thể đẩy mâu thuẫn tới đối đầu. Chỉ kể biến cố mở màn sẽ bỏ mất lí do các nhóm xã hội sẵn sàng tham gia.",
+            "Có thể lập bảng Anh, Bắc Mỹ và Pháp theo bốn cột: quyền lực bị thách thức, lực lượng liên minh, thiết chế hình thành và những nhóm chưa được hưởng đầy đủ quyền. Cách làm này cho thấy cùng một mục tiêu mở rộng tự do có thể đi qua những hình thức khác nhau. Liên minh trong cách mạng cũng không đồng nghĩa mọi thành viên có lợi ích giống hệt nhau.",
+            "Khi đọc Tuyên ngôn Độc lập Hoa Kỳ, cần nhận diện ai phát biểu, nói với đối tượng nào và muốn biện minh cho hành động gì. Văn bản giúp tìm hiểu lập luận của những người tuyên bố độc lập. Muốn đánh giá mức độ thực hiện các quyền được nêu, phải bổ sung nguồn về luật, lao động và đời sống; không biến một tuyên bố thành bằng chứng thay cho mọi trải nghiệm."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao mục tiêu chung không làm các cuộc cách mạng có hình thức giống nhau?",
+          "answer": "Mỗi nơi có quan hệ quyền lực và vấn đề cần giải quyết riêng. Bắc Mỹ đặt ra nhiệm vụ thoát lệ thuộc vào chính quốc, còn ở Pháp là xung đột với chế độ chuyên chế và đặc quyền. Vì vậy cần so sánh nhiệm vụ cụ thể trước khi khái quát điểm chung."
+        },
+        {
+          "question": "Một bạn dùng Tuyên ngôn năm 1776 để kết luận mọi cư dân lập tức bình đẳng. Cần bổ sung bước nào?",
+          "answer": "Phải kiểm tra việc hưởng quyền trong thực tế. Văn bản trình bày nguyên tắc và lập luận chính trị, chưa mô tả đầy đủ địa vị của từng nhóm. Đối chiếu thêm nguồn về chế độ nô lệ và giới hạn tham gia chính trị sẽ giúp đánh giá có căn cứ."
         }
       ],
       "chronology": [
@@ -16463,6 +16922,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-1-mot-so-van-de-chung-ve-cach-mang-tu-san.jsp"
         },
         {
+          "title": "National Archives · Bản chép Tuyên ngôn Độc lập Hoa Kỳ",
+          "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+        },
+        {
           "title": "Tuyên ngôn Độc lập Hoa Kỳ, 1776 (dịch ngắn) · National Archives",
           "url": "https://www.archives.gov/founding-docs/declaration-transcript"
         }
@@ -16476,12 +16939,12 @@
         "translation": "Bản dịch ngắn của nhóm từ văn bản gốc tiếng Anh.",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "american"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-02",
       "grade": 11,
@@ -16521,6 +16984,24 @@
           "paragraphs": [
             "Đánh giá cần xét đồng thời thành tựu, giới hạn và biến đổi qua từng giai đoạn. Cạnh tranh, độc quyền, điều tiết nhà nước cùng tồn tại theo những quan hệ phức tạp. Người học nên dùng tiêu chí cụ thể như năng suất, điều kiện lao động, phân phối và tác động thuộc địa, tránh đồng nhất mọi quốc gia tư bản hoặc mọi thời kì với nhau."
           ]
+        },
+        {
+          "title": "Năng suất, thị trường và quan hệ lao động",
+          "paragraphs": [
+            "Năng suất không chỉ tăng nhờ máy móc mà còn nhờ cách bố trí công đoạn, tiêu chuẩn hóa chi tiết và tổ chức vận chuyển trong nhà máy. Dây chuyền lắp ráp giúp quan sát mối quan hệ giữa kĩ thuật với quản trị. Tuy nhiên sản xuất được nhiều hàng hơn mới là một phần của câu chuyện; hàng hóa còn cần người mua, mạng lưới phân phối và nguồn vốn duy trì hoạt động.",
+            "Hãy xét tình huống giả định: hai xưởng làm cùng số sản phẩm nhưng sử dụng số giờ lao động khác nhau. So sánh sản phẩm trên một giờ cho biết một mặt hiệu quả, chưa cho biết tiền công, an toàn hay mức phân phối lợi ích. Muốn đánh giá sự thay đổi xã hội, cần đọc đồng thời báo cáo sản lượng và tư liệu từ người lao động, thay vì lấy một chỉ báo làm đại diện cho tất cả.",
+            "Sự tập trung doanh nghiệp có thể tạo quy mô vốn lớn và phối hợp sản xuất, đồng thời làm thay đổi vị thế của người mua, người làm thuê và đối thủ nhỏ. Khi phân tích độc quyền, nên vẽ mối liên hệ giữa vốn, ngân hàng, nhà máy và thị trường. Qua đó phân biệt một cơ sở công nghiệp hiện đại với cả hệ thống quan hệ kinh tế và quyền lực bao quanh nó."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tăng sản lượng có đủ chứng minh điều kiện sống của công nhân được cải thiện không?",
+          "answer": "Chưa đủ vì sản lượng đo kết quả sản xuất. Cần thêm dữ liệu về tiền công thực tế, giờ làm và an toàn lao động. Các chỉ báo phải cùng thời kì và phạm vi để việc so sánh có ý nghĩa."
+        },
+        {
+          "question": "Một ảnh dây chuyền lắp ráp giúp trả lời được và chưa trả lời được điều gì?",
+          "answer": "Ảnh có thể cho thấy cách chia công đoạn và bố trí lao động tại thời điểm chụp. Ảnh không tự cho biết lợi nhuận, mức lương hay mức độ phổ biến của kiểu tổ chức ấy. Cần đọc chú thích và bổ sung hồ sơ sản xuất."
         }
       ],
       "chronology": [
@@ -16572,6 +17053,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-2-su-xac-lap-va-phat-trien-cua-chu-nghia-tu-ban.jsp"
         },
         {
+          "title": "The Henry Ford · Tổ chức sản xuất hàng loạt tại Highland Park",
+          "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/04/25/the-henry-ford-s-ingersoll-milling-machine-and-mass-production-at-highland-park"
+        },
+        {
           "title": "Marx và Engels · Tuyên ngôn của Đảng Cộng sản, 1848 (dịch ngắn)",
           "url": "https://www.gutenberg.org/files/61/61-h/61-h.htm"
         }
@@ -16585,12 +17070,12 @@
         "translation": "Bản dịch ngắn của nhóm từ văn bản gốc tiếng Anh.",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "industrial-capital"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-03",
       "grade": 11,
@@ -16630,6 +17115,24 @@
           "paragraphs": [
             "Sự hình thành Liên Xô tạo một mô hình nhà nước mới và ảnh hưởng sâu rộng đến thế kỉ XX. Những nguyên tắc công bố về bình đẳng dân tộc cần được nghiên cứu cùng thực tiễn vận hành liên bang. Bài học phương pháp là đặt sự kiện trong chuỗi cách mạng, nội chiến, phục hồi và liên kết thay vì gộp toàn bộ thành một mốc duy nhất."
           ]
+        },
+        {
+          "title": "Phân biệt cách mạng, phục hồi kinh tế và xây dựng liên bang",
+          "paragraphs": [
+            "Một trục thời gian tốt cần ghi cả thời điểm lẫn cấp độ thay đổi. Năm 1917 nói tới biến động chính quyền ở nước Nga, trong khi năm 1922 gắn với việc liên kết các nước cộng hòa thành nhà nước liên bang. Nếu chỉ đánh dấu bằng tên gọi rút gọn, người học dễ bỏ qua quá trình đàm phán, thiết lập cơ quan chung và phân định quan hệ giữa các thành viên.",
+            "Nhu cầu liên kết có thể được phân tích bằng sơ đồ vấn đề và phương án: chiến tranh đặt ra yêu cầu phối hợp quốc phòng, phục hồi sản xuất cần trao đổi nguồn lực, còn lãnh thổ rộng đòi hỏi tổ chức quản lí. Những yêu cầu đó giúp giải thích động lực hình thành liên bang. Tuy nhiên nhu cầu chung không tự bảo đảm quan hệ bình đẳng trong mọi quyết định thực tế.",
+            "Khi đọc văn kiện chính trị và hồ sơ nội bộ, hãy phân biệt mục tiêu được tuyên bố với cách bộ máy hoạt động. Một văn bản công khai cho biết nguyên tắc mà chính quyền muốn xác lập; báo cáo công vụ có thể cho thấy khó khăn triển khai. Đặt hai loại nguồn cạnh nhau giúp nghiên cứu khoảng cách giữa thiết kế thể chế và đời sống mà không đồng nhất Nga với toàn bộ Liên Xô."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao không nên ghi “Liên Xô thành lập năm 1917” trên niên biểu?",
+          "answer": "Cách ghi đó gộp biến động cách mạng với sự ra đời của một liên bang nhiều nước cộng hòa. Năm 1917 gắn với chính quyền Xô viết ở Nga. Liên bang Xô viết được thành lập năm 1922 và cần được đánh dấu thành một bước riêng."
+        },
+        {
+          "question": "Muốn nghiên cứu nguyên tắc bình đẳng giữa các nước cộng hòa cần dùng loại nguồn nào?",
+          "answer": "Trước hết đọc văn kiện quy định cơ cấu liên bang. Sau đó đối chiếu hồ sơ ra quyết định và quan hệ giữa trung ương với các thành viên. Chỉ một tuyên bố nguyên tắc chưa đủ để đánh giá toàn bộ thực tiễn."
         }
       ],
       "chronology": [
@@ -16681,6 +17184,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-3-su-hinh-thanh-lien-bang-cong-hoa-xa-hoi-chu-nghia-xo-viet.jsp"
         },
         {
+          "title": "Library of Congress · Triển lãm tư liệu từ lưu trữ Nga: nhà nước Xô viết",
+          "url": "https://www.loc.gov/exhibits/archives/intn.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Sự hình thành Liên bang Xô viết (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-3-lien-bang-cong-hoa-xa-hoi-chu-nghia-xo-viet-ra-doi.jsp"
         }
@@ -16693,12 +17200,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "soviet-union"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-04",
       "grade": 11,
@@ -16738,6 +17245,24 @@
           "paragraphs": [
             "Cần nhận diện nguyên nhân khủng hoảng theo nhiều tầng: mô hình phát triển, năng lực điều chỉnh, quyết sách và bối cảnh quốc tế. Không dùng một thất bại hay một thành tựu để suy ra mọi kết luận. Bài học lịch sử là sự phù hợp thực tiễn, khả năng đổi mới và lợi ích đời sống nhân dân có ý nghĩa đối với tính bền vững của một mô hình."
           ]
+        },
+        {
+          "title": "Đọc quá trình cải cách qua vấn đề và cơ chế điều chỉnh",
+          "paragraphs": [
+            "Một mô hình phát triển cần huy động nguồn lực, tổ chức sản xuất và phản hồi khi kết quả không đạt yêu cầu. Để tìm hiểu cải cách, hãy xác định vấn đề mà chính sách muốn xử lí, động lực dành cho người sản xuất và cách nhà nước theo dõi việc thực hiện. Cách tiếp cận này cụ thể hơn việc chỉ ghi một mốc khởi đầu rồi liệt kê thành tựu.",
+            "Khi so sánh Trung Quốc và Việt Nam, có thể dùng cùng nhóm câu hỏi về nông nghiệp, công nghiệp, trao đổi với bên ngoài và đời sống dân cư. Tuy nhiên số liệu phải đặt trong điều kiện xuất phát, dân số và khoảng thời gian tương ứng. Hai đường biểu diễn đều tăng không chứng minh hai nước đã áp dụng cùng một chính sách hay đạt kết quả giống nhau ở mọi lĩnh vực.",
+            "Nghiên cứu khủng hoảng cũng cần phân biệt nguyên nhân tích tụ với quyết định trong giai đoạn cuối. Khó khăn kinh tế có thể tác động tới xã hội; phản ứng chính trị lại ảnh hưởng khả năng điều chỉnh kinh tế. Một bản giải thích có sức thuyết phục phải chỉ ra quan hệ giữa các yếu tố, đồng thời phân biệt bối cảnh chung với diễn biến riêng của từng quốc gia."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "So sánh hai quá trình cải cách bằng một số GDP ở hai năm bất kì có hạn chế gì?",
+          "answer": "Số liệu khác năm và khác quy mô dân số không phản ánh trực tiếp cùng một vấn đề. Cần xác định chỉ tiêu, giá so sánh và giai đoạn. Có thể bổ sung cơ cấu việc làm, mức sống và khả năng tiếp cận dịch vụ để nhìn nhiều chiều."
+        },
+        {
+          "question": "Vì sao cần tách nguyên nhân lâu dài khỏi quyết định trong giai đoạn khủng hoảng?",
+          "answer": "Nguyên nhân lâu dài giúp giải thích nền tảng khó khăn. Các quyết định cụ thể có thể làm khủng hoảng dịu đi hoặc trầm trọng thêm. Phân biệt hai tầng giúp tránh quy toàn bộ quá trình cho một cá nhân hay một sự kiện."
         }
       ],
       "chronology": [
@@ -16793,6 +17318,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-4-su-phat-trien-cua-chu-nghia-xa-hoi-tu-sau-chien-tranh.jsp"
         },
         {
+          "title": "World Bank · Bốn thập niên cải cách và quá trình giảm nghèo ở Trung Quốc",
+          "url": "https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo KNTT · Chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai (VietJack)",
           "url": "https://vietjack.com/lich-su-11-kn/ly-thuyet-bai-4-su-phat-trien-cua-chu-nghia-xa-hoi.jsp"
         }
@@ -16805,12 +17334,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "china-reform"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-05",
       "grade": 11,
@@ -16850,6 +17379,24 @@
           "paragraphs": [
             "Cần nhìn cả sự tương đồng và khác biệt giữa các thuộc địa. Có hạ tầng mới không đồng nghĩa chế độ thuộc địa nhằm phát triển bình đẳng cho cư dân bản địa. Người học nên phân tích ai quyết định, ai hưởng lợi, ai gánh chi phí và cách cộng đồng địa phương chống lại hoặc thích nghi với biến đổi."
           ]
+        },
+        {
+          "title": "Từ cảng thương mại đến mạng lưới kiểm soát thuộc địa",
+          "paragraphs": [
+            "Một cảng biển không chỉ là nơi tàu cập bến mà còn liên kết kho hàng, thuế quan, thương nhân và các tuyến vận chuyển phía trong đất liền. Kiểm soát một đầu mối như Malacca có thể tác động tới luồng trao đổi rộng hơn vị trí trên bản đồ. Khi học quá trình xâm lược, nên đặt thành lũy và thương điếm vào mạng lưới kinh tế, thay vì xem chúng như những điểm rời rạc.",
+            "Hãy thử đọc một tuyến đường từ vùng trồng cây xuất khẩu tới cảng. Tuyến ấy gợi câu hỏi về người sở hữu đất, người cung cấp lao động, cơ quan thu thuế và nơi nhận hàng. Cùng một công trình có thể tạo cơ hội buôn bán mới cho một bộ phận dân cư nhưng cũng phục vụ khai thác thuộc địa. Phải xác định từng nhóm lợi ích trước khi đánh giá tác động.",
+            "Di sản kiến trúc ở đô thị cảng cho thấy nhiều lớp giao lưu, cai trị và thích nghi. Một tòa nhà còn lại không đại diện cho toàn bộ đời sống của cư dân trong nhiều thế kỉ. Đọc hồ sơ di sản cùng bản đồ và tư liệu cộng đồng sẽ giúp nhận ra sự đan xen giữa trao đổi văn hóa, bạo lực chinh phục và khả năng chủ động của người bản địa."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao chiếm một cảng chiến lược có thể đem lại ảnh hưởng vượt ra ngoài thành phố ấy?",
+          "answer": "Cảng là nút nối nhiều tuyến vận chuyển và nguồn hàng. Kiểm soát cảng có thể ảnh hưởng việc thu thuế, tiếp tế và lưu thông. Tuy vậy mức ảnh hưởng còn tùy sức kháng cự và sự tồn tại của các tuyến thay thế."
+        },
+        {
+          "question": "Một công trình giao thông thời thuộc địa nên được đánh giá bằng những câu hỏi nào?",
+          "answer": "Cần hỏi công trình phục vụ luồng hàng nào và do ai quyết định xây dựng. Tiếp đó xem nguồn vốn, lao động và phân phối lợi ích. Không thể chỉ dùng vẻ hiện đại của công trình để suy ra mục đích của toàn bộ chế độ."
         }
       ],
       "chronology": [
@@ -16896,6 +17443,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-5-qua-trinh-xam-luoc-va-cai-tri-cua-chu-nghia-thuc-dan-o-dong-nam-a.jsp"
         },
         {
+          "title": "UNESCO World Heritage Centre · Melaka và George Town",
+          "url": "https://whc.unesco.org/en/list/1223/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Thực dân phương Tây xâm lược Đông Nam Á (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-5-qua-trinh-xam-luoc-va-cai-tri-cua-chu-nghia-thuc-dan-o-dong-nam-a.jsp"
         }
@@ -16908,12 +17459,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "malacca"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-06",
       "grade": 11,
@@ -16953,6 +17504,24 @@
           "paragraphs": [
             "Ý nghĩa lớn là thay đổi địa vị chính trị của các dân tộc và góp phần làm tan rã chủ nghĩa thực dân. Độc lập cần được phân biệt giữa tuyên bố, sự công nhận và năng lực thực thi chủ quyền. Bài học là kết hợp sức mạnh trong nước, tổ chức lực lượng và tận dụng điều kiện quốc tế, đồng thời tôn trọng lựa chọn phát triển của từng dân tộc."
           ]
+        },
+        {
+          "title": "Độc lập là bước ngoặt mở ra nhiệm vụ xây dựng quốc gia",
+          "paragraphs": [
+            "Một tuyên bố độc lập đánh dấu việc khẳng định quyền tự quyết nhưng không tự xóa bỏ mọi cơ chế lệ thuộc. Chính quyền mới còn cần tổ chức hành chính, bảo đảm sinh kế và xây dựng khả năng đại diện trên trường quốc tế. Vì vậy nên trình bày mỗi trường hợp bằng một chuỗi bước chuyển thay vì gói cả hành trình trong một ngày lễ kỉ niệm.",
+            "Khi đối chiếu hai nước Đông Nam Á, có thể chọn ba tiêu chí: cách tập hợp lực lượng, phương thức giành quyền và công việc sau tuyên bố. Hoàn cảnh chiến tranh thế giới tạo cơ hội chung, nhưng tương quan trong nước và phản ứng của lực lượng bên ngoài khác nhau. Cùng một thời cơ quốc tế vì thế không dẫn tới kết quả giống hệt nhau hoặc cùng tốc độ ở mọi nơi.",
+            "Tuyên bố về trao trả độc lập cho các nước và dân tộc thuộc địa năm 1960 là nguồn để tìm hiểu cách quyền tự quyết được khẳng định ở Liên hợp quốc. Văn kiện này ra đời sau nhiều cuộc đấu tranh đã diễn ra. Khi dùng nguồn, phải phân biệt thời điểm một nguyên tắc được diễn đạt trong tổ chức quốc tế với thời điểm từng dân tộc giành và củng cố độc lập."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao tuyên bố độc lập và hoàn thành bảo vệ nền độc lập có thể cách nhau một thời gian?",
+          "answer": "Một văn kiện không tự làm lực lượng đối địch rút đi hoặc bộ máy mới vận hành ổn định. Quốc gia có thể còn phải đấu tranh quân sự và ngoại giao. Việc xây dựng nền kinh tế và thiết chế cũng cần thời gian."
+        },
+        {
+          "question": "Có thể lấy năm 1960 làm năm độc lập chung của mọi nước Đông Nam Á không?",
+          "answer": "Không thể vì hành trình của từng nước có mốc riêng. Năm 1960 gắn với một tuyên bố quan trọng của Liên hợp quốc và phong trào phi thực dân hóa rộng hơn. Phải đối chiếu niên biểu từng nước để tránh đánh đồng."
         }
       ],
       "chronology": [
@@ -17004,6 +17573,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-6-hanh-trinh-di-den-doc-lap-dan-toc-o-dong-nam-a.jsp"
         },
         {
+          "title": "United Nations · Hồ sơ Tuyên bố về trao trả độc lập cho các nước và dân tộc thuộc địa, 1960",
+          "url": "https://legal.un.org/avl/ha/dicc/dicc.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Hành trình giành độc lập ở Đông Nam Á (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-6-hanh-trinh-di-den-doc-lap-dan-toc-o-dong-nam-a.jsp"
         }
@@ -17016,12 +17589,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "indonesia"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-07",
       "grade": 11,
@@ -17061,6 +17634,24 @@
           "paragraphs": [
             "Thắng lợi góp phần bảo vệ độc lập, lãnh thổ và nền văn hóa, để lại kinh nghiệm đoàn kết, chủ động chuẩn bị và linh hoạt chiến lược. Bài học không phải sao chép nguyên cách đánh cổ mà là vận dụng nguyên tắc phù hợp điều kiện mới. Cần phân biệt các trận Bạch Đằng năm 938, 981, 1288 về đối thủ và lực lượng chỉ huy."
           ]
+        },
+        {
+          "title": "Giải thích thắng lợi bằng hệ thống chuẩn bị và phối hợp",
+          "paragraphs": [
+            "Một chiến thắng trên sông phải được đặt trong toàn bộ chiến dịch. Nếu chỉ chú ý bãi cọc, người học sẽ bỏ qua việc theo dõi đối phương, tổ chức lực lượng, bảo đảm lương thực và phối hợp các hướng đánh. Địa hình tạo điều kiện nhưng chỉ phát huy tác dụng khi được sử dụng đúng thời điểm và gắn với kế hoạch có khả năng thực hiện.",
+            "Có thể xây dựng sơ đồ nhân quả cho năm 1288 theo ba lớp: chuẩn bị của lực lượng kháng chiến, khó khăn hậu cần của quân xâm lược và diễn biến khi rút quân. Mỗi mũi tên phải có lời giải thích về cơ chế tác động, chẳng hạn thiếu tiếp tế làm giảm khả năng duy trì chiến dịch. Không nên dùng từ “quyết định” cho mọi yếu tố vì như vậy sẽ không còn thấy vai trò khác nhau của chúng.",
+            "Nguồn sử thành văn, dấu tích khảo cổ và địa hình hiện nay trả lời những câu hỏi không hoàn toàn giống nhau. Di tích giúp hình dung không gian, còn niên đại và cách sử dụng cần hồ sơ nghiên cứu cụ thể. Khi tham quan, hãy ghi điều quan sát trực tiếp và điều biết qua thuyết minh thành hai phần; đây là bước đầu để phân biệt bằng chứng với cách diễn giải."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao không thể giải thích Bạch Đằng năm 1288 chỉ bằng sự lên xuống của thủy triều?",
+          "answer": "Thủy triều là điều kiện tự nhiên được khai thác. Thành công còn gắn với chuẩn bị, chỉ huy và phối hợp lực lượng. Cần nối điều kiện ấy với toàn bộ tình thế chiến dịch mới giải thích được kết quả."
+        },
+        {
+          "question": "Từ một chuyến tham quan bãi cọc, có thể khẳng định ngay mọi chi tiết trận đánh không?",
+          "answer": "Không vì một dấu tích phải được xác định niên đại và bối cảnh. Cảnh quan hiện tại cũng có thể khác quá khứ. Người học cần đối chiếu hồ sơ khảo cổ, sử liệu và chú thích tại di tích."
         }
       ],
       "chronology": [
@@ -17117,6 +17708,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-7-khai-quat-ve-chien-tranh-bao-ve-to-quoc-trong-lich-su-viet-nam.jsp"
         },
         {
+          "title": "Bảo tàng Lịch sử quốc gia · Chiến thắng quân Nguyên – Mông lần thứ ba",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/15641/ky-niem-726-nam-1288-2014-chien-thang-quan-nguyen-mong-lan-thu-3.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-7-chien-tranh-bao-ve-to-quoc-trong-lich-su-viet-nam-truoc-nam-1945.jsp"
         }
@@ -17129,12 +17724,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "bach-dang"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-08",
       "grade": 11,
@@ -17174,6 +17769,24 @@
           "paragraphs": [
             "Bài học là kết hợp mục tiêu chính nghĩa, xây dựng lực lượng, tranh thủ sự ủng hộ và chọn thời cơ. Không nên coi tất cả khởi nghĩa đều thắng hoặc có cùng đường lối. Việc phân biệt khởi nghĩa, chiến tranh giải phóng và chiến tranh bảo vệ Tổ quốc giúp giải thích đúng hoàn cảnh thay vì chỉ học danh sách tên, năm."
           ]
+        },
+        {
+          "title": "Từ xây dựng căn cứ đến kết thúc chiến tranh giải phóng",
+          "paragraphs": [
+            "Một lực lượng khởi nghĩa muốn tồn tại phải giải quyết những việc rất cụ thể: có địa bàn đứng chân, nguồn lương thực, người tham gia và mạng lưới liên lạc. Khi quy mô mở rộng, yêu cầu chỉ huy và quan hệ với cư dân cũng thay đổi. Do đó quá trình từ khởi nghĩa đến chiến tranh giải phóng không chỉ là tăng số trận đánh mà còn là trưởng thành về tổ chức.",
+            "Với Lam Sơn, hãy chia tiến trình thành bảo toàn lực lượng, mở rộng địa bàn và tạo chuyển biến có lợi để kết thúc chiến tranh. Trong mỗi giai đoạn, cần nêu vấn đề đặt ra và cách lựa chọn địa bàn, phương thức vận động hoặc tác chiến. Một quyết định chỉ được giải thích đầy đủ khi biết những điều kiện mà người đương thời phải cân nhắc, thay vì suy từ kết quả cuối cùng rằng thắng lợi luôn chắc chắn.",
+            "Kết thúc chiến tranh còn liên quan việc đối phương rút quân và tổ chức lại đời sống sau xung đột. Tư tưởng nhân nghĩa có thể được tìm hiểu qua quan hệ giữa mục đích chính trị, ứng xử với dân và cách tìm giải pháp chấm dứt giao tranh. Khi đọc tác phẩm thời kì này, cần nhận diện thể loại và hoàn cảnh công bố để phân biệt lời tuyên cáo với bản tường thuật từng trận."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao mở rộng địa bàn không đơn thuần là tăng diện tích trên bản đồ?",
+          "answer": "Địa bàn mới có thể bổ sung nhân lực và nguồn lương thực. Nó cũng đặt ra yêu cầu tổ chức quản lí và giữ quan hệ với cư dân. Vì thế cần xem cả khả năng khai thác nguồn lực lẫn gánh nặng bảo vệ."
+        },
+        {
+          "question": "Khi đọc một bài cáo về thắng lợi, cần tránh suy luận nào?",
+          "answer": "Không nên coi mọi câu trong đó là bản ghi trực tiếp theo trình tự chiến trường. Bài cáo có mục đích công bố và khẳng định tính chính nghĩa. Các chi tiết diễn biến cần đối chiếu thêm sử liệu và niên biểu."
         }
       ],
       "chronology": [
@@ -17230,6 +17843,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-8-mot-so-cuoc-khoi-nghia-va-chien-tranh-giai-phong-trong-lich-su-viet-nam.jsp"
         },
         {
+          "title": "Tư liệu văn kiện Đảng · Lịch sử tư tưởng quân sự Việt Nam, tập 1: các phần về Lam Sơn",
+          "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Khởi nghĩa và chiến tranh giải phóng trước 1945 (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-8-mot-so-cuoc-khoi-nghia-va-chien-tranh-giai-phong-trong-lich-su-viet-nam.jsp"
         }
@@ -17242,12 +17859,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "chi-lang"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-09",
       "grade": 11,
@@ -17287,6 +17904,24 @@
           "paragraphs": [
             "Bài học nằm ở quan hệ giữa mục tiêu thay đổi, biện pháp thực hiện và nền tảng xã hội. Cải cách cần sự phù hợp thực tiễn cùng khả năng tổ chức. Khi nhận xét một chính sách, nên hỏi nó giải quyết vấn đề gì, tác động tới nhóm nào, điều kiện triển khai ra sao và vì sao kết quả có thể khác ý định."
           ]
+        },
+        {
+          "title": "Phân biệt ý tưởng cải cách với điều kiện thực hiện",
+          "paragraphs": [
+            "Một biện pháp cải cách cần được phân tích theo bốn bước: vấn đề cần giải quyết, nhóm chịu tác động, nguồn lực thực hiện và dấu hiệu đánh giá kết quả. Chẳng hạn giới hạn ruộng đất tác động tới quan hệ quyền lực ở nông thôn, không chỉ số lượng ruộng được ghi trong quy định. Phản ứng của các nhóm xã hội có thể làm kết quả khác xa ý định ban đầu.",
+            "Đối với tiền giấy, việc ban hành mới chỉ mở đầu quá trình thay đổi. Cần tìm hiểu người dân có thể sử dụng ở đâu, cơ quan nào tiếp nhận, cách kiểm soát và sự tin tưởng vào giá trị trao đổi. Đây là tình huống giúp phân biệt tính mới của một chính sách với khả năng vận hành. Không nên lấy thói quen dùng tiền giấy ngày nay để kết luận người đương thời chắc chắn phải chấp nhận ngay.",
+            "Thành Nhà Hồ là bằng chứng vật chất quan trọng về xây dựng và tổ chức không gian quyền lực. Tuy nhiên quy mô thành đá không tự chứng minh toàn bộ cải cách thành công hoặc mọi tầng lớp ủng hộ triều đại. Muốn đánh giá, phải nối di tích với tư liệu chính trị, kinh tế và diễn biến kháng chiến; đồng thời phân biệt giá trị lịch sử của di sản với kết cục của chính quyền."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Một chính sách có mục tiêu tiến bộ có bảo đảm đạt kết quả như mong muốn không?",
+          "answer": "Không vì mục tiêu còn phải đi qua cơ chế thực hiện. Năng lực quản lí, nguồn lực và phản ứng xã hội đều có thể ảnh hưởng. Cần dựa vào kết quả và hoàn cảnh để đánh giá, bên cạnh nội dung quy định."
+        },
+        {
+          "question": "Tại sao không thể dùng thất bại năm 1407 để bác bỏ mọi giá trị cải cách?",
+          "answer": "Kết quả kháng chiến chịu nhiều yếu tố ngoài từng chính sách. Có biện pháp chứa điểm mới nhưng triển khai hạn chế. Phân tích riêng mục tiêu, hiệu quả và bối cảnh giúp đánh giá công bằng hơn."
         }
       ],
       "chronology": [
@@ -17338,6 +17973,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-9-cuoc-cai-cach-cua-ho-quy-ly-va-trieu-ho.jsp"
         },
         {
+          "title": "UNESCO World Heritage Centre · Thành Nhà Hồ",
+          "url": "https://whc.unesco.org/en/list/1358/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cải cách của Hồ Quý Ly và triều Hồ (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-9-cuoc-cai-cach-cua-ho-quy-ly-va-trieu-ho.jsp"
         }
@@ -17350,12 +17989,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "citadel-ho"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-10",
       "grade": 11,
@@ -17395,6 +18034,24 @@
           "paragraphs": [
             "Cải cách góp phần tạo thời kì phát triển của Đại Việt, tăng quản lí và củng cố nhà nước quân chủ tập quyền. Bài học có thể rút ra về lựa chọn nhân sự, phân công chức năng và trách nhiệm quản lí. Tuy nhiên phải xem giới hạn của thể chế quân chủ và không áp nguyên tổ chức thế kỉ XV vào nhà nước hiện đại."
           ]
+        },
+        {
+          "title": "Bộ máy, khoa cử và kiểm soát trách nhiệm quan lại",
+          "paragraphs": [
+            "Một sơ đồ bộ máy chỉ hữu ích khi giải thích được dòng công việc. Hãy thử đặt một vụ việc ở địa phương vào sơ đồ: ai tiếp nhận, ai quyết định, cơ quan nào kiểm tra và ai chịu trách nhiệm nếu làm sai. Qua đó thấy việc phân công chức năng và kiểm soát quan lại bổ sung cho nhau; đặt thêm tên cơ quan mà không rõ quan hệ chưa đủ tạo hiệu lực quản lí.",
+            "Khoa cử cung cấp con đường tuyển chọn dựa trên học vấn, nhưng nội dung học và nhóm người có cơ hội dự thi chịu giới hạn của xã hội đương thời. Bia tiến sĩ cho phép tìm hiểu cách triều đình ghi nhận người đỗ và gửi thông điệp về trách nhiệm của người có học. Đọc danh sách ghi danh không tự cho biết đầy đủ năng lực thực tế hay cách hành xử của mọi quan lại sau khi được bổ nhiệm.",
+            "Khi phân tích cải cách, cần nối tuyển người với quy định nhiệm vụ, cơ chế giám sát và xử lí vi phạm. Một hệ thống có thể đề ra chuẩn mực rõ nhưng thực hiện không đồng đều giữa các nơi. Vì vậy nên đặt văn bản quy định cạnh ghi chép về thực thi, thay vì suy rằng triều đình công bố một điều luật thì mọi vấn đề liên quan đã được giải quyết."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao tuyển được người có học vẫn cần giám sát trong quá trình làm quan?",
+          "answer": "Thi cử đánh giá một phần năng lực tại thời điểm tuyển chọn. Việc thực thi còn liên quan trách nhiệm, lợi ích và hoàn cảnh công vụ. Giám sát giúp kiểm tra cách quyền lực được sử dụng sau bổ nhiệm."
+        },
+        {
+          "question": "Bia tiến sĩ có giá trị và giới hạn gì khi tìm hiểu giáo dục thời Lê?",
+          "answer": "Bia cho biết việc ghi danh và quan niệm đề cao học vấn của triều đình. Nó không phản ánh toàn bộ người học hoặc mọi hình thức truyền tri thức. Cần kết hợp tư liệu thi cử và đời sống xã hội để mở rộng góc nhìn."
         }
       ],
       "chronology": [
@@ -17446,6 +18103,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-10-cuoc-cai-cach-cua-le-thanh-tong-the-ki-xv.jsp"
         },
         {
+          "title": "Trung tâm Văn Miếu – Quốc Tử Giám · Trưng bày Sử đá lưu danh",
+          "url": "https://www.vanmieu.gov.vn/vi/visit/exhibition/stone-steles-of-achievement"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cải cách của Lê Thánh Tông (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-10-cuoc-cai-cach-cua-le-thanh-tong-the-ki-xv.jsp"
         }
@@ -17458,12 +18119,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "le-thanh-tong"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-11",
       "grade": 11,
@@ -17503,6 +18164,24 @@
           "paragraphs": [
             "Ý nghĩa là để lại dấu ấn lâu dài trong tổ chức hành chính và quản lí lãnh thổ. Khi rút bài học, cần phân biệt nguyên tắc phân định trách nhiệm với mô hình cụ thể theo thời đại. Cải cách hành chính hiệu quả không chỉ nằm ở đổi tên hay chia địa giới mà còn liên quan năng lực cán bộ, nguồn lực và sự thực thi."
           ]
+        },
+        {
+          "title": "Theo dấu một công việc qua hồ sơ hành chính triều Nguyễn",
+          "paragraphs": [
+            "Quản lí lãnh thổ rộng đòi hỏi thông tin đi từ địa phương tới trung ương và quyết định quay trở lại nơi thực hiện. Bên cạnh việc chia tỉnh, hãy chú ý ai lập báo cáo, thời gian truyền tin và cách kiểm tra kết quả. Nếu thiếu người có năng lực hoặc nguồn lực thi hành, một cơ cấu được vẽ rõ trên giấy vẫn có thể vận hành chậm và khác nhau giữa các địa bàn.",
+            "Châu bản giúp hình dung một phần quy trình công vụ: cơ quan tâu trình, nội dung đề xuất và ý kiến phê duyệt của nhà vua. Khi đọc bản giới thiệu, cần ghi ngày tháng, cơ quan soạn và việc đang xin quyết định. Dấu phê là dữ kiện về quá trình xử lí hồ sơ, không nên tách khỏi toàn văn rồi gán cho nó một ý nghĩa bao quát mọi chính sách của triều đại.",
+            "Để so sánh cải cách Minh Mạng với Lê Thánh Tông, có thể chọn cùng tiêu chí về quan hệ trung ương và địa phương, tuyển dụng và giám sát. Điểm giống nhau trong mục tiêu củng cố quản lí không có nghĩa hai hệ thống sao chép nhau. Cần trở lại bối cảnh lãnh thổ, giao thông và nguồn lực của từng thời kì trước khi rút bài học về phân định trách nhiệm."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Chia lại địa giới có tự động làm bộ máy hoạt động hiệu quả hơn không?",
+          "answer": "Không vì thay đổi địa giới mới là một điều kiện tổ chức. Hiệu quả còn phụ thuộc nhân lực, thông tin và nguồn lực thực hiện. Cần theo dõi cách xử lí công việc sau thay đổi để đánh giá."
+        },
+        {
+          "question": "Một châu bản có lời phê của vua cho phép khẳng định điều gì?",
+          "answer": "Nó cho biết ý kiến xử lí đối với công việc được ghi trong hồ sơ. Phải xem đúng ngày tháng, cơ quan và nội dung đề nghị. Không thể từ một hồ sơ riêng suy ra mọi địa phương đều thực hiện giống nhau."
         }
       ],
       "chronology": [
@@ -17554,6 +18233,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-11-cuoc-cai-cach-cua-minh-mang-nua-dau-the-ki-xix.jsp"
         },
         {
+          "title": "UNESCO · Châu bản triều Nguyễn trong Chương trình Ký ức thế giới",
+          "url": "https://www.unesco.org/en/memory-world/imperial-archives-nguyen-dynasty-1802-1945"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cải cách của Minh Mạng (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-11-cuoc-cai-cach-cua-minh-mang-nua-dau-the-ki-xix.jsp"
         }
@@ -17566,12 +18249,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "minh-mang"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-12",
       "grade": 11,
@@ -17611,6 +18294,24 @@
           "paragraphs": [
             "Khai thác biển bền vững cần kết hợp kinh tế, môi trường và hợp tác. Người học nên dùng nguồn bản đồ đáng tin, tránh suy luận từ màu tô hoặc ảnh lan truyền. Bài học là hiểu tính liên kết của không gian biển, tôn trọng thực chứng và hướng đến giải quyết bất đồng bằng biện pháp hòa bình phù hợp các nguyên tắc quốc tế."
           ]
+        },
+        {
+          "title": "Biển như một mạng lưới giao thông, sinh kế và hệ sinh thái",
+          "paragraphs": [
+            "Tầm quan trọng của một vùng biển thể hiện qua quan hệ với các không gian khác. Tuyến hàng hải nối cảng, vùng sản xuất và nơi tiêu dùng; ngư trường liên hệ với cộng đồng ven bờ và thị trường thủy sản. Vì vậy trên bản đồ học tập, nên thêm đường kết nối và chú giải chức năng, thay vì chỉ đánh dấu vị trí rồi kết luận chung rằng vùng biển quan trọng.",
+            "Một sự cố môi trường có thể ảnh hưởng nhiều mắt xích: nguồn lợi sinh vật suy giảm tác động tới sinh kế, thu nhập thay đổi ảnh hưởng dịch vụ ven biển, còn ô nhiễm có thể lan theo dòng nước. Sơ đồ này giúp nhận ra lợi ích kinh tế và trách nhiệm bảo vệ môi trường không tách rời. Không nên chỉ thống kê những gì có thể khai thác mà bỏ qua khả năng phục hồi của hệ sinh thái.",
+            "Khi đọc thông tin về vận tải biển, cần kiểm tra năm thống kê, phạm vi tuyến và đơn vị đo. Tỉ lệ tính theo khối lượng hàng khác với tỉ lệ tính theo giá trị. Một con số về hàng hóa toàn cầu không tự là con số riêng của Biển Đông. Thói quen ghi rõ phạm vi và mẫu số giúp bài trình bày chính xác mà không cần đưa vào những số liệu chưa kiểm chứng."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao sơ đồ về giá trị của biển cần có cả kinh tế và môi trường?",
+          "answer": "Các hoạt động sản xuất dựa vào điều kiện tự nhiên và hệ sinh thái. Khai thác quá mức có thể làm suy giảm chính nguồn sinh kế. Đặt hai mặt trong cùng sơ đồ giúp thấy quan hệ lâu dài giữa lợi ích và trách nhiệm."
+        },
+        {
+          "question": "Một bài viết nêu tỉ lệ thương mại đi qua biển nhưng không ghi cách tính. Cần làm gì?",
+          "answer": "Tìm nguồn gốc và năm của số liệu. Kiểm tra đó là tỉ lệ theo khối lượng hay giá trị và nói về vùng nào. Khi chưa xác định được phạm vi, không nên đưa con số vào kết luận của bài."
         }
       ],
       "chronology": [
@@ -17652,6 +18353,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-12-vi-tri-va-tam-quan-trong-cua-bien-dong.jsp"
         },
         {
+          "title": "International Maritime Organization · Vận tải biển và bảo vệ đại dương",
+          "url": "https://www.imo.org/en/mediacentre/hottopics/pages/oceans-default.aspx"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Vị trí và tầm quan trọng của Biển Đông (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-12-vi-tri-va-tam-quan-trong-cua-bien-dong.jsp"
         }
@@ -17664,12 +18369,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "south-china-sea"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l11-13",
       "grade": 11,
@@ -17709,6 +18414,24 @@
           "paragraphs": [
             "Bảo vệ biển đảo gắn với phát triển bền vững, an toàn ngư dân, môi trường và giải quyết tranh chấp bằng biện pháp hòa bình. Người học cần kiểm chứng thông tin và sử dụng đúng thuật ngữ. Trân trọng chứng cứ lịch sử không thay cho việc hiểu quy định pháp lí và bối cảnh hiện tại; không suy diễn mọi ảnh công trình thành ảnh sự kiện xa xưa."
           ]
+        },
+        {
+          "title": "Lập hồ sơ chứng cứ về hoạt động trên biển",
+          "paragraphs": [
+            "Một hồ sơ lịch sử đáng tin cần cho phép người khác lần lại nguồn. Khi giới thiệu châu bản hoặc địa chí, hãy ghi tên tài liệu, ngày tháng, cơ quan lưu giữ và hoạt động được mô tả. Sau đó phân biệt điều văn bản trực tiếp nói tới với nhận xét của người nghiên cứu. Cách trình bày này giúp tránh dùng một hình ảnh đẹp nhưng thiếu xuất xứ làm bằng chứng cho nhiều kết luận khác nhau.",
+            "Các tài liệu về cử người đi biển, đo đạc hay xử lí công việc có thể được sắp thành bảng theo thời gian, nhiệm vụ và cơ quan tham gia. Bảng không chỉ liệt kê số lượng văn bản mà còn làm rõ quan hệ giữa chúng. Nếu một khoảng thời gian thiếu hồ sơ, cần ghi đó là giới hạn của tập tư liệu đang sử dụng, không tự điền bằng suy đoán về hoạt động chưa được chứng minh.",
+            "Bản đồ cũng cần được đọc như một sản phẩm có mục đích và quy ước thể hiện. Tên địa danh, đường hành trình và màu sắc có thể mang chức năng khác nhau tùy loại bản đồ. Học sinh nên so sánh chú giải với phần thuyết minh, kiểm tra bản gốc hoặc hồ sơ lưu trữ và diễn đạt trong phạm vi chứng cứ. Phân biệt câu hỏi lịch sử với câu hỏi pháp lí giúp xác định đúng loại tài liệu cần tìm."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao cần ghi cả cơ quan ban hành và công việc trong một châu bản?",
+          "answer": "Cơ quan giúp xác định bối cảnh thẩm quyền và quy trình công vụ. Công việc cho biết văn bản trực tiếp đề cập điều gì. Đặt hai yếu tố cạnh nhau sẽ hạn chế việc trích rời một câu rồi suy rộng quá mức."
+        },
+        {
+          "question": "Nếu hai bản đồ thể hiện địa danh khác nhau, có thể kết luận ngay một bản sai không?",
+          "answer": "Chưa thể vì chúng có thể khác niên đại, mục đích và quy ước ghi tên. Cần kiểm tra nguồn gốc và chú giải trước. Sau đó mới đối chiếu với tài liệu cùng thời để giải thích khác biệt."
         }
       ],
       "chronology": [
@@ -17760,6 +18483,10 @@
           "url": "https://vietjack.com/lich-su-11-cd/bai-13-viet-nam-va-bien-dong.jsp"
         },
         {
+          "title": "Cục Văn thư và Lưu trữ nhà nước · Châu bản triều Nguyễn về Hoàng Sa, Trường Sa",
+          "url": "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/chau-ban-trieu-nguyen-nhung-chung-cu-lich-su-phap-ly-ve-chu-quyen-cua-viet-nam-doi-voi-hoang-sa-truong-sa.htm"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Việt Nam và Biển Đông (VietJack)",
           "url": "https://vietjack.com/lich-su-11-ct/ly-thuyet-bai-13-viet-nam-va-bien-dong.jsp"
         }
@@ -17772,12 +18499,12 @@
         "sourceType": "secondary",
         "checkedAt": "2026-12-29"
       },
-      "readingMinutes": 4,
+      "readingMinutes": 5,
       "image": "truong-sa"
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-01",
       "grade": 12,
@@ -17817,6 +18544,23 @@
           "paragraphs": [
             "Khi đánh giá, cần nhận diện cả vai trò và giới hạn, không coi tổ chức là một chính phủ thế giới có thể tự quyết mọi vấn đề. Việc một nghị quyết được thông qua chưa đồng nghĩa đã thực hiện đầy đủ. Bài học là ý nghĩa của hợp tác đa phương, quy tắc chung và trách nhiệm của các thành viên trong xử lí thách thức xuyên biên giới."
           ]
+        },
+        {
+          "title": "Chủ quyền quốc gia và giới hạn của hành động tập thể",
+          "paragraphs": [
+            "Liên hợp quốc đặt các quốc gia có quy mô rất khác nhau trong một khuôn khổ thương lượng chung. Tuy nhiên, bình đẳng về chủ quyền không có nghĩa mọi cơ quan áp dụng cùng cách biểu quyết. Khi đọc một nghị quyết, hãy xác định cơ quan ban hành, vấn đề được xử lí và căn cứ trong Hiến chương. Cách đọc ấy giúp giải thích vì sao một kiến nghị nhận nhiều phiếu ủng hộ vẫn khác một quyết định thuộc thẩm quyền Hội đồng Bảo an.",
+            "Hợp tác tập thể còn phụ thuộc vào việc các nước cung cấp nhân lực, kinh phí và thực hiện cam kết. Bởi vậy, không nên lấy một trường hợp bế tắc để phủ nhận toàn bộ hoạt động của tổ chức, cũng không thể lấy thành công cứu trợ để kết luận mọi xung đột đều có thể được giải quyết ngay. Một đánh giá có căn cứ cần phân biệt mục tiêu, thẩm quyền, phương tiện và kết quả thực tế trong từng hoàn cảnh."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao nhiều phiếu thuận chưa đủ để dự đoán hiệu quả của một nghị quyết?",
+          "answer": "Số phiếu chỉ phản ánh một bước ra quyết định. Cần biết thẩm quyền cơ quan và nội dung văn bản. Việc thực hiện còn cần nguồn lực và sự hợp tác của thành viên."
+        },
+        {
+          "question": "Nên kiểm tra gì trước nhận định Liên hợp quốc là một chính phủ thế giới?",
+          "answer": "Hãy đối chiếu nguyên tắc chủ quyền trong Hiến chương. Tổ chức có những thẩm quyền do thành viên thỏa thuận. Các quốc gia vẫn giữ vai trò thực hiện nhiều quyết định."
         }
       ],
       "chronology": [
@@ -17864,6 +18608,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-1-lien-hop-quoc.jsp"
         },
         {
+          "title": "Liên hợp quốc · Hiến chương, Chương I và Chương V",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text"
+        },
+        {
           "title": "Hiến chương Liên hợp quốc, Điều 1 khoản 1, 1945 (dịch ngắn)",
           "url": "https://www.un.org/en/about-us/un-charter/full-text"
         }
@@ -17882,7 +18630,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-02",
       "grade": 12,
@@ -17922,6 +18670,23 @@
           "paragraphs": [
             "Đối đầu hai cực tạo tác động sâu rộng nhưng không xóa tính chủ động của các nước khác và phong trào không liên kết. Phân tích một xung đột cần xét yếu tố quốc tế cùng nguyên nhân trong nước. Bài học là vai trò đối thoại, kiểm soát vũ khí và tôn trọng độc lập của các dân tộc trong giữ hòa bình."
           ]
+        },
+        {
+          "title": "Đọc thông điệp chính sách trong vòng xoáy đối đầu",
+          "paragraphs": [
+            "Thông điệp Truman tháng 3/1947 vừa trình bày tình hình Hy Lạp, Thổ Nhĩ Kỳ, vừa thuyết phục Quốc hội Mỹ chấp thuận một lựa chọn chính sách. Vì thế, văn bản này cho biết cách chính quyền Mỹ giải thích lợi ích và trách nhiệm của mình, nhưng không tự động đại diện cho quan điểm của mọi bên. Khi khai thác, cần tách mô tả sự kiện, ngôn ngữ vận động và mục tiêu của người phát biểu thay vì xem toàn bộ bài nói như một bản ghi trung lập.",
+            "Đối đầu có thể tự gia tăng khi biện pháp phòng vệ của một phía bị phía kia coi là đe dọa. Liên minh, viện trợ và chạy đua vũ trang vì vậy gắn với nhận thức an ninh lẫn lợi ích thực tế. Tuy nhiên, tác động của hai cực không làm các xã hội địa phương mất hoàn toàn khả năng lựa chọn. Muốn phân tích một xung đột thời Chiến tranh lạnh, phải đặt cạnh nhau hoàn cảnh trong nước, sự can dự bên ngoài và diễn biến theo từng giai đoạn."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Một bài diễn văn của nguyên thủ có giá trị và giới hạn gì?",
+          "answer": "Nó là chứng cứ trực tiếp về lập luận chính sách. Người phát biểu có mục tiêu thuyết phục công chúng. Vì vậy cần đối chiếu thêm văn kiện và góc nhìn khác."
+        },
+        {
+          "question": "Vì sao không thể giải thích mọi xung đột sau 1945 chỉ bằng đối đầu hai cực?",
+          "answer": "Mỗi xã hội có mâu thuẫn và mục tiêu riêng. Sự can dự quốc tế làm thay đổi điều kiện đấu tranh. Giải thích đầy đủ cần kết hợp cả hai cấp độ ấy."
         }
       ],
       "chronology": [
@@ -17986,6 +18751,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-2-trat-tu-the-gioi-trong-chien-tranh-lanh.jsp"
         },
         {
+          "title": "Thư viện Tổng thống Truman · Thông điệp trước Quốc hội ngày 12/3/1947",
+          "url": "https://www.trumanlibrary.gov/library/public-papers/56/special-message-congress-greece-and-turkey-truman-doctrine"
+        },
+        {
           "title": "Harry S. Truman · Thông điệp trước Quốc hội Mỹ, 12/3/1947 (dịch ngắn)",
           "url": "https://www.trumanlibrary.gov/library/public-papers/56/special-message-congress-greece-and-turkey-truman-doctrine"
         }
@@ -18004,7 +18773,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-03",
       "grade": 12,
@@ -18044,6 +18813,23 @@
           "paragraphs": [
             "Với Việt Nam, bối cảnh mới tạo cơ hội mở rộng quan hệ và phát triển nhưng cũng đòi hỏi giữ độc lập, tự chủ và năng lực thích ứng. Người học nên kiểm tra thời gian của dữ kiện quốc tế, phân biệt nhận định dự báo với sự kiện. Bài học là hợp tác đi cùng đánh giá lợi ích, rủi ro và năng lực trong nước."
           ]
+        },
+        {
+          "title": "Liên kết kinh tế và sự phân bố quyền lực sau năm 1991",
+          "paragraphs": [
+            "Sự hình thành WTO năm 1995 cho thấy hợp tác kinh tế sau Chiến tranh lạnh được tổ chức qua những quy tắc và cơ chế thương lượng rộng hơn. Tuy nhiên, một thiết chế thương mại không xóa bỏ cạnh tranh giữa các quốc gia. Các nước có năng lực sản xuất, công nghệ và khả năng tham gia đàm phán khác nhau nên không nhận lợi ích giống hệt nhau. Vì vậy, mở cửa thị trường cần được xem cùng năng lực thích ứng của doanh nghiệp và người lao động.",
+            "Có thể hình dung toàn cầu hóa như một mạng lưới vừa truyền cơ hội vừa truyền rủi ro. Một thay đổi về nhu cầu, vận tải hoặc tài chính tại một nơi có thể tác động tới nhiều nơi khác thông qua quan hệ trao đổi. Nhận định về xu hướng đa cực cũng cần chỉ rõ đang nói tới sức mạnh quân sự, kinh tế hay ảnh hưởng thể chế. Sự nổi lên của nhiều trung tâm trong một lĩnh vực không đủ chứng minh quyền lực đã phân bố đồng đều trên toàn thế giới."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao liên kết thương mại sâu hơn vẫn có thể đi cùng cạnh tranh nước lớn?",
+          "answer": "Trao đổi tạo lợi ích chung nhưng lợi ích riêng vẫn tồn tại. Các nước khác nhau về nguồn lực và ưu tiên. Thể chế cung cấp cách thương lượng chứ không loại bỏ mọi bất đồng."
+        },
+        {
+          "question": "Cần bổ sung gì cho câu thế giới đang chuyển sang nhiều trung tâm?",
+          "answer": "Cần xác định giai đoạn và lĩnh vực quyền lực. Sau đó chọn dữ kiện có thể so sánh. Không nên dùng một thành công kinh tế để kết luận về mọi lĩnh vực."
         }
       ],
       "chronology": [
@@ -18091,6 +18877,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-3-trat-tu-the-gioi-sau-chien-tranh-lanh.jsp"
         },
         {
+          "title": "WTO · Quá trình hình thành hệ thống thương mại đa phương",
+          "url": "https://www.wto.org/english/thewto_e/history_e/history_e.htm"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Trật tự thế giới sau Chiến tranh lạnh (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-3-trat-tu-the-gioi-sau-chien-tranh-lanh.jsp"
         }
@@ -18108,7 +18898,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-04",
       "grade": 12,
@@ -18148,6 +18938,23 @@
           "paragraphs": [
             "Bài học là khả năng xây dựng hợp tác từng bước trên nền đa dạng. Khi dùng tư liệu về số thành viên, cần ghi thời điểm vì tổ chức tiếp tục phát triển. Phần niên biểu ở bài này tập trung quá trình từ 1967 đến ASEAN-10 năm 1999 và Cộng đồng năm 2015; các sự kiện sau phạm vi đó cần đối chiếu nguồn cập nhật."
           ]
+        },
+        {
+          "title": "Từ nhu cầu phát triển đến thói quen tham vấn khu vực",
+          "paragraphs": [
+            "Tuyên bố Bangkok năm 1967 đặt hợp tác kinh tế, tiến bộ xã hội và phát triển văn hóa bên cạnh hòa bình, ổn định khu vực. Cách sắp xếp đó cho thấy ASEAN không chỉ là phản ứng trước một cuộc khủng hoảng an ninh riêng lẻ. Các nước sáng lập còn cần môi trường thuận lợi để xây dựng quốc gia sau độc lập. Cùng nhận diện lợi ích chung giúp tạo động lực hợp tác dù kinh nghiệm lịch sử, nguồn lực và lựa chọn chính trị của các nước vẫn khác nhau.",
+            "Sự phát triển của tổ chức cần được đánh giá qua cả phạm vi thành viên và mức độ hợp tác. Việc hoàn thành ASEAN-10 năm 1999 mở rộng không gian đối thoại, nhưng cũng làm nhu cầu điều hòa khác biệt rõ hơn. Những cuộc họp và thỏa thuận lặp lại giúp hình thành thói quen tham vấn, giảm nguy cơ hiểu sai ý định. Tuy vậy, tồn tại một cơ chế đối thoại không đồng nghĩa bất đồng tự biến mất; hiệu quả phải được kiểm chứng bằng cách các bên xử lí từng vấn đề cụ thể."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao chỉ đếm số thành viên chưa phản ánh đầy đủ sự phát triển của ASEAN?",
+          "answer": "Số lượng phản ánh phạm vi tham gia. Chiều sâu hợp tác còn nằm ở cơ chế và việc thực hiện thỏa thuận. Hai phương diện cần được xem cùng nhau."
+        },
+        {
+          "question": "Tuyên bố Bangkok gợi quan hệ gì giữa an ninh và phát triển?",
+          "answer": "Phát triển cần môi trường ổn định để huy động nguồn lực. Hợp tác kinh tế và xã hội cũng tạo thêm lợi ích chung. Hai mục tiêu có thể hỗ trợ lẫn nhau."
         }
       ],
       "chronology": [
@@ -18211,6 +19018,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-4-su-ra-doi-va-phat-trien-cua-hiep-hoi-cac-quoc-gia.jsp"
         },
         {
+          "title": "ASEAN · Tuyên bố Bangkok ngày 8/8/1967",
+          "url": "https://arc-agreement.asean.org/file/doc/2013/04/the-asean-declaration-%28bangkok-declaration%29.pdf"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Sự ra đời và phát triển của ASEAN (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-4-su-ra-doi-cua-hiep-hoi-cac-quoc-gia-dong-nam-a.jsp"
         }
@@ -18228,7 +19039,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-05",
       "grade": 12,
@@ -18268,6 +19079,23 @@
           "paragraphs": [
             "Đối với người học, năng lực ngoại ngữ, chuyên môn, hiểu biết văn hóa và ý thức công dân hỗ trợ tham gia khu vực. Cần phân biệt cơ hội di chuyển với điều kiện pháp lí, nghề nghiệp và tiêu chuẩn công nhận thực tế. Bài học là liên kết cần cả thể chế, nguồn lực và sự tham gia của cộng đồng."
           ]
+        },
+        {
+          "title": "Một vấn đề khu vực thường cần cả ba trụ cột",
+          "paragraphs": [
+            "Tuyên bố thành lập Cộng đồng ASEAN năm 2015 đánh dấu một bước liên kết, đồng thời mở ra quá trình tiếp tục thực hiện các mục tiêu chung. Có thể dùng tình huống một thiên tai ảnh hưởng nhiều nước để thấy quan hệ giữa ba trụ cột. Phối hợp giữa cơ quan nhà nước liên quan tới tin cậy và an ninh; lưu thông hàng cứu trợ cần hạ tầng, thủ tục và kinh tế; chăm sóc người bị ảnh hưởng thuộc lĩnh vực xã hội. Phân chia trụ cột giúp tổ chức công việc chứ không chia cắt thực tiễn.",
+            "Khoảng cách giữa một cam kết và trải nghiệm của người dân phụ thuộc vào khâu thực hiện tại mỗi nước. Một chính sách liên kết muốn có hiệu quả cần cán bộ, thông tin, kinh phí và sự phối hợp giữa nhiều cấp. Do đó, đánh giá Cộng đồng nên hỏi ai được hưởng lợi, rào cản nào còn tồn tại và tiến bộ được đo bằng tiêu chí gì. Không nên hiểu ngày hình thành Cộng đồng là thời điểm mọi mục tiêu kinh tế, văn hóa và xã hội đã hoàn tất."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao ứng phó thiên tai không chỉ thuộc trụ cột Văn hóa – Xã hội?",
+          "answer": "Cứu trợ còn cần phối hợp giữa chính quyền và luồng vận chuyển. Những việc này liên quan tới an ninh và kinh tế. Ba trụ cột hỗ trợ nhau trong cùng một nhiệm vụ."
+        },
+        {
+          "question": "Có thể dùng tiêu chí nào để đánh giá một cam kết khu vực?",
+          "answer": "Cần xem cơ chế thực hiện và nguồn lực được bố trí. Sau đó kiểm tra thay đổi đối với nhóm thụ hưởng. Văn kiện được thông qua mới là một phần của quá trình."
         }
       ],
       "chronology": [
@@ -18319,6 +19147,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-5-cong-dong-asean-tu-y-tuong-den-hien-thuc.jsp"
         },
         {
+          "title": "ASEAN · Tuyên bố Kuala Lumpur về thành lập Cộng đồng ASEAN",
+          "url": "https://asean.org/kuala-lumpur-declaration-on-the-establishment-of-the-asean-community/"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cộng đồng ASEAN: Từ ý tưởng đến hiện thực (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-5-cong-dong-asean-tu-y-tuong-den-hien-thuc.jsp"
         }
@@ -18336,7 +19168,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-06",
       "grade": 12,
@@ -18376,6 +19208,23 @@
           "paragraphs": [
             "Cách mạng xóa bỏ nền thống trị thực dân, phát xít và chế độ quân chủ, đưa nhân dân lên địa vị làm chủ và mở kỉ nguyên độc lập. Việc bảo vệ, củng cố nhà nước mới còn là quá trình tiếp theo. Bài học quan trọng là kết hợp chuẩn bị lực lượng với nắm bắt thời cơ và huy động sức mạnh toàn dân."
           ]
+        },
+        {
+          "title": "Thời cơ chỉ trở thành kết quả khi có lực lượng chuẩn bị",
+          "paragraphs": [
+            "Nhật đầu hàng tạo sự thay đổi nhanh trong tương quan quyền lực, nhưng sự suy yếu của bộ máy cai trị không tự động hình thành một chính quyền mới. Muốn giành và giữ chính quyền cần có tổ chức, người tham gia, khả năng truyền đạt quyết định và sự ủng hộ xã hội. Bởi vậy, khi giải thích thắng lợi tháng Tám, cần đặt thời cơ quốc tế cạnh quá trình xây dựng Việt Minh, căn cứ và lực lượng trước đó. Hai nhóm điều kiện kết hợp với nhau thay vì thay thế cho nhau.",
+            "Đọc niên biểu khởi nghĩa ở Hà Nội, Huế và Sài Gòn còn cho thấy diễn biến toàn quốc không phải một hành động đồng thời tại mọi nơi. Quyết định chung được triển khai trong điều kiện địa phương khác nhau, đòi hỏi sự chủ động và liên hệ giữa các lực lượng. Sau khi chính quyền được giành ở nhiều địa phương, việc tuyên bố độc lập tiếp tục đặt ra nhiệm vụ xây dựng tính chính danh và tổ chức nhà nước. Cần phân biệt bước giành chính quyền với quá trình củng cố sau đó."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Nếu chỉ viện dẫn Nhật đầu hàng để giải thích thắng lợi thì còn thiếu điều kiện nào?",
+          "answer": "Còn thiếu quá trình chuẩn bị và khả năng tổ chức lực lượng. Thời cơ không tự chuyển thành kết quả. Chủ thể hành động phải nhận biết và tận dụng được hoàn cảnh."
+        },
+        {
+          "question": "Vì sao giành chính quyền và củng cố chính quyền cần được phân biệt?",
+          "answer": "Giành chính quyền thay đổi người nắm quyền lực. Củng cố cần bộ máy, nguồn lực và sự ủng hộ. Thành công bước đầu chưa giải quyết ngay mọi khó khăn của nhà nước mới."
         }
       ],
       "chronology": [
@@ -18432,6 +19281,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-6-cach-mang-thang-tam-nam-1945.jsp"
         },
         {
+          "title": "Bảo tàng Lịch sử quốc gia · Tổng khởi nghĩa Cách mạng tháng Tám năm 1945",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68253/tong-khoi-nghia-cach-mang-thang-tam-nam-1945.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cách mạng tháng Tám năm 1945 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-6-cach-mang-thang-tam-nam-1945.jsp"
         }
@@ -18449,7 +19302,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-07",
       "grade": 12,
@@ -18489,6 +19342,23 @@
           "paragraphs": [
             "Thắng lợi chấm dứt chiến tranh xâm lược của Pháp, giải phóng miền Bắc và tác động phong trào giải phóng dân tộc. Cần thấy sự kết hợp chiến trường, hậu phương, ngoại giao và đoàn kết quốc tế. Bài học là phát huy sức mạnh tổng hợp, gắn mục tiêu với điều kiện thực tiễn; không tách riêng một trận đánh khỏi toàn bộ quá trình kháng chiến."
           ]
+        },
+        {
+          "title": "Hậu phương và hậu cần trong một cuộc kháng chiến lâu dài",
+          "paragraphs": [
+            "Một chiến dịch còn được chuẩn bị qua sản xuất, vận chuyển, y tế và huy động con người. Qua trường hợp Điện Biên Phủ, có thể phân tích mối liên hệ giữa yêu cầu chiến trường với sự tham gia của dân công và hậu phương. Vận chuyển lương thực, bảo đảm đường đi và cứu chữa thương bệnh binh đều ảnh hưởng tới khả năng duy trì chiến đấu. Đây là cơ sở để hiểu nội dung toàn dân, toàn diện bằng những công việc cụ thể.",
+            "Khi sử dụng một chiếc xe đạp thồ hoặc dụng cụ vận chuyển được trưng bày trong bảo tàng, cần đọc cả hồ sơ hiện vật thay vì suy ra toàn bộ lịch sử chiến dịch từ hình dáng đồ vật. Nơi sử dụng, người sở hữu, thời gian bàn giao và tài liệu liên quan giúp xác định giá trị chứng cứ. Một hiện vật tiêu biểu làm rõ một phần đóng góp của hậu phương; muốn giải thích thắng lợi toàn cuộc vẫn phải kết hợp chỉ đạo chiến lược, tổ chức lực lượng, hoàn cảnh quốc tế và diễn biến nhiều năm."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Hậu cần giúp giải thích tính toàn diện của kháng chiến như thế nào?",
+          "answer": "Nó kết nối sản xuất và đời sống dân sự với chiến trường. Lương thực, vận tải và y tế duy trì sức chiến đấu. Vì vậy hoạt động quân sự cần nhiều nguồn lực ngoài quân đội."
+        },
+        {
+          "question": "Một hiện vật vận chuyển cần thông tin gì để trở thành chứng cứ lịch sử?",
+          "answer": "Cần biết xuất xứ và hoàn cảnh sử dụng. Hồ sơ tiếp nhận giúp kiểm tra các thông tin đó. Hình dáng hiện vật riêng lẻ chưa chứng minh toàn bộ câu chuyện gắn với nó."
         }
       ],
       "chronology": [
@@ -18552,6 +19422,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-7-cuoc-khang-chien-chong-thuc-dan-phap-1945-1954.jsp"
         },
         {
+          "title": "Bảo tàng Lịch sử quốc gia · Hiện vật về hậu cần trong Chiến dịch Điện Biên Phủ",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/72237/mot-so-hien-vat-ve-cong-tac-hau-can-trong-chien-dich-djien-bien-phu-1954-hien-luu-giu-trung-bay-tai-btlsqg.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Kháng chiến chống thực dân Pháp 1945–1954 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-7-cuoc-khang-chien-chong-thuc-dan-phap.jsp"
         }
@@ -18569,7 +19443,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-08",
       "grade": 12,
@@ -18609,6 +19483,23 @@
           "paragraphs": [
             "Thắng lợi hoàn thành sự nghiệp giải phóng miền Nam, kết thúc chiến tranh và mở ra thời kì cả nước độc lập, tiến tới thống nhất về nhà nước. Nguyên nhân gồm lãnh đạo, đoàn kết, hậu phương, sức mạnh nhân dân và ủng hộ quốc tế. Cần phân biệt Hiệp định Paris 1973, giải phóng 1975 và thống nhất về mặt nhà nước 1976."
           ]
+        },
+        {
+          "title": "Phân biệt bước ngoặt quân sự, chính trị và kết thúc chiến tranh",
+          "paragraphs": [
+            "Các mốc năm 1968, 1973 và 1975 cần được đặt trên những bình diện khác nhau. Một cuộc tiến công có thể tạo tác động chính trị và thúc đẩy thay đổi tính toán chiến lược dù kết quả ở từng địa bàn không giống nhau. Một hiệp định có thể thay đổi sự hiện diện quân sự và khuôn khổ thương lượng nhưng chưa làm mọi xung đột chấm dứt. Đánh đồng tất cả thành một loại thắng lợi sẽ làm mất khả năng giải thích sự chuyển biến giữa các giai đoạn của cuộc kháng chiến.",
+            "Tư liệu về Hiệp định Paris cho phép người học kiểm tra sự khác nhau giữa nội dung cam kết và diễn biến sau khi kí. Cần đọc điều khoản về ngừng bắn, rút quân và các quyền dân tộc cơ bản trong toàn văn, sau đó đối chiếu với niên biểu tiếp theo. Cách làm này cũng giúp nhận diện quan hệ giữa đấu tranh quân sự, chính trị và ngoại giao. Các mặt trận gắn bó, nhưng mỗi kết quả cần được giải thích bằng nhiều điều kiện cụ thể."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao năm 1973 và năm 1975 không thể thay thế nhau trong niên biểu?",
+          "answer": "Năm 1973 gắn với Hiệp định Paris và các nghĩa vụ được kí kết. Năm 1975 gắn với kết thúc chiến tranh và giải phóng miền Nam. Hai mốc thuộc quá trình liên hệ nhưng khác nội dung."
+        },
+        {
+          "question": "Làm sao đánh giá một bước ngoặt mà không chỉ đếm kết quả giao chiến?",
+          "answer": "Cần xem thay đổi về mục tiêu và cách hành động của các bên. Tác động chính trị và ngoại giao cũng là dữ kiện. Kết luận phải gắn với thời gian và phạm vi cụ thể."
         }
       ],
       "chronology": [
@@ -18677,6 +19568,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-8-cuoc-khang-chien-chong-my-cuu-nuoc-1954-1975.jsp"
         },
         {
+          "title": "Bảo tàng Lưu trữ quốc gia Hoa Kỳ · Hiệp định Paris và tình hình sau kí kết",
+          "url": "https://visit.archives.gov/whats-on/explore-exhibits/episode-11-paris-peace-accords"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Kháng chiến chống Mỹ, cứu nước 1954–1975 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-8-cuoc-khang-chien-chong-my-cuu-nuoc.jsp"
         }
@@ -18694,7 +19589,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-09",
       "grade": 12,
@@ -18734,6 +19629,23 @@
           "paragraphs": [
             "Kinh nghiệm từ các cuộc kháng chiến là phát huy sức mạnh toàn dân, kết hợp quốc phòng với xây dựng đất nước, đối ngoại và đoàn kết quốc tế. Bảo vệ độc lập đi cùng mong muốn hòa bình, hữu nghị và giải quyết bất đồng bằng biện pháp hòa bình. Học lịch sử cần tôn trọng sự thật, con người và tránh quy kết tập thể từ những quyết sách của một giai đoạn."
           ]
+        },
+        {
+          "title": "Phân biệt diễn biến chiến tranh, tội ác và bằng chứng pháp lí",
+          "paragraphs": [
+            "Lịch sử bảo vệ biên giới Tây Nam cần được đặt cạnh tình hình Campuchia dưới chế độ Khmer Đỏ, nhưng mỗi vấn đề phải có hệ thống chứng cứ phù hợp. Diễn biến tấn công biên giới, đời sống dân thường và tội ác đối với các nhóm nạn nhân không phải những khái niệm có thể thay thế nhau. Hồ sơ của Tòa án đặc biệt tại Campuchia cung cấp một nguồn quan trọng để tìm hiểu việc điều tra và xét xử tội ác, đồng thời cho thấy yêu cầu xác định cá nhân, hành vi và trách nhiệm cụ thể.",
+            "Một phán quyết được đưa ra sau sự kiện nhiều năm khác với một bản tin viết trong lúc chiến tranh đang diễn ra. Nguồn thứ nhất thường trình bày quá trình kiểm tra chứng cứ theo thủ tục xét xử; nguồn thứ hai phản ánh thông tin và quan điểm sẵn có tại thời điểm công bố. Khi học các cuộc chiến bảo vệ Tổ quốc sau năm 1975, cần ghi rõ niên đại, địa bàn và loại nguồn, không gộp biên giới Tây Nam, phía Bắc và biển đảo thành một sự kiện."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao phải phân biệt hồ sơ xét xử với tin tức đương thời?",
+          "answer": "Hai loại nguồn được tạo trong hoàn cảnh khác nhau. Hồ sơ xét xử có quy trình kiểm tra trách nhiệm cụ thể. Tin tức cho thấy thông tin và cách nhìn tại thời điểm công bố."
+        },
+        {
+          "question": "Nên lập bảng dữ kiện về bảo vệ biên giới theo những cột nào?",
+          "answer": "Có thể dùng thời gian, địa bàn, chủ thể và diễn biến. Mỗi dòng cần ghi nguồn chứng minh. Cách làm này hạn chế việc gộp các cuộc xung đột khác nhau."
         }
       ],
       "chronology": [
@@ -18788,6 +19700,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-9-dau-tranh-bao-ve-to-quoc-tu-sau-thang-4-nam-1975.jsp"
         },
         {
+          "title": "ECCC · Hồ sơ xét xử vụ án 002/01",
+          "url": "https://eccc.gov.kh/en/cases/case-002/trial-01"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Bảo vệ Tổ quốc từ sau năm 1975 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-9-dau-tranh-bao-ve-to-quoc-tu-sau-thang-4.jsp"
         }
@@ -18805,7 +19721,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-10",
       "grade": 12,
@@ -18845,6 +19761,23 @@
           "paragraphs": [
             "Ý nghĩa là tạo chuyển biến trong tư duy và cơ chế phát triển, từng bước đưa đất nước ra khỏi khủng hoảng. Bài học là xuất phát từ thực tiễn, tôn trọng quy luật, phát huy sáng kiến và điều chỉnh chính sách. Đánh giá một biện pháp cần xem mục tiêu, cách thực hiện, kết quả và chi phí thay vì chỉ căn cứ tên gọi."
           ]
+        },
+        {
+          "title": "Thay đổi cơ chế khuyến khích và quá trình học từ thực tiễn",
+          "paragraphs": [
+            "Đổi mới gợi câu hỏi người sản xuất được quyết định việc gì và hưởng lợi như thế nào từ kết quả lao động. Khi quyền chủ động, trách nhiệm và lợi ích được gắn rõ hơn, các hộ sản xuất có thêm động lực sử dụng nguồn lực hiệu quả. Tuy nhiên, động lực chỉ phát huy khi có vật tư, thị trường, hạ tầng và các quy định phù hợp. Không nên quy chuyển biến kinh tế về một biện pháp hoặc sự cố gắng cá nhân.",
+            "Đại hội VI năm 1986 đánh dấu sự xác lập đường lối, còn việc thực hiện diễn ra qua nhiều bước điều chỉnh. Khoán trong nông nghiệp là một ví dụ để phân biệt quyết định chính sách với thay đổi trong tổ chức sản xuất. Một sơ đồ nhân quả tốt cần nêu vấn đề ban đầu, cơ chế được sửa đổi, phản ứng của chủ thể và kết quả quan sát được. Đồng thời phải để chỗ cho những điều kiện khác như thời tiết, nguồn lực và quan hệ thị trường, tránh coi sự kiện xảy ra trước luôn là nguyên nhân duy nhất."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao thay đổi lợi ích của người sản xuất có thể tác động tới năng suất?",
+          "answer": "Lợi ích rõ ràng tạo động lực lựa chọn và tiết kiệm nguồn lực. Người sản xuất có thể chủ động hơn trong công việc. Kết quả vẫn phụ thuộc vật tư, kĩ năng và điều kiện thị trường."
+        },
+        {
+          "question": "Cần tránh lỗi nào khi nối chính sách với kết quả kinh tế?",
+          "answer": "Không nên coi hai sự kiện nối tiếp là bằng chứng đủ về nguyên nhân. Cần chỉ ra cơ chế tác động. Đồng thời phải xem xét các điều kiện cùng thay đổi."
         }
       ],
       "chronology": [
@@ -18892,6 +19825,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-10-khai-quat-ve-cong-cuoc-doi-moi-tu-nam-1986-den-nay.jsp"
         },
         {
+          "title": "Ngân hàng Thế giới · Khái quát tiến trình phát triển Việt Nam từ Đổi mới",
+          "url": "https://www.worldbank.org/en/country/vietnam/overview"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Khái quát công cuộc Đổi mới (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-10-khai-quat-ve-cong-cuoc-doi-moi-tu-nam-1986.jsp"
         }
@@ -18909,7 +19846,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-11",
       "grade": 12,
@@ -18949,6 +19886,23 @@
           "paragraphs": [
             "Bài học chủ yếu là kiên định mục tiêu gắn với đổi mới sáng tạo, dựa vào nhân dân, kết hợp nội lực và ngoại lực, gắn tăng trưởng với tiến bộ xã hội. Người học nên so sánh nhiều chỉ báo và nhận diện nhóm được hưởng lợi hoặc còn khó khăn. Thành tựu và hạn chế cùng giúp lí giải yêu cầu tiếp tục điều chỉnh đường lối phát triển."
           ]
+        },
+        {
+          "title": "Đọc thành tựu phát triển bằng nhiều thước đo",
+          "paragraphs": [
+            "Tổng sản lượng có thể tăng trong khi đời sống các nhóm dân cư được cải thiện không đồng đều. Vì vậy, đánh giá Đổi mới cần đặt tăng trưởng cạnh việc làm, giáo dục, y tế, giảm nghèo và chất lượng môi trường. Mỗi chỉ tiêu trả lời một câu hỏi riêng: quy mô sản xuất khác thu nhập bình quân, còn thu nhập bình quân không phản ánh đầy đủ phân bố thu nhập. Dùng nhiều thước đo giúp nhận diện cả thành tựu nổi bật và những vấn đề còn cần giải quyết.",
+            "Khi so sánh số liệu qua thời gian, phải kiểm tra đơn vị tính, mặt bằng giá, phương pháp thống kê và phạm vi đối tượng. Một thay đổi trong chuẩn đo lường có thể làm các con số không còn so sánh trực tiếp được. Tương tự, thành quả hội nhập cần được xem cùng khả năng nâng chất lượng sản phẩm, đào tạo lao động và thực hiện cam kết. Bài học phát triển vì thế không chỉ là mở rộng quan hệ, mà còn là cải thiện năng lực trong nước để biến cơ hội bên ngoài thành kết quả bền vững."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao thu nhập bình quân tăng chưa đủ để kết luận mọi nhóm đều được cải thiện như nhau?",
+          "answer": "Giá trị bình quân gộp nhiều mức thu nhập khác nhau. Một số nhóm có thể tăng nhanh hơn nhóm khác. Cần thêm thông tin về phân bố và điều kiện sống."
+        },
+        {
+          "question": "Trước khi so sánh hai tỉ lệ nghèo cần kiểm tra điều gì?",
+          "answer": "Cần xác định chuẩn nghèo và phương pháp đo. Thời gian, đối tượng thống kê cũng phải rõ. Chỉ nên so sánh trực tiếp khi các số liệu có cùng cơ sở."
         }
       ],
       "chronology": [
@@ -18998,6 +19952,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-11-thanh-tuu-co-ban-va-bai-hoc-cua-cong-cuoc-doi-moi.jsp"
         },
         {
+          "title": "Quỹ Tiền tệ quốc tế · Cải cách, tăng trưởng và giảm nghèo tại Việt Nam trong thập niên 1990–2000",
+          "url": "https://www.elibrary.imf.org/view/journals/023/0035/024/article-A001-en.xml"
+        },
+        {
           "title": "WTO · Hồ sơ thành viên Việt Nam (dịch ngắn)",
           "url": "https://www.wto.org/english/thewto_e/countries_e/vietnam_e.htm"
         }
@@ -19016,7 +19974,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-12",
       "grade": 12,
@@ -19056,6 +20014,23 @@
           "paragraphs": [
             "Bài học là kết hợp mục tiêu độc lập với việc hiểu môi trường quốc tế và xây dựng sức mạnh trong nước. Sự ủng hộ bên ngoài quan trọng nhưng không thể thay thế năng lực tự tổ chức. Khi so sánh các nhân vật, cần đặt tư tưởng vào thời điểm và thông tin họ có, tránh chỉ dựa vào kết quả cuối cùng để phán xét."
           ]
+        },
+        {
+          "title": "Mạng lưới quốc tế và sự khác nhau giữa yêu sách với mục tiêu lâu dài",
+          "paragraphs": [
+            "Các nhà yêu nước đầu thế kỉ XX hoạt động trong những mạng lưới rất khác nhau: du học, báo chí, hội đoàn và các phong trào chính trị tại nước ngoài. Mạng lưới có thể đem lại kiến thức, diễn đàn và người ủng hộ, nhưng cũng chịu giới hạn bởi lợi ích của nước sở tại. Tìm kiếm hỗ trợ bên ngoài chưa bảo đảm thành công cho mục tiêu độc lập. Việc so sánh các lựa chọn cần xem cả mục tiêu, phương pháp và điều kiện hoạt động.",
+            "Bản Yêu sách của nhân dân An Nam năm 1919 là tình huống phù hợp để luyện đọc văn kiện theo đúng phạm vi. Cần phân biệt các quyền và cải cách được nêu trong văn bản với mục tiêu giải phóng dân tộc trong quá trình hoạt động lâu dài. Không nên gán cho một bản kiến nghị mọi yêu cầu của những giai đoạn sau. Cũng cần xem địa điểm công bố, đối tượng tiếp nhận và cách truyền bá để hiểu vì sao một văn bản có thể tạo tiếng vang dù không đạt ngay kết quả chính trị mong muốn."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao một kiến nghị không được chấp nhận vẫn có thể có ý nghĩa lịch sử?",
+          "answer": "Nó có thể đưa vấn đề tới một công chúng rộng hơn. Hoạt động công bố cũng tạo quan hệ và kinh nghiệm vận động. Ý nghĩa truyền bá khác với kết quả chấp thuận trực tiếp."
+        },
+        {
+          "question": "Đọc Yêu sách năm 1919 cần tránh cách suy diễn nào?",
+          "answer": "Cần bám các yêu cầu được viết trong văn bản. Không đưa mục tiêu của giai đoạn sau vào nguyên văn trước đó. Mục tiêu lâu dài phải được nghiên cứu qua nhiều nguồn và thời điểm."
         }
       ],
       "chronology": [
@@ -19115,6 +20090,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-12-hoat-dong-doi-ngoai-cua-viet-nam-tu-dau-the-ki-xx.jsp"
         },
         {
+          "title": "Bảo tàng Hồ Chí Minh · Yêu sách của nhân dân An Nam gửi Hội nghị Versailles ngày 18/6/1919",
+          "url": "https://baotanghochiminh.vn/nguyen-tat-thanh-gui-den-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-an-nam.htm"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Đối ngoại Việt Nam từ đầu thế kỉ XX đến 1945 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-12-hoat-dong-doi-ngoai-cua-viet-nam-trong-dau.jsp"
         }
@@ -19132,7 +20111,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-13",
       "grade": 12,
@@ -19172,6 +20151,23 @@
           "paragraphs": [
             "Ý nghĩa là phát huy sức mạnh tổng hợp và tạo điều kiện cho những chuyển biến tiếp theo. Bài học gồm kiên định mục tiêu, chủ động đàm phán, phối hợp mặt trận và tôn trọng tương quan thực tế. Muốn giải thích kết quả ngoại giao phải xét diễn biến trước đó, nội dung văn bản và việc thực hiện sau kí kết."
           ]
+        },
+        {
+          "title": "Ba lớp khi đọc một hiệp định: quyền, nghĩa vụ và cơ chế thực hiện",
+          "paragraphs": [
+            "Một hiệp định cần được đọc trên ba lớp: những nguyên tắc được thừa nhận, nghĩa vụ cụ thể của từng bên và cách theo dõi việc thực hiện. Chẳng hạn, trong Hiệp định Paris năm 1973, nội dung về các quyền dân tộc cơ bản không giống điều khoản ngừng bắn hoặc rút quân. Phân loại như vậy giúp người học nhận ra văn bản vừa xác định mục tiêu chính trị vừa quy định những hành động và thời hạn cụ thể, thay vì chỉ ghi nhớ ngày kí như một mốc tách rời.",
+            "Kết quả ngoại giao còn phản ánh tương quan lực lượng và lợi ích của các bên tham gia đàm phán. Thành công trên chiến trường có thể tạo điều kiện thương lượng, nhưng nội dung thỏa thuận vẫn cần được nghiên cứu trong hoàn cảnh quốc tế. Sau khi kí, các bên tiếp tục hành động và tranh luận về nghĩa vụ của mình. Vì vậy, đánh giá một hiệp định phải kết nối diễn biến trước hội nghị, điều khoản được chấp thuận và quá trình thực hiện sau đó; văn bản chưa chứng minh mọi vấn đề đã được giải quyết."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao cần phân biệt nguyên tắc với nghĩa vụ cụ thể trong Hiệp định Paris?",
+          "answer": "Nguyên tắc xác định nền tảng của thỏa thuận. Nghĩa vụ quy định các hành động phải thực hiện. Phân biệt hai lớp giúp theo dõi chính xác nội dung và việc thi hành."
+        },
+        {
+          "question": "Một kết luận về thành công ngoại giao cần những nhóm chứng cứ nào?",
+          "answer": "Cần biết hoàn cảnh dẫn tới đàm phán và nội dung văn kiện. Sau đó xem việc thực hiện trong thực tế. Ba nhóm chứng cứ giúp tránh chỉ đánh giá bằng ngày kí."
         }
       ],
       "chronology": [
@@ -19230,6 +20226,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-12-hoat-dong-doi-ngoai-cua-viet-nam-tu-dau-the-ki-xx.jsp"
         },
         {
+          "title": "Liên hợp quốc · Hồ sơ điều ước và toàn văn Hiệp định Paris năm 1973",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028010e206"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Đối ngoại trong hai cuộc kháng chiến 1945–1975 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-13-hoat-dong-doi-ngoai-cua-viet-nam-tu-sau-cach.jsp"
         }
@@ -19247,7 +20247,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-14",
       "grade": 12,
@@ -19287,6 +20287,23 @@
           "paragraphs": [
             "Bài học là giữ độc lập, tự chủ, kết hợp nội lực với hợp tác và đóng góp có trách nhiệm. Đối ngoại phục vụ phát triển đồng thời cần bảo vệ lợi ích quốc gia phù hợp luật pháp quốc tế. Khi theo dõi sự kiện mới, phải phân biệt dữ kiện được xác nhận với bình luận và thường xuyên kiểm tra mốc thời gian của thông tin."
           ]
+        },
+        {
+          "title": "Hội nhập qua những tổ chức có chức năng khác nhau",
+          "paragraphs": [
+            "Việt Nam gia nhập Liên hợp quốc năm 1977 và WTO năm 2007 ở những lĩnh vực khác nhau. Mốc thứ nhất gắn với khuôn khổ hợp tác quốc tế rộng về hòa bình, phát triển và các vấn đề chung; mốc thứ hai gắn với hệ thống quy tắc thương mại. Vì vậy, không nên xếp mọi sự kiện gia nhập tổ chức vào một danh sách rồi coi ý nghĩa của chúng giống nhau. Mỗi bước cần được giải thích bằng hoàn cảnh, mục tiêu và phạm vi cam kết.",
+            "Độc lập, tự chủ và hội nhập có thể hỗ trợ nhau khi quốc gia lựa chọn quan hệ phù hợp và nâng năng lực thực hiện. Mở rộng đối tác giúp có thêm kênh trao đổi, nhưng cũng đòi hỏi hiểu nghĩa vụ, xử lí khác biệt và điều chỉnh chính sách. Muốn đánh giá một thành tựu đối ngoại, nên hỏi nó đã mở ra cơ hội nào, yêu cầu trong nước thay đổi ra sao và kết quả được kiểm chứng bằng nguồn nào. Tên gọi hay lễ kí kết chưa chứng minh mọi lợi ích đã thành hiện thực."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao hai mốc gia nhập Liên hợp quốc và WTO cần được giải thích riêng?",
+          "answer": "Hai tổ chức có chức năng và cơ chế khác nhau. Phạm vi nghĩa vụ của thành viên cũng khác. Cần gắn mỗi mốc với mục tiêu đối ngoại và hoàn cảnh tương ứng."
+        },
+        {
+          "question": "Làm sao đánh giá lợi ích của hội nhập mà không chỉ dựa vào số thỏa thuận?",
+          "answer": "Cần xem cơ hội được sử dụng tới đâu trong thực tế. Năng lực thực hiện và chi phí thích ứng cũng cần tính đến. Số văn kiện chỉ phản ánh một phần hoạt động đối ngoại."
         }
       ],
       "chronology": [
@@ -19345,6 +20362,14 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-13-hoat-dong-doi-ngoai-cua-viet-nam-tu-nam-1975-den-nay.jsp"
         },
         {
+          "title": "Liên hợp quốc tại Việt Nam · Mốc gia nhập ngày 20/9/1977",
+          "url": "https://vietnam.un.org/en/about/about-the-un"
+        },
+        {
+          "title": "WTO · Hồ sơ gia nhập của Việt Nam",
+          "url": "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo KNTT · Đối ngoại Việt Nam từ sau năm 1975 (VietJack)",
           "url": "https://vietjack.com/lich-su-12-kn/ly-thuyet-bai-14-hoat-dong-doi-ngoai-cua-viet-nam-tu-nam-1975.jsp"
         }
@@ -19362,7 +20387,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-15",
       "grade": 12,
@@ -19402,6 +20427,23 @@
           "paragraphs": [
             "Học tiểu sử cần phân kì và liên hệ lựa chọn cá nhân với bối cảnh trong nước, quốc tế, vai trò tập thể và quần chúng. Không nên gộp các tên gọi, địa điểm hoặc hoạt động khác niên đại thành một sự kiện. Bài học là tinh thần tự học, gắn hiểu biết thế giới với vấn đề dân tộc và sự bền bỉ theo đuổi mục tiêu."
           ]
+        },
+        {
+          "title": "Dựng tiểu sử bằng hành trình, lựa chọn và chứng cứ",
+          "paragraphs": [
+            "Một tiểu sử cần cho thấy nhân vật đã gặp vấn đề gì và lựa chọn hành động trong điều kiện nào. Với Hồ Chí Minh, hành trình qua nhiều quốc gia có thể được đọc như quá trình tiếp xúc với đời sống lao động, xã hội thuộc địa và các phong trào chính trị. Tuy nhiên, biết nhân vật từng ở một địa điểm chưa đủ chứng minh mọi nhận thức đều hình thành ngay tại đó. Muốn xác định chuyển biến tư tưởng cần đối chiếu bài viết, thư từ và hoạt động có niên đại.",
+            "Tên gọi, bút danh và chức vụ là những dữ kiện phải ghi theo từng giai đoạn. Chúng giúp nhận diện hoàn cảnh hoạt động nhưng không thay thế chứng cứ hành động. Một hồi kí viết nhiều năm sau có thể cung cấp trải nghiệm của người kể, đồng thời cần kiểm tra bằng tài liệu gần thời điểm sự kiện. Khi làm hồ sơ nhân vật, nên phân biệt điều đã được xác nhận, điều còn khác biệt giữa các nguồn và phần diễn giải của người viết, tránh biến niên biểu thành một chuỗi giai thoại."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Vì sao niên biểu di chuyển chưa đủ để giải thích quá trình hình thành tư tưởng?",
+          "answer": "Địa điểm chỉ cho biết một phần hoàn cảnh. Cần thêm chứng cứ về điều nhân vật đọc, viết và thực hiện. Sự chuyển biến phải được xác định qua các nguồn có niên đại."
+        },
+        {
+          "question": "Có nên loại bỏ hoàn toàn hồi kí vì được viết muộn?",
+          "answer": "Không nên loại bỏ chỉ vì thời điểm viết. Hồi kí có giá trị về trải nghiệm và cách ghi nhớ. Cần đối chiếu để xác định chi tiết nào được nguồn khác hỗ trợ."
         }
       ],
       "chronology": [
@@ -19465,6 +20507,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-14-khai-quat-ve-cuoc-doi-va-su-nghiep-cua-ho-chi-minh.jsp"
         },
         {
+          "title": "Bảo tàng Hồ Chí Minh · Trưng bày về cuộc đời và sự nghiệp Chủ tịch Hồ Chí Minh",
+          "url": "https://baotanghochiminh.vn/trung-bay-thuong-xuyen.htm"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Cuộc đời và sự nghiệp Hồ Chí Minh (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-14-khai-quat-ve-cuoc-doi-va-su-nghiep-cua-hcm.jsp"
         }
@@ -19482,7 +20528,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-16",
       "grade": 12,
@@ -19522,6 +20568,23 @@
           "paragraphs": [
             "Ý nghĩa lịch sử thể hiện ở vai trò tìm đường, chuẩn bị, tổ chức và lãnh đạo cùng tập thể, nhân dân. Bài học là kết hợp lý tưởng với thực tiễn, đoàn kết và chủ động học hỏi. Nghiên cứu nhân vật cần dùng nguồn có niên đại, tránh gán câu nói không được kiểm chứng hoặc thay vai trò tập thể bằng một cá nhân duy nhất."
           ]
+        },
+        {
+          "title": "Từ truyền bá tư tưởng đến xây dựng lực lượng hành động",
+          "paragraphs": [
+            "Vai trò của Hồ Chí Minh trong giải phóng dân tộc thể hiện qua mối nối giữa tư tưởng và tổ chức. Một quan điểm chỉ có khả năng tác động rộng khi được truyền bá, thảo luận và chuyển thành chương trình hành động của những lực lượng cụ thể. Việc đào tạo cán bộ, xây dựng quan hệ và chuẩn bị tổ chức vì thế cần được xem như hoạt động thực tiễn, gắn với các văn kiện chính trị và những mốc trên niên biểu.",
+            "Hội nghị hợp nhất năm 1930, việc xây dựng Việt Minh năm 1941 và hoạt động lãnh đạo năm 1945 diễn ra trong những điều kiện khác nhau. Có thể so sánh theo câu hỏi lực lượng nào cần tập hợp, nhiệm vụ trước mắt là gì và hình thức tổ chức đáp ứng ra sao. Cách so sánh này làm rõ tính chủ động mà vẫn nhận diện vai trò của tập thể lãnh đạo và quần chúng. Đánh giá cá nhân bằng hoạt động và kết quả cụ thể sẽ thuyết phục hơn việc chỉ lặp lại những nhận định khái quát."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Tại sao đào tạo cán bộ là cầu nối giữa tư tưởng và phong trào?",
+          "answer": "Cán bộ tham gia truyền đạt và tổ chức hành động. Họ đưa chương trình chung vào hoàn cảnh cụ thể. Vì vậy tư tưởng có thêm phương tiện tác động tới lực lượng xã hội."
+        },
+        {
+          "question": "Nên so sánh vai trò năm 1930 và năm 1941 bằng những tiêu chí nào?",
+          "answer": "Cần xét bối cảnh và nhiệm vụ trước mắt của mỗi thời kì. Sau đó xác định lực lượng và hình thức tổ chức. Không nên đồng nhất hai mốc chỉ vì cùng một nhân vật tham gia."
         }
       ],
       "chronology": [
@@ -19580,6 +20643,10 @@
           "url": "https://vietjack.com/lich-su-12-cd/bai-15-ho-chi-minh-anh-hung-giai-phong-dan-toc.jsp"
         },
         {
+          "title": "Bảo tàng Lịch sử quốc gia · Tư liệu về chuẩn bị lực lượng và Cách mạng tháng Tám",
+          "url": "https://baotanglichsuquocgia.vn/vi/Articles/3090/71672/bao-tang-lich-su-quoc-gia-voi-viec-nghien-cuu-bao-ton-va-phat-huy-gia-tri-di-san-ve-cach-mang-thang-tam-nam-1945.html"
+        },
+        {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Hồ Chí Minh và sự nghiệp giải phóng dân tộc (VietJack)",
           "url": "https://vietjack.com/lich-su-12-ct/ly-thuyet-bai-15-ho-chi-minh-anh-hung-giai-phong-dan-toc.jsp"
         }
@@ -19597,7 +20664,7 @@
     },
     {
       "createdAt": "2026-12-29T00:00:00.000Z",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-30T00:00:00.000Z",
       "status": "active",
       "id": "l12-17",
       "grade": 12,
@@ -19637,6 +20704,23 @@
           "paragraphs": [
             "Giá trị học tập là tìm hiểu cách một xã hội ghi nhớ nhân vật và sử dụng di sản trong hiện tại. Tôn trọng lịch sử đòi hỏi chính xác, có nguồn và thái độ phê bình xây dựng. Người học có thể lập hồ sơ di tích, đối chiếu văn kiện gốc, phỏng vấn người làm bảo tàng và phân biệt bằng chứng với diễn giải."
           ]
+        },
+        {
+          "title": "Bảo tàng và di tích: phân biệt sự kiện với cách tưởng niệm",
+          "paragraphs": [
+            "Bảo tàng Hồ Chí Minh mở cửa đón khách năm 1990, sau một quá trình chuẩn bị và xây dựng kéo dài. Lịch sử bảo tàng cho thấy cách xã hội lưu giữ và giới thiệu di sản nhân vật. Trong một phòng trưng bày, hiện vật gốc, bản sao, ảnh tư liệu và biểu tượng nghệ thuật có chức năng khác nhau. Người học cần đọc chú thích để biết mình đang quan sát loại tài liệu nào, được tạo ra khi nào và dùng để minh họa điều gì.",
+            "Một công trình tưởng niệm vừa hướng về quá khứ vừa phản ánh lựa chọn của cộng đồng xây dựng nó. Vì vậy, ảnh chụp tượng đài chứng minh sự hiện diện của hoạt động tưởng niệm tại một thời điểm, nhưng không tự chứng minh mọi chi tiết trong cuộc đời nhân vật. Có thể lập hồ sơ gồm người tạo tác, niên đại, địa điểm, mục đích và nguồn đối chiếu. Cách tiếp cận này kết hợp sự tôn trọng di sản với yêu cầu chính xác, giúp tránh nhầm một hình tượng nghệ thuật với bản ghi trực tiếp của sự kiện lịch sử."
+          ]
+        }
+      ],
+      "review": [
+        {
+          "question": "Một bản sao trong bảo tàng có giá trị học tập như thế nào?",
+          "answer": "Bản sao giúp tiếp cận hình thức và nội dung của tư liệu. Nó cần được ghi rõ quan hệ với bản gốc. Không trình bày bản sao như hiện vật gốc của sự kiện."
+        },
+        {
+          "question": "Ảnh tượng đài có thể trả lời câu hỏi lịch sử nào tốt nhất?",
+          "answer": "Nó giúp tìm hiểu cách nhân vật được tưởng niệm. Niên đại và bối cảnh xây dựng cần được xác định. Muốn nghiên cứu sự kiện trong tiểu sử vẫn cần tư liệu trực tiếp khác."
         }
       ],
       "chronology": [
@@ -19687,6 +20771,10 @@
         {
           "title": "CD · Bài 16: Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam",
           "url": "https://vietjack.com/lich-su-12-cd/bai-16-dau-an-ho-chi-minh-trong-long-nhan-dan-the-gioi.jsp"
+        },
+        {
+          "title": "Bảo tàng Hồ Chí Minh · Lịch sử phát triển và mốc mở cửa năm 1990",
+          "url": "https://baotanghochiminh.vn/lich-su-phat-trien-new.htm"
         },
         {
           "title": "Trích ngắn tư liệu tham khảo theo CTST · Dấu ấn Hồ Chí Minh trong nước và thế giới (VietJack)",

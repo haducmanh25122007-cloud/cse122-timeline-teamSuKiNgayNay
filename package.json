@@ -13,9 +13,10 @@
     "qa:migration": "node tests/migration.mjs",
     "qa:history": "node tests/historical-editing.mjs",
     "qa": "node tests/browser.mjs",
+    "qa:nav": "node tests/student-navigation.mjs",
     "qa:scroll": "node tests/scroll.mjs",
     "qa:interaction": "node tests/interaction.mjs",
-    "test": "npm run check && npm run qa && npm run journeys && npm run qa:lessons && npm run qa:levels && npm run qa:migration && npm run qa:history",
+    "test": "npm run check && npm run qa && npm run journeys && npm run qa:nav && npm run qa:lessons && npm run qa:levels && npm run qa:migration && npm run qa:history",
     "journeys": "node tests/journeys.mjs"
   },
   "devDependencies": {

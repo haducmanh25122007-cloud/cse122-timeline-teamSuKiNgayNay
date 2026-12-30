@@ -26,9 +26,20 @@ try {
         const lessons = seed.lessons.filter((l) => l.grade === grade);
         assert.equal(await page.locator('[data-lesson]').count(), lessons.length);
         for (const book of ['KNTT', 'CTST', 'CD']) {
-          await page.selectOption('#lesson-book', book);
+          await page.click('[data-book="' + book + '"]');
+          assert.equal(new URL(page.url()).hash, '#lesson-text');
+          assert.equal(new URL(page.url()).searchParams.get('book'), book);
+          assert.equal(await page.inputValue('#lesson-book'), book);
+          assert.equal(await page.getAttribute('[data-book][aria-current="true"]', 'data-book'), book);
+          assert.equal(await page.locator('.course-edition').count(), 1);
+          assert.equal(await page.innerText('#lesson-title'), lessons[0].title);
+          assert.equal(ctx.pages().length, 1);
           assert.equal(await page.locator('.course-bookmarks a').count(), 3);
         }
+        await page.click('[data-turn="' + lessons[1].id + '"]');
+        assert.equal(await page.innerText('#lesson-title'), lessons[1].title);
+        await page.click('[data-turn="' + lessons[0].id + '"]');
+        assert.equal(await page.innerText('#lesson-title'), lessons[0].title);
         await page.selectOption('#lesson-book', '');
         const chapter = seed.chapters.find((c) => c.grade === grade);
         await page.selectOption('#lesson-chapter', chapter.id);
@@ -54,6 +65,17 @@ try {
           );
           assert.equal(await page.locator('.course-objectives li').count(), 4);
           assert.equal(await page.locator('.course-bookmarks a').count(), 3);
+          assert.equal(await page.locator('#lesson-reader a[href*="vietjack" i]').count(), 0);
+          const review = page.locator('.course-review-item');
+          assert.equal(await review.count(), 2, lesson.id + ': thiếu câu tự kiểm tra');
+          const firstAnswer = review.first().locator('.course-review-answer');
+          assert.equal(await firstAnswer.isVisible(), false, lesson.id + ': đáp án phải đóng lúc đầu');
+          await review.first().locator('summary').click();
+          assert.equal(await firstAnswer.isVisible(), true);
+          assert.ok((await firstAnswer.innerText()).includes(lesson.review[0].answer));
+          await review.first().locator('summary').press('Enter');
+          assert.equal(await firstAnswer.isVisible(), false, lesson.id + ': bàn phím không đóng gợi ý');
+          assert.ok(await page.locator('#lesson-references a').count(), lesson.id + ': thiếu nguồn đối chiếu');
           assert.ok(
             (await page.getAttribute('.course-actions a:first-child', 'href')).endsWith(
               'mode=lesson&lessonId=' + lesson.id
@@ -83,6 +105,7 @@ try {
           results.push({ width, theme, grade, lessonId: lesson.id, ...inspection });
         }
         const completeId = lessons.at(-1).id;
+        const before = await page.locator('#lesson-progress').evaluate(el => el.value);
         await page.click('#complete-lesson');
         await page.waitForFunction(
           (id) =>
@@ -91,6 +114,7 @@ try {
               .completedLessonIds.includes(id),
           completeId
         );
+        assert.equal(await page.locator('#lesson-progress').evaluate(el => el.value), before + 1);
         await page.reload();
         await page.waitForSelector('#complete-lesson[aria-pressed=true]');
         assert.equal(await page.innerText('#lesson-title'), lessons.at(-1).title);

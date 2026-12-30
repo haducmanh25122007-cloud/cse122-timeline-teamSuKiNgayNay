@@ -20,7 +20,11 @@ import {
 import { gallery, showPhoto } from './gallery.js';
 import { milestoneDate, compareMilestones } from './dates.js';
 
-export function render() {
+export async function render() {
+  if (params.get('view') === 'lessons') {
+    const { renderLessons } = await import('./lessons.js');
+    return renderLessons();
+  }
   const all = events().sort((a, b) => compareMilestones(a.date, b.date));
   let period = params.get('period') || '';
   let selected =

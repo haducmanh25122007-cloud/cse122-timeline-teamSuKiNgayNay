@@ -31,8 +31,7 @@ export function render() {
         ${submit('Tạo tài khoản', 'arrow')}
       </form>
       <p class="centered text-center small">Đã có tài khoản? ${loginLink}</p>
-    `,
-    'nha-rong'
+    `
   );
   formAction($('form'), async v => {
     if (v.name.length < 2) throw Error('Vui lòng nhập họ và tên.');
