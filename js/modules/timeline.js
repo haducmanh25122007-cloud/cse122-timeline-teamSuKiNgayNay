@@ -26,7 +26,7 @@ import {
   fold
 } from '../ui.js';
 import { gallery, showPhoto } from './gallery.js';
-import { milestoneDate } from './dates.js';
+import { milestoneDate, compareMilestones } from './dates.js';
 import { summarize, note } from './assistant.js';
 import { renderLessons } from './lessons.js';
 // Lọc trước khi sắp xếp để không thay đổi thứ tự của dữ liệu gốc.
@@ -44,7 +44,7 @@ function filterEvents(records, filters) {
     return fold([event.title, event.figures, event.year].join(' ')).includes(keyword);
   });
   if (order) return matches.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
-  return matches.sort((a, b) => a.year - b.year || a.date.localeCompare(b.date));
+  return matches.sort((a, b) => compareMilestones(a.date, b.date));
 }
 
 export function render() {

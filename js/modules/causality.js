@@ -18,13 +18,14 @@ import {
 import { byId } from '../api.js';
 import { graph, edges, chain, ordered, trace } from './graph.js';
 import { note } from './assistant.js';
+import { compareMilestones, milestoneDate } from './dates.js';
 
 export function render() {
   const all = edges();
   const ids = new Set(all.flatMap(c => [c.fromEventId, c.toEventId]));
   const options = events()
     .filter(e => ids.has(e.id))
-    .sort((a, b) => a.date.localeCompare(b.date));
+    .sort((a, b) => compareMilestones(a.date, b.date));
   let focus = ids.has(params.get('event'))
     ? params.get('event')
     : ids.has('e16')
@@ -40,7 +41,7 @@ export function render() {
               'focus',
               'Mốc trung tâm',
               focus,
-              options.map(e => [e.id, e.year + ' · ' + e.title])
+              options.map(e => [e.id, milestoneDate(String(e.year)) + ' · ' + e.title])
             )}
             ${field('scope', 'Phạm vi', 'near', [
               ['near', 'Liên hệ gần nhất'],
@@ -85,7 +86,7 @@ export function render() {
       <article class="panel stack-sm">
         <header class="rowline">
           <div class="eyebrow">
-            ${current ? 'Bước ' + (step + 1) + ' / ' + visible.length : 'Mốc đang chọn · ' + e.year}
+            ${current ? 'Bước ' + (step + 1) + ' / ' + visible.length : 'Mốc đang chọn · ' + milestoneDate(String(e.year))}
           </div>
           ${link(href('student-timeline') + '?event=' + e.id, 'Xem trên trục thời gian', 'arrow', 'text-link')}
         </header>

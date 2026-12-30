@@ -18,10 +18,10 @@ import {
   heading
 } from '../ui.js';
 import { gallery, showPhoto } from './gallery.js';
-import { milestoneDate } from './dates.js';
+import { milestoneDate, compareMilestones } from './dates.js';
 
 export function render() {
-  const all = events().sort((a, b) => a.date.localeCompare(b.date));
+  const all = events().sort((a, b) => compareMilestones(a.date, b.date));
   let period = params.get('period') || '';
   let selected =
     all.find(e => e.id === params.get('event')) ||
@@ -64,7 +64,7 @@ export function render() {
       .map(
         e =>
           `
-            <button type="button" class="preview-row" data-event="${esc(e.id)}" aria-pressed="${selected === e}"><span>${e.year}</span>
+            <button type="button" class="preview-row" data-event="${esc(e.id)}" aria-pressed="${selected === e}"><span>${milestoneDate(String(e.year))}</span>
             ${esc(e.title)}</button>
           `
       )

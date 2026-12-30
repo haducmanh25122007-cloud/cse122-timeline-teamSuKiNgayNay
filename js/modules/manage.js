@@ -17,6 +17,7 @@ import {
 } from '../ui.js';
 import { active, byId, db, save, archive } from '../api.js';
 import { photos } from '../photos.js';
+import { milestoneDate } from './dates.js';
 export const photoList = () => Object.entries(photos).map(([id, p]) => [id, p.caption]);
 export const editButton = (id, name = 'Sửa') =>
   btn(name, `data-edit="${esc(id)}"`, 'edit', 'button mini');
@@ -98,8 +99,8 @@ export function periodEditor(row, after) {
         ${field('title', 'Tên đầy đủ', p.title, 'text', 'required maxlength="175"', 'full')}
         ${field('short', 'Tên hiển thị', p.short, 'text', 'required maxlength="32"')}
         ${field('image', 'Ảnh minh họa', p.image, photoList())}
-        ${field('start', 'Từ năm', p.start, 'number', 'required min="1" max="2100"')}
-        ${field('end', 'Đến năm', p.end, 'number', 'required min="1" max="2100"')}
+        ${field('start', 'Từ năm (âm là TCN)', p.start, 'number', 'required min="-9999" max="2100" step="1"')}
+        ${field('end', 'Đến năm (âm là TCN)', p.end, 'number', 'required min="-9999" max="2100" step="1"')}
         ${field('description', 'Giới thiệu', p.description, 'textarea', 'required maxlength="350"', 'full')}
         <fieldset class="stack-sm full">
           <legend>Bộ sách sử dụng</legend>
@@ -117,6 +118,8 @@ export function periodEditor(row, after) {
     async (v, form) => {
       const books = new FormData(form).getAll('books');
       if (!books.length) throw Error('Hãy chọn ít nhất một bộ sách.');
+      if ([v.start, v.end].some(value => !Number.isInteger(+value) || +value === 0 || +value < -9999 || +value > 2100))
+        throw Error('Năm phải là số nguyên khác 0 trong khoảng -9999 đến 2100.');
       if (+v.start > +v.end) throw Error('Năm kết thúc phải từ năm bắt đầu trở đi.');
       if (db.periods.some(x => x.id !== p.id && fold(x.short) === fold(v.short)))
         throw Error('Tên hiển thị đã tồn tại.');
@@ -144,7 +147,7 @@ export function periodTable(root) {
         `<strong>${esc(p.short)}</strong>
           <div class="small sub">${active('events').filter(e => e.periodId === p.id).length} mốc</div>
         `,
-        p.start + ' – ' + p.end,
+        milestoneDate(String(p.start)) + ' – ' + milestoneDate(String(p.end)),
         p.books.map(k => (k === 'CD' ? 'Cánh diều' : k)).join(' · '),
         status(p),
         `

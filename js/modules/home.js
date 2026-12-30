@@ -2,7 +2,7 @@
 import { active } from '../api.js';
 import { role, dashboard } from '../auth.js';
 import { $, $$, esc, main, href, pad, link, photo, circular, icon, events, on, toast } from '../ui.js';
-import { milestoneDate } from './dates.js';
+import { milestoneDate, compareMilestones } from './dates.js';
 const preview = href('visitor-preview');
 
 export function render() {
@@ -15,7 +15,7 @@ export function render() {
   // La bàn niên đại luôn xếp theo năm. Hai nút lật ảnh giữ thứ tự của triển lãm.
   const chronology = featured
     .map((event, index) => ({ event, index }))
-    .sort((a, b) => a.event.date.localeCompare(b.event.date));
+    .sort((a, b) => compareMilestones(a.event.date, b.event.date));
   const years = chronology
     .map(({ event, index }) => {
       const label = esc(event.year + ' · ' + event.title);
@@ -78,7 +78,7 @@ export function render() {
     <section class="wrap block-section stack-lg" id="topics">
       <header class="rowline">
         <div class="stack-sm">
-          <div class="eyebrow">Chương trình Lịch sử 12</div>
+          <div class="eyebrow">Chương trình Lịch sử 10 · 11 · 12</div>
           <h2>Khám phá theo chủ đề</h2>
         </div>
         ${link(preview, 'Tất cả sự kiện', 'arrow', 'text-link')}

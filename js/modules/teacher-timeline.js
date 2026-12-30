@@ -19,6 +19,7 @@ import { current } from '../auth.js';
 import { db, active, byId, save } from '../api.js';
 import { archiveButton, connectArchive, editButton, status } from './manage.js';
 import { eventName } from './event-options.js';
+import { compareMilestones, milestoneDate } from './dates.js';
 
 export function render() {
   main.innerHTML = `
@@ -55,8 +56,8 @@ export function render() {
     const present = events();
     $('#choose-event').innerHTML = present
       .filter(e => !ids.includes(e.id))
-      .sort((a, b) => a.date.localeCompare(b.date))
-      .map(e => `<option value="${esc(e.id)}">${e.year} · ${esc(e.title)}</option>`)
+      .sort((a, b) => compareMilestones(a.date, b.date))
+      .map(e => `<option value="${esc(e.id)}">${milestoneDate(String(e.year))} · ${esc(e.title)}</option>`)
       .join('');
     $('#add-event').disabled = !$('#choose-event').value;
     $('#route-order').innerHTML = ids
@@ -65,7 +66,7 @@ export function render() {
           `
             <div class="rowline list-item">
               <div class="grow">
-                <small class="red">${pad(i + 1)} · ${byId('events', id)?.year}</small>
+                <small class="red">${pad(i + 1)} · ${milestoneDate(String(byId('events', id)?.year))}</small>
                 <p>${esc(eventName(id))} ${present.some(e => e.id === id) ? '' : tag('Ẩn')}</p>
               </div>
               <div class="cluster">
@@ -101,7 +102,7 @@ export function render() {
               e =>
                 `
                   <article class="route-stop">
-                    <span class="serif red">${e.year}</span>
+                    <span class="serif red">${milestoneDate(String(e.year))}</span>
                     ${photo(e.image)}
                     <div class="grow">
                       <strong>${esc(e.title)}</strong>
@@ -174,7 +175,7 @@ export function render() {
     $('#route-form').scrollIntoView();
   });
   on(main, 'click', '#sort-route', () => {
-    ids.sort((a, b) => byId('events', a).date.localeCompare(byId('events', b).date));
+    ids.sort((a, b) => compareMilestones(byId('events', a)?.date, byId('events', b)?.date));
     preview();
   });
   on(main, 'click', '[data-move]', el => {

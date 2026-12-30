@@ -3,6 +3,7 @@ import { dragScroll } from './drag-scroll.js';
 import { active, byId } from '../api.js';
 import { $, $$, esc, empty, on, circular, events, tag } from '../ui.js';
 import { assistant } from './assistant.js';
+import { compareMilestones, milestoneDate } from './dates.js';
 
 export const edges = () => {
   const ids = new Set(events().map(e => e.id));
@@ -39,10 +40,10 @@ export function chain(id, links) {
 }
 const event = id => byId('events', id);
 export const ordered = links =>
-  [...links].sort(
+  links.filter(c => event(c.fromEventId) && event(c.toEventId)).sort(
     (a, b) =>
-      event(a.toEventId).date.localeCompare(event(b.toEventId).date) ||
-      event(a.fromEventId).date.localeCompare(event(b.fromEventId).date)
+      compareMilestones(event(a.toEventId).date, event(b.toEventId).date) ||
+      compareMilestones(event(a.fromEventId).date, event(b.fromEventId).date)
   );
 export const explanation = c =>
   `${event(c.fromEventId).title} → ${event(c.toEventId).title}. ${c.explanation}`;
@@ -97,7 +98,7 @@ function layout(links, focus) {
     height = Math.max(300, Math.max(...layers.map(row => row?.length || 0)) * 160 + 40);
   layers.forEach((row, i) =>
     row
-      .sort((a, b) => event(a).date.localeCompare(event(b).date))
+      .sort((a, b) => compareMilestones(event(a).date, event(b).date))
       .forEach((id, j) => {
         pos.set(id, { x: 30 + i * 338, y: (height - row.length * 160) / 2 + j * 160 + 22 });
       })
@@ -113,6 +114,7 @@ export function graph(parent, links, focus, onSelect) {
     parent.innerHTML = empty('Chưa có đường nối');
     return;
   }
+  links = links.filter(c => event(c.fromEventId) && event(c.toEventId));
   const { pos, width, height } = layout(links, focus);
   const paths = links
     .map(c => {
@@ -134,8 +136,8 @@ export function graph(parent, links, focus, onSelect) {
   const nodes = [...pos]
     .map(([id, { x, y }]) => {
       const e = event(id);
-      return `<g class="vertex" tabindex="0" role="button" aria-label="${e.year} · ${esc(e.title)}" aria-pressed="${id === focus}" data-node="${esc(id)}" transform="translate(${x} ${y})">
-      <title>${esc(e.title)}</title><rect width="190" height="116" rx="13"/><text class="year" x="95" y="32">${e.year}</text>
+      return `<g class="vertex" tabindex="0" role="button" aria-label="${milestoneDate(String(e.year))} · ${esc(e.title)}" aria-pressed="${id === focus}" data-node="${esc(id)}" transform="translate(${x} ${y})">
+      <title>${esc(e.title)}</title><rect width="190" height="116" rx="13"/><text class="year" x="95" y="32">${milestoneDate(String(e.year))}</text>
       ${lines(e.title)
         .map((line, i) => `<text x="95" y="${57 + i * 19}">${esc(line)}</text>`)
         .join('')}</g>

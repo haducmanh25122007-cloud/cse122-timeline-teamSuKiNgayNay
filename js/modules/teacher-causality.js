@@ -4,6 +4,7 @@ import { db, active, byId, save } from '../api.js';
 import { graph, edges, cycle, trace } from './graph.js';
 import { archiveButton, connectArchive, editButton } from './manage.js';
 import { eventOptions, eventName } from './event-options.js';
+import { compareMilestones } from './dates.js';
 
 export function render() {
   main.innerHTML = `
@@ -58,7 +59,8 @@ export function render() {
     if (cycle(a, b, rest)) return 'Liên kết tạo vòng lặp. Hãy chọn mốc khác.';
     if (rest.some(c => c.fromEventId === a && c.toEventId === b))
       return 'Đã có quan hệ giữa hai mốc này.';
-    if (byId('events', a).date > byId('events', b).date) return 'Nguyên nhân phải có trước kết quả.';
+    if (compareMilestones(byId('events', a).date, byId('events', b).date) > 0)
+      return 'Nguyên nhân phải có trước kết quả.';
     return '';
   }
 

@@ -1,7 +1,8 @@
 // Biên tập, lưu trữ và khôi phục sự kiện.
-import { $, main, esc, heading, btn, field, date, table, photo, bookNames, fold } from '../ui.js';
+import { $, main, esc, heading, btn, field, table, photo, bookNames, fold } from '../ui.js';
 import { db, active, byId, save } from '../api.js';
 import { summarize } from './assistant.js';
+import { parseMilestoneDate, compareMilestones, milestoneDate } from './dates.js';
 import {
   archiveButton,
   editor,
@@ -20,7 +21,7 @@ function eventEditor(row, after) {
     `
       <div class="grid2">
         ${field('title', 'Tên sự kiện', e.title, 'text', 'required maxlength="125"', 'full')}
-        ${field('date', 'Thời điểm (YYYY, YYYY-MM hoặc YYYY-MM-DD)', e.date, 'text', 'required placeholder="1954-05-07"')}
+        ${field('date', 'Thời điểm (năm âm là TCN; YYYY, YYYY-MM hoặc YYYY-MM-DD)', e.date, 'text', 'required placeholder="-221 hoặc 1954-05-07"')}
         ${field(
           'periodId',
           'Chủ đề',
@@ -52,14 +53,9 @@ function eventEditor(row, after) {
       </div>
     `,
     async v => {
-      if (!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(v.date)) throw Error('Thời điểm không đúng định dạng.');
-      const expanded =
-        v.date.length === 4 ? v.date + '-01-01' : v.date.length === 7 ? v.date + '-01' : v.date;
-      if (
-        !Number.isFinite(Date.parse(expanded)) ||
-        new Date(expanded).toISOString().slice(0, 10) !== expanded
-      )
-        throw Error('Ngày không tồn tại.');
+      const parsedDate = parseMilestoneDate(v.date);
+      if (!parsedDate)
+        throw Error('Thời điểm không hợp lệ. Dùng năm khác 0; năm âm (TCN) chỉ ghi năm. Ngày và tháng phải tồn tại.');
       const { KNTT, CTST, CD, ...data } = v;
       if (db.events.some(x => x.id !== e.id && x.date === v.date && fold(x.title) === fold(v.title)))
         throw Error('Đã có sự kiện trùng tên và thời điểm.');
@@ -67,7 +63,7 @@ function eventEditor(row, after) {
         'events',
         {
           ...data,
-          year: Number(v.date.slice(0, 4)),
+          year: parsedDate.year,
           grade: Number(KNTT.match(/\b(10|11|12)\b/)?.[0] || 12),
           textbookRefs: { KNTT, CTST, CD }
         },
@@ -124,7 +120,7 @@ export function render() {
         get: () =>
           db.events
             .filter(e => !$('#filter-period').value || e.periodId === $('#filter-period').value)
-            .sort((a, b) => b.date.localeCompare(a.date)),
+            .sort((a, b) => compareMilestones(b.date, a.date)),
         add: 'Thêm sự kiện',
         search: e => [e.title, e.figures, e.year].join(' '),
         edit: eventEditor,
@@ -132,7 +128,7 @@ export function render() {
           table(
             ['Thời điểm', 'Sự kiện', 'Chủ đề', 'Thao tác'],
             list.map(e => [
-              date(e.date),
+              milestoneDate(e.date),
               `<div class="flex record-name">${photo(e.image)}<strong>${esc(e.title)}</strong></div>`,
               esc(byId('periods', e.periodId)?.short),
               `<div class="actions">${editButton(e.id)}${archiveButton(e, 'events')}</div>`
