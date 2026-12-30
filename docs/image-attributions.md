@@ -90,6 +90,8 @@ Chạy `python scripts/media-complete.py` để kiểm tra toàn bộ tệp, kí
 
 ## Ảnh nền và bản cắt WebP
 
+Toàn bộ **19 bản WebP** có nguồn ảnh, kích thước và SHA-256 tại `assets/data/exhibit-manifest.json`. Trường `sourceKey` nối về đúng ảnh JPEG trong `image-manifest.json`, kế thừa tác giả và giấy phép của ảnh gốc. Hai bản thung lũng Mường Thanh ghi nguồn riêng trong hồ sơ. Lệnh `python scripts/media-complete.py` kiểm tra cả 73 JPEG và 19 WebP, kể cả ảnh hero và dải ảnh CSS.
+
 Ảnh nền chân trang và dải ảnh tại trang khám phá, dựng trục là [Panorama of Ricefields in Muong Thanh Valley – Dien Bien Phu – Vietnam – 01](https://commons.wikimedia.org/wiki/File:Panorama_of_Ricefields_in_Muong_Thanh_Valley_-_Dien_Bien_Phu_-_Vietnam_-_01_%2848178533987%29.jpg), do [Adam Jones](https://www.flickr.com/photos/adam_jones/48178533987/) chụp ngày 02/07/2019. Ảnh gốc 4.598 × 1.078 px. [Bản toàn cảnh](../assets/exhibit/valley.webp) và [bản cắt ngang](../assets/exhibit/valley-strip.webp) đã thu nhỏ, cắt khung, chuyển sang WebP và giữ giấy phép [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Đây là ảnh phong cảnh đương đại.
 
 Các ảnh WebP còn lại được chuyển từ cùng nguồn với ảnh JPEG trong bảng. Bản Điện Biên Phủ dùng tông xanh ngọc và màu giấy. Các bản thu nhỏ, cắt khung và thay đổi sắc độ giữ ghi công và giấy phép tương ứng ở trên. Kho tư liệu và trình xem ảnh lớn tiếp tục dùng bản JPEG.
@@ -108,3 +110,9 @@ Các ảnh WebP còn lại được chuyển từ cùng nguồn với ảnh JPEG
 | [sai-gon.jpg](../assets/images/sai-gon.jpg) | [city-strip.webp](../assets/exhibit/city-strip.webp) |
 | [lien-hop-quoc.jpg](../assets/images/lien-hop-quoc.jpg) | [un-strip.webp](../assets/exhibit/un-strip.webp) |
 | [truong-sa.jpg](../assets/images/truong-sa.jpg) | [sea-strip.webp](../assets/exhibit/sea-strip.webp) |
+
+## Kết quả rà soát nguồn ảnh
+
+Đối chiếu trực tiếp API Wikimedia Commons ngày 30/12/2026: đủ 73 hồ sơ nguồn đang tồn tại; tên giấy phép của cả 73 ảnh khớp hồ sơ cục bộ. Kiểm tra trực quan toàn bộ JPEG và WebP xác nhận đây là ảnh chụp, ảnh hiện vật hoặc bản chụp văn kiện; không còn tranh tự vẽ dùng làm ảnh sự kiện. Ảnh cùng thời và ảnh di tích chụp sau sự kiện được phân biệt bằng chú thích.
+
+`assets/icons/seal.svg` là biểu tượng giao diện nhỏ. `assets/exhibit/grain.png` là lớp hạt trang trí 160 × 160 px, không biểu diễn nhân vật hay sự kiện và không nằm trong kho tư liệu. SVG động chỉ dùng cho sơ đồ nhân quả, biểu đồ và icon giao diện.

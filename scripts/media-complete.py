@@ -12,6 +12,7 @@ from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'assets/data/image-manifest.json'
+EXHIBIT_MANIFEST = ROOT / 'assets/data/exhibit-manifest.json'
 IMAGE_DIR = ROOT / 'assets/images'
 UA = {'User-Agent': 'SuKySoHistoryLearning/1.1 (https://github.com/haducmanh25122007-cloud/cse122-timeline-teamSuKiNgayNay)'}
 
@@ -101,6 +102,29 @@ def main():
     extra = {p.stem for p in IMAGE_DIR.glob('*.jpg')} - rows.keys()
     if extra:
         errors.append('JPEGs missing from manifest: ' + ', '.join(sorted(extra)))
+    # Hero and title strips use their own crops; check these in addition to gallery JPEGs.
+    exhibits = json.loads(EXHIBIT_MANIFEST.read_text('utf8'))
+    for name, row in exhibits.items():
+        try:
+            path = ROOT / 'assets/exhibit' / name
+            data = path.read_bytes()
+            with Image.open(BytesIO(data)) as image:
+                image.verify()
+            with Image.open(BytesIO(data)) as image:
+                if image.format != 'WEBP' or image.width < 800:
+                    raise ValueError('expected a WebP photograph at least 800px wide')
+                if image.size != (row['width'], row['height']):
+                    raise ValueError('metadata dimensions differ from actual file')
+            if hashlib.sha256(data).hexdigest() != row['sha256']:
+                raise ValueError('SHA-256 mismatch')
+            source = rows.get(row.get('sourceKey')) if row.get('sourceKey') else row
+            if not source or not all(source.get(field) for field in ['author', 'source', 'license', 'licenseUrl']):
+                raise ValueError('missing source photograph or attribution')
+        except Exception as error:
+            errors.append(f'exhibit/{name}: {error}')
+    extra_exhibits = {p.name for p in (ROOT / 'assets/exhibit').glob('*.webp')} - exhibits.keys()
+    if extra_exhibits:
+        errors.append('WebP photographs missing from manifest: ' + ', '.join(sorted(extra_exhibits)))
     if errors:
         print(json.dumps({'ok': False, 'errors': errors}, ensure_ascii=False, indent=2))
         return 1
@@ -109,7 +133,7 @@ def main():
         (ROOT / 'js/photos.js').write_text('// Ảnh tư liệu thật, nguồn mở; kích thước đo từ tệp cục bộ.\nexport const photos = ' + json.dumps(rows, ensure_ascii=False, indent=2) + ';\n', encoding='utf8')
         write_docs(rows)
     print(json.dumps({'ok': True, 'photos': len(rows), 'minimumWidth': min(p['width'] for p in rows.values()),
-                      'broken': 0, 'hashes': len(rows)}, ensure_ascii=False))
+                      'broken': 0, 'hashes': len(rows), 'exhibitCrops': len(exhibits)}, ensure_ascii=False))
     return 0
 
 

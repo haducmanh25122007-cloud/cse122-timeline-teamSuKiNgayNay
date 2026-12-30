@@ -1,0 +1,143 @@
+{
+  "asean-strip.webp": {
+    "sourceKey": "asean",
+    "width": 900,
+    "height": 304,
+    "sha256": "8215b53b312e151cb0faae5bf0da6393a7904c78a9ee6c0a266bb51ac05a5c5c",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "ba-dinh-strip.webp": {
+    "sourceKey": "ba-dinh",
+    "width": 900,
+    "height": 304,
+    "sha256": "0cdb37ba7fd505446237864b0f6803a3db5946c3495d48865081a290e7812bb0",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "ba-dinh.webp": {
+    "sourceKey": "ba-dinh",
+    "width": 1420,
+    "height": 1590,
+    "sha256": "5b2d5631709155cf1c6f9f2078898515fbec0e964adb4d3f5cbd5575a278a2d4",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "city-strip.webp": {
+    "sourceKey": "sai-gon",
+    "width": 900,
+    "height": 304,
+    "sha256": "2db46d2a5e76281b7da5cdfe4136764c94ba8196e1c890efc44fac9802ab55f2",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "dien-bien.webp": {
+    "sourceKey": "dien-bien",
+    "width": 1600,
+    "height": 972,
+    "sha256": "b53760120692442d45aa134220cd93511073a14af1fdc3ab4578425ee14fa19a",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP; chỉnh tông xanh ngọc và màu giấy"
+  },
+  "dinh-doc-lap-strip.webp": {
+    "sourceKey": "dinh-doc-lap",
+    "width": 900,
+    "height": 304,
+    "sha256": "5f2eeae7f4032580910977756a089c29683a242155ed3e24218a100db0c987b3",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "dinh-doc-lap.webp": {
+    "sourceKey": "dinh-doc-lap",
+    "width": 1024,
+    "height": 768,
+    "sha256": "d2f25b53a33efa2dafd9c705e2dad861db07779f625693d0a9849988abbcec97",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "gate-strip.webp": {
+    "sourceKey": "hoang-thanh",
+    "width": 900,
+    "height": 304,
+    "sha256": "49f7402dc40e64fdafb249b3ebef2d0e52d24d4b7ec93c870f6306b069e3a841",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "gate.webp": {
+    "sourceKey": "hoang-thanh",
+    "width": 1540,
+    "height": 1953,
+    "sha256": "dca0269dccba8f9df742e8a1520759461ffab63c8203255ff56450da65deb462",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "harbour-strip.webp": {
+    "sourceKey": "nha-rong",
+    "width": 900,
+    "height": 304,
+    "sha256": "21cf002a10e8e729da64011a217e92aa30b515c31ec94d4b7b4520ef6138bc59",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "paris-strip.webp": {
+    "sourceKey": "paris",
+    "width": 900,
+    "height": 304,
+    "sha256": "1efbaa29b6fb21f0563d26dfa5ef5ab89eb67390d7da866c7075ac8b249dff4d",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "paris.webp": {
+    "sourceKey": "paris",
+    "width": 1540,
+    "height": 1045,
+    "sha256": "f538c7e399de768d819c07a7c8521226ee6c6d8cf422ffb77ebbf5318a37bc5f",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "sea-strip.webp": {
+    "sourceKey": "truong-sa",
+    "width": 900,
+    "height": 304,
+    "sha256": "f406a0f05516eaafa8ea2f7be1465d213db096293cbc3a6ef83f877163615246",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "temple-strip.webp": {
+    "sourceKey": "van-mieu",
+    "width": 900,
+    "height": 304,
+    "sha256": "225753d919f0be802ccaafb58d88bfff2129ff323066c2ac9f2b711744808159",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "temple.webp": {
+    "sourceKey": "van-mieu",
+    "width": 1600,
+    "height": 1068,
+    "sha256": "52936087e229a61171f1ec4b1e19b1ca3b18b70cff10e463deeff2d6166a015a",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "un-strip.webp": {
+    "sourceKey": "lien-hop-quoc",
+    "width": 900,
+    "height": 304,
+    "sha256": "663b528f80eec9139f81ae65d1a7c3407cdf6c2447c429308868188b1ae0e9c8",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "valley-strip.webp": {
+    "caption": "Toàn cảnh ruộng lúa thung lũng Mường Thanh, Điện Biên Phủ, ảnh chụp ngày 2/7/2019",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Ricefields_in_Muong_Thanh_Valley_-_Dien_Bien_Phu_-_Vietnam_-_01_(48178533987).jpg",
+    "author": "Adam Jones",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 900,
+    "height": 304,
+    "sha256": "451e660bae885e0ae32401fce14843276a137b443cd9b80ee335285a825eea4b",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "valley.webp": {
+    "caption": "Toàn cảnh ruộng lúa thung lũng Mường Thanh, Điện Biên Phủ, ảnh chụp ngày 2/7/2019",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Ricefields_in_Muong_Thanh_Valley_-_Dien_Bien_Phu_-_Vietnam_-_01_(48178533987).jpg",
+    "author": "Adam Jones",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 2200,
+    "height": 516,
+    "sha256": "4b279b5d2672611faa8ff75a681ac5e443abefa7086317d74f3b2cd151578da2",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  },
+  "yalta-strip.webp": {
+    "sourceKey": "ianta",
+    "width": 900,
+    "height": 304,
+    "sha256": "a112e91adbc5e29caade6991eb629dffae88ff173cef8e921283fd68ea511999",
+    "changes": "Cắt khung, thu nhỏ và chuyển WebP"
+  }
+}
